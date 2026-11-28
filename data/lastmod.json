@@ -1,27 +1,27 @@
 {
  "": {
-  "hash": "2351e1fe67e03b1c",
-  "lastmod": "2026-11-27"
+  "hash": "12eef73d80e865f7",
+  "lastmod": "2026-11-28"
  },
  "archive.html": {
-  "hash": "83f1499f67ee8e13",
-  "lastmod": "2026-11-27"
+  "hash": "3673c3ae00aae10a",
+  "lastmod": "2026-11-28"
  },
  "explore.html": {
-  "hash": "86b7102b2299dc1b",
-  "lastmod": "2026-11-27"
+  "hash": "f6093116de62535f",
+  "lastmod": "2026-11-28"
  },
  "changelog.html": {
   "hash": "7521b5b053dbeceb",
   "lastmod": "2026-11-19"
  },
  "year/2025/": {
-  "hash": "e046f29aa4d216a0",
-  "lastmod": "2026-11-19"
+  "hash": "33035318e4aa9a8e",
+  "lastmod": "2026-11-28"
  },
  "year/2026/": {
-  "hash": "39992db901d512d7",
-  "lastmod": "2026-11-19"
+  "hash": "e66ca770523d0385",
+  "lastmod": "2026-11-28"
  },
  "month/2025-01/": {
   "hash": "0bd308114b7fd52d",
@@ -104,12 +104,12 @@
   "lastmod": "2026-11-19"
  },
  "month/2026-09/": {
-  "hash": "b728c1c70119628c",
-  "lastmod": "2026-11-19"
+  "hash": "d5a769f29a990d46",
+  "lastmod": "2026-11-28"
  },
  "month/2026-10/": {
-  "hash": "e3d15aa8d6fa5427",
-  "lastmod": "2026-11-19"
+  "hash": "45aa3d24adfc3663",
+  "lastmod": "2026-11-28"
  },
  "month/2026-11/": {
   "hash": "3fd55bca2c1cdee7",
@@ -2876,7 +2876,11 @@
   "lastmod": "2026-11-27"
  },
  "day/2026-11-26-andy-taylor-guitarist/": {
-  "hash": "ebaa269014098aaf",
-  "lastmod": "2026-11-27"
+  "hash": "233fdfeee8495de0",
+  "lastmod": "2026-11-28"
+ },
+ "day/2026-11-27-joe-milton/": {
+  "hash": "2baf370d000174fc",
+  "lastmod": "2026-11-28"
  }
 }

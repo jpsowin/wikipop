@@ -1790,9 +1790,11 @@
   {
     "title": "Wise Men of Gotham",
     "url": "https://en.wikipedia.org/wiki/Wise_Men_of_Gotham",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Wise_Men_of_Gotham_2_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg/330px-Wise_Men_of_Gotham_1_-_WW_Denslow_-_Project_Gutenberg_etext_18546.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Wise Men of Gotham 2 - WW Denslow - Project Gutenberg etext 18546.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Wise Men of Gotham is the early name given to the people of the village of Gotham, Nottinghamshire, in allusion to an incident where they supposedly feigned idiocy to avoid a Royal visit.",
+    "description": "Folklore about the people of Gotham, Nottinghamshire"
   },
   {
     "title": "Norwegian butter crisis",

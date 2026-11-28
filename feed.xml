@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 17:37:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:21:49 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Joe Milton</title>
+      <link>https://en.wikipedia.org/wiki/Joe_Milton</link>
+      <description>Joseph Jay Milton III is an American professional football quarterback for the Philadelphia Eagles of the National Football League (NFL). He played college football for the Michigan Wolverines and Tennessee Volunteers before being selected by the New England Patriots in the sixth round of the 2024 NFL draft. He has also played for the Dallas Cowboys.</description>
+      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Joe_Milton#2026-11-27</guid>
+      <category>American football player (born 2000)</category>
+    </item>
     <item>
       <title>Andy Taylor (guitarist)</title>
       <link>https://en.wikipedia.org/wiki/Andy_Taylor_(guitarist)</link>
@@ -245,14 +253,6 @@
       <pubDate>Thu, 29 Oct 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Patrick_Stewart#2026-10-29</guid>
       <category>English actor (1940–2026)</category>
-    </item>
-    <item>
-      <title>Susan Saint James</title>
-      <link>https://en.wikipedia.org/wiki/Susan_Saint_James</link>
-      <description>Susan Saint James was an American actress. In 1968, she landed a role as Peggy Maxwell on the TV series The Name of the Game. Saint James received three Emmy Award nominations for the series, winning once in 1969. She is also known for her appearances as Sally McMillan in the television detective series McMillan &amp; Wife (1971–1976), for which she received three Emmy nominations and a Golden Globe Award for Best Actress – Television Series Drama nomination; and as Kate McArdle in the sitcom Kate &amp; Allie (1984–1989), which garnered her Primetime Emmy Award for Outstanding Lead Actress in a Comedy Series nominations in 1984 and 1985. In 1979, she was nominated for a Saturn Award for Best Actress for her role as Cindy Sondheim in the comedy film Love at First Bite.</description>
-      <pubDate>Wed, 28 Oct 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Susan_Saint_James#2026-10-28</guid>
-      <category>American actress (1946–2026)</category>
     </item>
   </channel>
 </rss>

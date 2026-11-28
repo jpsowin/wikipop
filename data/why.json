@@ -1649,5 +1649,23 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-27T17:37:52.296Z"
+  },
+  "2026-11-27": {
+    "date": "2026-11-27",
+    "title": "Joe_Milton",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "[Eagles](https://en.wikipedia.org/wiki/Philadelphia_Eagles) QB Joe Milton beat his old team, the [Cowboys](https://en.wikipedia.org/wiki/Dallas_Cowboys), 39–38 on [Thanksgiving](https://en.wikipedia.org/wiki/NFL_on_Thanksgiving_Day), [accounting for four touchdowns](https://espn.com/nfl/story/_/id/50609081/eagles-qb-joe-milton-wows-teammates-breakout-game-dallas).",
+      "Philly was down big and missing starters, then Milton's deep bombs earned him the nickname \"[Bazooka Joe Milton III](https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills).\"",
+      "Weeks ago he was on Dallas's practice squad, then the Eagles signed him when [Jalen Hurts](https://en.wikipedia.org/wiki/Jalen_Hurts) went down with blood clots in his lungs."
+    ],
+    "hook": "led the Eagles past his old team, the Cowboys, on Thanksgiving.",
+    "sources": [
+      "https://espn.com/nfl/story/_/id/50609081/eagles-qb-joe-milton-wows-teammates-breakout-game-dallas",
+      "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-11-28T16:21:48.447Z"
   }
 }
