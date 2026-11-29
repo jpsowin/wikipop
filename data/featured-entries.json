@@ -1799,9 +1799,11 @@
   {
     "title": "Norwegian butter crisis",
     "url": "https://en.wikipedia.org/wiki/Norwegian_butter_crisis",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Norwegian_butter.jpg/960px-Norwegian_butter.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Norwegian_butter.jpg/330px-Norwegian_butter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Norwegian butter.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "The Norwegian butter crisis began in late 2011, around November, with an acute shortage of butter and inflation of its price across markets in Norway. The shortage caused soaring prices, and stores' stocks of butter ran out within minutes of deliveries. According to the Danish tabloid B.T., Norway was experiencing \"smør-panik\" as a result of the butter shortage.",
+    "description": "Late 2011 shortage of butter in Norway"
   },
   {
     "title": "Plant rights",

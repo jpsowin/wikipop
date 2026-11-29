@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Sat, 28 Nov 2026 16:21:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:30:01 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Bronson Reed</title>
+      <link>https://en.wikipedia.org/wiki/Bronson_Reed</link>
+      <description>Jermaine Haley, better known by his ring name Bronson Reed, was an Australian professional wrestler. He was best known for his two tenures with the American professional wrestling promotion WWE from 2019 to 2021 and 2022 to 2026.</description>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Bronson_Reed#2026-11-28</guid>
+      <category>Australian professional wrestler (1988–2026)</category>
+    </item>
     <item>
       <title>Joe Milton</title>
       <link>https://en.wikipedia.org/wiki/Joe_Milton</link>
@@ -245,14 +253,6 @@
       <pubDate>Fri, 30 Oct 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Sunny_Ozell#2026-10-30</guid>
       <category>American singer-songwriter (born 1978)</category>
-    </item>
-    <item>
-      <title>Patrick Stewart</title>
-      <link>https://en.wikipedia.org/wiki/Patrick_Stewart</link>
-      <description>Sir Patrick Hewes Stewart was an English actor. With a career spanning over 60 years on stage and screen, he received numerous accolades, including two Laurence Olivier Awards and a Grammy Award, as well as nominations for a Tony Award, three Golden Globes, four Emmy Awards, and three Screen Actors Guild Awards. He was knighted by Queen Elizabeth II for his services to drama in 2010.</description>
-      <pubDate>Thu, 29 Oct 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Patrick_Stewart#2026-10-29</guid>
-      <category>English actor (1940–2026)</category>
     </item>
   </channel>
 </rss>

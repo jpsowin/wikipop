@@ -1667,5 +1667,22 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-28T16:21:48.447Z"
+  },
+  "2026-11-28": {
+    "date": "2026-11-28",
+    "title": "Bronson_Reed",
+    "show": true,
+    "confidence": 95,
+    "bullets": [
+      "Australian wrestler Bronson Reed, who starred for [WWE](https://en.wikipedia.org/wiki/WWE), has [died at 38](https://abcnews.com/US/wwe-star-bronson-reed-dies-38-due-medical/story?id=138490946).",
+      "Born in [Adelaide](https://en.wikipedia.org/wiki/Adelaide) to a [Samoan Australian](https://en.wikipedia.org/wiki/Samoan_Australians) family, he played Aussie rules, soccer, rugby and basketball as a kid before wrestling took over.",
+      "He worked his way up through years on the Australian indie scene to WWE, where he won the [André the Giant Memorial Battle Royal](https://en.wikipedia.org/wiki/André_the_Giant_Memorial_Battle_Royal)."
+    ],
+    "hook": "died at 38, WWE announced.",
+    "sources": [
+      "https://abcnews.com/US/wwe-star-bronson-reed-dies-38-due-medical/story?id=138490946"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-11-29T16:30:01.197Z"
   }
 }

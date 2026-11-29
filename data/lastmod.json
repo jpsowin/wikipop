@@ -1,27 +1,27 @@
 {
  "": {
-  "hash": "12eef73d80e865f7",
-  "lastmod": "2026-11-28"
+  "hash": "c3231c0159fdd3a3",
+  "lastmod": "2026-11-29"
  },
  "archive.html": {
-  "hash": "3673c3ae00aae10a",
-  "lastmod": "2026-11-28"
+  "hash": "06beb8b146832bf1",
+  "lastmod": "2026-11-29"
  },
  "explore.html": {
-  "hash": "f6093116de62535f",
-  "lastmod": "2026-11-28"
+  "hash": "f6785a8e378bcce8",
+  "lastmod": "2026-11-29"
  },
  "changelog.html": {
   "hash": "7521b5b053dbeceb",
   "lastmod": "2026-11-19"
  },
  "year/2025/": {
-  "hash": "33035318e4aa9a8e",
-  "lastmod": "2026-11-28"
+  "hash": "e046f29aa4d216a0",
+  "lastmod": "2026-11-29"
  },
  "year/2026/": {
-  "hash": "e66ca770523d0385",
-  "lastmod": "2026-11-28"
+  "hash": "39992db901d512d7",
+  "lastmod": "2026-11-29"
  },
  "month/2025-01/": {
   "hash": "0bd308114b7fd52d",
@@ -104,12 +104,12 @@
   "lastmod": "2026-11-19"
  },
  "month/2026-09/": {
-  "hash": "d5a769f29a990d46",
-  "lastmod": "2026-11-28"
+  "hash": "356bdbdad20d8e64",
+  "lastmod": "2026-11-29"
  },
  "month/2026-10/": {
-  "hash": "45aa3d24adfc3663",
-  "lastmod": "2026-11-28"
+  "hash": "c2c0e29cb426c50f",
+  "lastmod": "2026-11-29"
  },
  "month/2026-11/": {
   "hash": "3fd55bca2c1cdee7",
@@ -2880,7 +2880,11 @@
   "lastmod": "2026-11-28"
  },
  "day/2026-11-27-joe-milton/": {
-  "hash": "2baf370d000174fc",
-  "lastmod": "2026-11-28"
+  "hash": "36d22375e8fba217",
+  "lastmod": "2026-11-29"
+ },
+ "day/2026-11-28-bronson-reed/": {
+  "hash": "d2ef12aea107a8ef",
+  "lastmod": "2026-11-29"
  }
 }
