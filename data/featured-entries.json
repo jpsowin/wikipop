@@ -1808,9 +1808,11 @@
   {
     "title": "Plant rights",
     "url": "https://en.wikipedia.org/wiki/Plant_rights",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Venus_Flytrap_showing_trigger_hairs.jpg/960px-Venus_Flytrap_showing_trigger_hairs.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/HumanRightsLogo.svg/120px-HumanRightsLogo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "socialImage": "File:Venus Flytrap showing trigger hairs.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Plant rights are rights to which certain plants may be entitled. Such issues are often raised in connection with discussions about human rights, animal rights, biocentrism, or sentientism.",
+    "description": "Notion of rights to which plants may be entitled"
   },
   {
     "title": "Jumping the shark",

@@ -1684,5 +1684,26 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-11-29T16:30:01.197Z"
+  },
+  "2026-11-29": {
+    "date": "2026-11-29",
+    "title": "Mike_Love",
+    "show": true,
+    "confidence": 97,
+    "bullets": [
+      "Mike Love, co-founder and lead voice of [The Beach Boys](https://en.wikipedia.org/wiki/The_Beach_Boys), [died at 85](https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/); his publicist called him \"an American cultural icon.\"",
+      "He started the band with cousins [Brian Wilson](https://en.wikipedia.org/wiki/Brian_Wilson), Dennis and Carl and pal [Al Jardine](https://en.wikipedia.org/wiki/Al_Jardine), and [toured with it for six decades](https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/).",
+      "He sang lead on [California Girls](https://en.wikipedia.org/wiki/California_Girls) and co-wrote [Good Vibrations](https://en.wikipedia.org/wiki/Good_Vibrations), though fans were split on him, a [divisive figure](https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html) to many.",
+      "President Trump [paid tribute](https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/), calling him \"a good friend of mine\" with \"a unique and beautiful voice.\""
+    ],
+    "hook": "the Beach Boys' co-founder and lead voice, died at 85.",
+    "sources": [
+      "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+      "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
+      "https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html",
+      "https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-11-30T20:29:25.868Z"
   }
 }

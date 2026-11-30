@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "c3231c0159fdd3a3",
-  "lastmod": "2026-11-29"
+  "hash": "66de360377a312ee",
+  "lastmod": "2026-11-30"
  },
  "archive.html": {
-  "hash": "06beb8b146832bf1",
-  "lastmod": "2026-11-29"
+  "hash": "ba21e5bd0b793330",
+  "lastmod": "2026-11-30"
  },
  "explore.html": {
-  "hash": "f6785a8e378bcce8",
-  "lastmod": "2026-11-29"
+  "hash": "7472d369569a4273",
+  "lastmod": "2026-11-30"
  },
  "changelog.html": {
   "hash": "7521b5b053dbeceb",
@@ -2884,7 +2884,11 @@
   "lastmod": "2026-11-29"
  },
  "day/2026-11-28-bronson-reed/": {
-  "hash": "d2ef12aea107a8ef",
-  "lastmod": "2026-11-29"
+  "hash": "40597b98c68c536b",
+  "lastmod": "2026-11-30"
+ },
+ "day/2026-11-29-mike-love/": {
+  "hash": "cdb49d5a6b4ba2de",
+  "lastmod": "2026-11-30"
  }
 }
