@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "66de360377a312ee",
-  "lastmod": "2026-11-30"
+  "hash": "87f139922bfef6cd",
+  "lastmod": "2026-12-01"
  },
  "archive.html": {
-  "hash": "ba21e5bd0b793330",
-  "lastmod": "2026-11-30"
+  "hash": "12f00a640a43fcca",
+  "lastmod": "2026-12-01"
  },
  "explore.html": {
-  "hash": "7472d369569a4273",
-  "lastmod": "2026-11-30"
+  "hash": "d17ba250328143c1",
+  "lastmod": "2026-12-01"
  },
  "changelog.html": {
   "hash": "7521b5b053dbeceb",
@@ -20,8 +20,8 @@
   "lastmod": "2026-11-29"
  },
  "year/2026/": {
-  "hash": "39992db901d512d7",
-  "lastmod": "2026-11-29"
+  "hash": "0651c4a56e69faef",
+  "lastmod": "2026-12-01"
  },
  "month/2025-01/": {
   "hash": "0bd308114b7fd52d",
@@ -112,8 +112,8 @@
   "lastmod": "2026-11-29"
  },
  "month/2026-11/": {
-  "hash": "3fd55bca2c1cdee7",
-  "lastmod": "2026-11-24"
+  "hash": "12a4f2eac99d49a0",
+  "lastmod": "2026-12-01"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "5060522a2e7477f1",
@@ -2888,7 +2888,11 @@
   "lastmod": "2026-11-30"
  },
  "day/2026-11-29-mike-love/": {
-  "hash": "cdb49d5a6b4ba2de",
-  "lastmod": "2026-11-30"
+  "hash": "62fdcfbef49481e4",
+  "lastmod": "2026-12-01"
+ },
+ "day/2026-11-30-2026-spanish-general-election/": {
+  "hash": "bdcf9989fd0b7a53",
+  "lastmod": "2026-12-01"
  }
 }

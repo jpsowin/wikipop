@@ -1817,9 +1817,11 @@
   {
     "title": "Jumping the shark",
     "url": "https://en.wikipedia.org/wiki/Jumping_the_shark",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/51/Fonzie_jumps_the_shark.PNG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/5/51/Fonzie_jumps_the_shark.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "socialImage": "File:Fonzie jumps the shark.PNG",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "The idiom \"jumping the shark\", or \"shark jumping\", or to \"jump the shark\"; means that a creative work or entity has evolved and reached a point in which it has exhausted its core intent and is introducing new ideas that are discordant with or an extreme exaggeration (caricature) of its original theme or purpose. The phrase was coined in 1985 by radio personality Jon Hein in response to a 1977 episode from the fifth season of the American sitcom Happy Days, in which the character of Fonzie jumps over a live shark while on water-skis.",
+    "description": "Allegation of using gimmicks to retain audience"
   },
   {
     "title": "Ryugyong Hotel",
