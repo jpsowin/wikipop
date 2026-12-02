@@ -1723,5 +1723,24 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-01T11:09:27.264Z"
+  },
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "title": "Michael_Caine",
+    "show": true,
+    "confidence": 98,
+    "bullets": [
+      "Michael Caine, the effortlessly cool star of [Alfie](https://en.wikipedia.org/wiki/Alfie_(1966_film)) and [The Italian Job](https://en.wikipedia.org/wiki/The_Italian_Job), has [died at 93](https://www.npr.org/2026/12/01/1112030692/michael-caine-dead).",
+      "He [won two Best Supporting Actor Oscars](https://www.nbcnews.com/pop-culture/pop-culture-news/two-time-oscar-winner-michael-caine-announces-retirement-acting-rcna120442), for [Hannah and Her Sisters](https://en.wikipedia.org/wiki/Hannah_and_Her_Sisters) and [The Cider House Rules](https://en.wikipedia.org/wiki/The_Cider_House_Rules_(film)).",
+      "He retired after [The Great Escaper](https://en.wikipedia.org/wiki/The_Great_Escaper), joking on BBC radio: \"I keep saying I'm going to retire. Well I am now.\"",
+      "He was even set to unretire for a [Last Witch Hunter](https://en.wikipedia.org/wiki/The_Last_Witch_Hunter) sequel with [Vin Diesel](https://en.wikipedia.org/wiki/Vin_Diesel), but never filmed a scene."
+    ],
+    "hook": "died at 93, the beloved star of Alfie and The Italian Job.",
+    "sources": [
+      "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
+      "https://www.nbcnews.com/pop-culture/pop-culture-news/two-time-oscar-winner-michael-caine-announces-retirement-acting-rcna120442"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-02T09:22:06.726Z"
   }
 }

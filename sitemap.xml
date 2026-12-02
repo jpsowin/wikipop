@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wikipop.sowin.io/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/archive.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/explore.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/changelog.html</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://wikipop.sowin.io/year/2026/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/month/2025-01/</loc>
@@ -114,7 +114,11 @@
   </url>
   <url>
     <loc>https://wikipop.sowin.io/month/2026-11/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://wikipop.sowin.io/month/2026-12/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/day/2025-01-02-squid-game-season-2/</loc>
@@ -2894,6 +2898,10 @@
   </url>
   <url>
     <loc>https://wikipop.sowin.io/day/2026-11-30-2026-spanish-general-election/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://wikipop.sowin.io/day/2026-12-01-michael-caine/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

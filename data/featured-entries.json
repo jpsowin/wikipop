@@ -1826,9 +1826,11 @@
   {
     "title": "Ryugyong Hotel",
     "url": "https://en.wikipedia.org/wiki/Ryugyong_Hotel",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Pr%C3%A1zdn%C3%A9_slnice_a_rozestav%C4%9Bn%C3%BD_hotel_Ryugyong_-_panoramio.jpg/960px-Pr%C3%A1zdn%C3%A9_slnice_a_rozestav%C4%9Bn%C3%BD_hotel_Ryugyong_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Pr%C3%A1zdn%C3%A9_slnice_a_rozestav%C4%9Bn%C3%BD_hotel_Ryugyong_-_panoramio.jpg/330px-Pr%C3%A1zdn%C3%A9_slnice_a_rozestav%C4%9Bn%C3%BD_hotel_Ryugyong_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Prázdné slnice a rozestavěný hotel Ryugyong - panoramio.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "The Ryugyong Hotel, sometimes spelled as Yu-Kyung Hotel, is a 330 m (1,080 ft) tall unfinished pyramid-shaped skyscraper in Pyongyang, North Korea. Its name is also one of the historical names for Pyongyang. The building has been planned as a mixed-use development, which would include a hotel.",
+    "description": "Unfinished skyscraper in Pyongyang, North Korea"
   },
   {
     "title": "NORAD Tracks Santa",
