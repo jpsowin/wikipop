@@ -614,10 +614,10 @@
       "artist": "Philip Mallis",
       "license": "CC BY-SA 2.0"
     },
-    "imgPos": "40% 60%",
+    "imgPos": "50% 35%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Korea Central Zoo": {
     "slide1": {
@@ -647,36 +647,7 @@
     "imgPos": "50% 45%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
-  },
-  "Les Songes drolatiques de Pantagruel": {
-    "slide1": {
-      "text": "Les Songes drolatiques de Pantagruel is a woodcut picture book published in 1565 by French illustrator Richard Breton. Les Songes drolatiques consists of 120 woodcut images of [[monstrous creatures dressed in contemporary clothing]]."
-    },
-    "slide2": {
-      "heading": "Background",
-      "paras": [
-        "Les Songes drolatiques was attributed to Rabelais by its publisher. Breton claims in the preface that the pictures represent [[the last works of Rabelais]] before he died.",
-        "The word \"drolatic\" is an archaic term meaning \"humorous\" or \"amusing\". The images were supposed to have been taken from [[the dreams of the giant Pantagruel]]."
-      ]
-    },
-    "slide3": {
-      "heading": "Reproductions",
-      "paras": [
-        "[[Salvador Dali]] was also inspired by the woodcuts, producing a series of 23 lithographs in 1973 which also bore the name Les songes drolatiques de Pantagruel."
-      ]
-    },
-    "extraSlides": [],
-    "caption": "Les Songes drolatiques de Pantagruel: a 1565 book of 120 woodcuts of bizarre monsters in fancy clothes, with no text at all. Its publisher claimed they were Rabelais's last works, and Salvador Dali later made his own versions.",
-    "image": {
-      "file": "File:Songes drolatiques de Pantagruel, pl. CVI.jpg",
-      "artist": "Attributed to François Desprez",
-      "license": "Public domain"
-    },
-    "imgPos": "50% 40%",
-    "imgZoom": 1.08,
-    "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Swan dress": {
     "slide1": {
@@ -703,10 +674,10 @@
       "artist": "Cristiano Del Riccio",
       "license": "CC BY-SA 2.0"
     },
-    "imgPos": "50% 20%",
+    "imgPos": "50% 40%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Norwegian butter crisis": {
     "slide1": {
@@ -737,7 +708,7 @@
     "imgPos": "50% 10%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Plant rights": {
     "slide1": {
@@ -767,7 +738,7 @@
     "imgPos": "50% 70%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Jumping the shark": {
     "slide1": {
@@ -794,10 +765,10 @@
       "artist": "Unknown author",
       "license": "Fair use"
     },
-    "imgPos": "50% 40%",
+    "imgPos": "50% 0%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Ryugyong Hotel": {
     "slide1": {
@@ -857,7 +828,7 @@
     "imgPos": "50% 50%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Oil futures drunk-trading incident": {
     "slide1": {
@@ -881,14 +852,14 @@
     "extraSlides": [],
     "caption": "Oil futures drunk-trading incident: a London oil broker on a drinking binge traded about $520 million of oil in the middle of the night while blacked out, briefly pushing world oil prices to an eight-month high.",
     "image": {
-      "file": "File:Pint Glass with some beer.jpg",
-      "artist": "Justinc",
+      "file": "File:A Pint of Beer - geograph.org.uk - 348761.jpg",
+      "artist": "Ian T",
       "license": "CC BY-SA 2.0"
     },
-    "imgPos": "50% 25%",
+    "imgPos": "50% 60%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Darwin (monkey)": {
     "slide1": {
@@ -918,7 +889,7 @@
     "imgPos": "50% 40%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Action Park": {
     "slide1": {
@@ -978,14 +949,6 @@
         "image": null
       },
       {
-        "heading": "Skateboard park",
-        "paras": [
-          "A skatepark briefly existed near the ski area's ski-school building, but closed after one season due to poor design.",
-          "Former park employee Tom Fergus was quoted as saying that the \"skate park was responsible for so many injuries [[we covered it up with dirt and pretended it never existed]]\"."
-        ],
-        "image": null
-      },
-      {
         "heading": "Legacy",
         "paras": [
           "A popular list that circulates in email begins with, [[\"You've been seriously injured at Action Park.\"]]",
@@ -1008,7 +971,7 @@
     "imgPos": "50% 50%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Mall walking": {
     "slide1": {
@@ -1038,7 +1001,7 @@
     "imgPos": "50% 50%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Legs Diamond (musical)": {
     "slide1": {
@@ -1062,14 +1025,14 @@
     "extraSlides": [],
     "caption": "Legs Diamond (musical): this 1988 Broadway musical starring Peter Allen as a gangster failed so badly that the theater's owners finally sold the building to a church, which still owns it.",
     "image": {
-      "file": "File:Times-square-church.jpg",
-      "artist": "Americasroof",
-      "license": "CC BY-SA 2.5"
+      "file": "File:Hellinger Theatre 2017.jpg",
+      "artist": "jcstuart",
+      "license": "CC BY 3.0"
     },
-    "imgPos": "50% 75%",
+    "imgPos": "50% 95%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": true
   },
   "Loveday (1458)": {
     "slide1": {
@@ -1100,6 +1063,394 @@
     "imgPos": "50% 18%",
     "imgZoom": 1,
     "hard": false,
+    "reviewed": true
+  },
+  "The Moon is made of green cheese": {
+    "slide1": {
+      "text": "\"The Moon is made of green cheese\" is a statement referring to a fanciful belief that the Moon is composed of cheese. It refers to a simpleton who sees a reflection of the Moon in water and [[mistakes it for a round cheese wheel]]. There was never an actual historical popular belief that the Moon is made of green cheese."
+    },
+    "slide2": {
+      "heading": "Childlore",
+      "paras": [
+        "A 1902 survey of childlore by psychologist G. Stanley Hall found that though most young children were unsure of the Moon's composition, that it was made of cheese was [[the single most common explanation]].",
+        "\"Sometime [[the mice eat it horseshoe-shaped]]; its spots were mould; it was really green but looked yellow, because wrapped in yellow cheese cloth.\""
+      ]
+    },
+    "slide3": {
+      "heading": "Science",
+      "paras": [
+        "Theoretical physicist Sean M. Carroll explained why there was no need to [[\"sample the moon to know it's not made of cheese.\"]]",
+        "Notwithstanding this uncontrovertible argument, the seismic velocity at which shockwaves travel in Moon rock is much lower than typical rocks on Earth, and [[coincidentally closer to that of cheese]]."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "The Moon is made of green cheese: nobody ever really believed it, it was just a joke about gullible people. But shockwaves actually travel through Moon rock at a speed closer to cheese than to typical rock on Earth.",
+    "image": {
+      "file": "File:Chauveau - Fables de La Fontaine - 11-06. Le Loup et le Renard.jpg",
+      "artist": "François Chauveau",
+      "license": "Public domain"
+    },
+    "imgPos": "50% 50%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Xin Zhui": {
+    "slide1": {
+      "text": "Xin Zhui, also known as Lady Dai, was a Chinese noblewoman. She was the wife of the Marquis of Dai during the Western Han dynasty. Her tomb, containing her well-preserved remains and 1,400 artifacts, was discovered in 1971 at Mawangdui, Changsha. Her body is notable as being [[one of the best-preserved mummies ever found]]."
+    },
+    "slide2": {
+      "heading": "Discovery",
+      "paras": [
+        "Xin Zhui's body was remarkably well preserved. Her skin was soft and moist, with muscles that still allowed for [[her arms and legs to flex at the joints]]. All her organs and blood vessels were also intact, with small amounts of Type A blood being found in her veins.",
+        "There was skin on her face, and [[her eyelashes and nose hair remained intact]]."
+      ]
+    },
+    "slide3": {
+      "heading": "Life",
+      "paras": [
+        "A total of [[130 melon seeds]] were found in Xin Zhui's stomach, intestines, and esophagus; researchers believed she consumed the melon very quickly.",
+        "The presence of melon seeds in her stomach also indicates that she [[died within two to three hours of eating the fruit]]."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Xin Zhui: when this Chinese noblewoman's 2,100-year-old tomb was opened, her skin was still soft and her arms and legs could still bend at the joints. The 130 melon seeds in her stomach show she died within hours of eating it.",
+    "image": {
+      "file": "File:Xin Zhui.jpg",
+      "artist": "Flazaza",
+      "license": "CC BY-SA 4.0"
+    },
+    "imgPos": "50% 22%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Hess triangle": {
+    "slide1": {
+      "text": "The Hess triangle is a triangular, [[500-square-inch plot of private land]] surrounded by a public sidewalk at the corner of Seventh Avenue South and Christopher Street in Manhattan, New York City. The plot is covered by a mosaic plaque that reads: \"Property of the Hess estate which has never been dedicated for public purposes.\""
+    },
+    "slide2": {
+      "heading": "Dispute",
+      "paras": [
+        "In the early 1910s, the city claimed eminent domain to acquire and demolish 253 buildings in the area to widen Seventh Avenue. Hess's heirs identified that [[a small corner of Plot 55 had been excluded]] during the city's seizure.",
+        "The city asked the family to donate the diminutive property to the public, but they chose to hold out and installed [[the present, defiant mosaic]] on July 27, 1922."
+      ]
+    },
+    "slide3": {
+      "heading": "Later owners",
+      "paras": [
+        "In 1938, the property, reported to be [[the smallest plot in New York City]], was sold to the adjacent Village Cigars store for US$100. Subsequent owners have left the plaque intact.",
+        "Village Cigars closed in 2024, ending 102 years of use as a cigar shop. A Georgian restaurant called Mamali replaced the cigar shop but kept its distinctive red-and-white signs."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Hess triangle: when New York City seized a family's building in the 1910s, it missed a 500-square-inch corner. The family refused to hand it over and set a defiant mosaic in the sidewalk saying it was never given to the public.",
+    "image": {
+      "file": "File:Hesstriangle.jpg",
+      "artist": "Protobowladdict",
+      "license": "CC0"
+    },
+    "imgPos": "50% 35%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Mr. Immortal": {
+    "slide1": {
+      "text": "Mr. Immortal is a fictional superhero appearing in American comic books published by Marvel Comics. He is the leader of the Great Lakes Avengers. Created by John Byrne, he first appeared in The West Coast Avengers #46. The character made his live-action debut in the series [[She-Hulk: Attorney at Law]], played by David Pasquesi."
+    },
+    "slide2": {
+      "heading": "Powers and abilities",
+      "paras": [
+        "Injuries that seem to kill him never last: he [[returns to life in anywhere from ten minutes to seconds]].",
+        "He has recovered from being shot, stabbed, drowned, crushed, starved, [[exploded, poisoned, decapitated, irradiated, and incinerated]], and usually wakes up furious."
+      ]
+    },
+    "slide3": {
+      "heading": "She-Hulk",
+      "paras": [
+        "In the She-Hulk: Attorney at Law episode \"Just Jen\", this version is an older gentleman who has had a history of [[ducking out of relationships by faking his death]].",
+        "He is ultimately forced to pay off all his exes, which he is able to cover financially due to his longevity allowing him to make wealthy investments."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Mr. Immortal: this Marvel hero can't stay dead, coming back to life within minutes of being shot, drowned, exploded or even decapitated. He leads the Great Lakes Avengers, a regional offshoot of the Avengers based in Milwaukee.",
+    "image": {
+      "file": "File:Mister Immortal.png",
+      "artist": "Unknown author",
+      "license": "Fair use"
+    },
+    "imgPos": "50% 15%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "The Crooked House": {
+    "slide1": {
+      "text": "The Crooked House was a pub in South Staffordshire, England. Its name and distinctive appearance were the result of 19th-century mining subsidence which caused one side of the building to be approximately 4 feet lower than the other. It was known as [[\"Britain's wonkiest pub\"]], and optical illusions inside the building made objects appear to roll uphill."
+    },
+    "slide2": {
+      "heading": "Optical illusions",
+      "paras": [
+        "The building's leaning walls gave rise to optical illusions. These included objects seemingly rolling uphill along the pub's dado rails and [[bottles appearing to roll upwards along tables]].",
+        "In 1975, the landlord claimed that the novelty of the pub brought visitors from as far afield as China, Russia, Japan, the United States, and Canada."
+      ]
+    },
+    "slide3": {
+      "heading": "2023 fire and demolition",
+      "paras": [
+        "In August 2023, the building was [[gutted in a fire]] and the new owners demolished it against the instructions of South Staffordshire Council.",
+        "In February 2024, the council issued an enforcement notice on the landowner requiring them to [[reinstate the building as it was before demolition]]. The works are required to make use of bricks reclaimed from the site."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "The Crooked House: Britain's wonkiest pub leaned so much that bottles seemed to roll uphill along its tables. After it burned and was knocked down in 2023, the council ordered the owners to rebuild it using its own bricks.",
+    "image": {
+      "file": "File:Thecrookedhouse-2023-06.jpg",
+      "artist": "MIDI",
+      "license": "CC BY-SA 4.0"
+    },
+    "imgPos": "50% 50%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Daeseong-dong": {
+    "slide1": {
+      "text": "Daeseong-dong is a village in South Korea close to the North Korean border. It lies [[within the Korean Demilitarized Zone]] (DMZ). It is the only civilian habitation within the southern portion of the DMZ, and the de facto border between South and North Korea is only 350 meters west of the village. The village has 138 residents, mostly elderly."
+    },
+    "slide2": {
+      "heading": "Perks and limits",
+      "paras": [
+        "Residents are exempt from national defense duties and taxation. They are also allocated large plots of land and have [[some of the highest farming income in the nation]].",
+        "Visitors invited to the village must apply for a military escort two weeks in advance. There is [[a curfew and headcount at 23:00]] local time."
+      ]
+    },
+    "slide3": {
+      "heading": "Flagpoles",
+      "paras": [
+        "In the 1980s, the South Korean government built a 100 m flagpole in Daeseong-dong, which flies a South Korean flag weighing 130 kilograms.",
+        "In what some have called [[the \"flagpole war\"]], the North Korean government responded by building a 160 m flagpole in Kijŏng-dong. It flies a 270 kg flag of North Korea."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Daeseong-dong: a South Korean village inside the DMZ, just 350 meters from North Korea, where residents pay no taxes but have an 11 PM curfew and headcount every night.",
+    "image": {
+      "file": "File:Daeseong-dong in 2022.jpg",
+      "artist": "Park Jong-u",
+      "license": "CC BY 4.0"
+    },
+    "imgPos": "40% 55%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "1991 Recopa Sudamericana": {
+    "slide1": {
+      "text": "The 1991 Recopa Sudamericana was the third edition of the Recopa Sudamericana, an annual football match between the winners of the previous season's Copa Libertadores and Supercopa Sudamericana competitions. However, this edition was scratched, and Olimpia of Paraguay were [[awarded the title without a match being played]]."
+    },
+    "slide2": {
+      "heading": "Double winners",
+      "paras": [
+        "Olimpia were awarded the Recopa Sudamericana as [[the club won both]] the 1990 Copa Libertadores and 1990 Supercopa Sudamericana."
+      ]
+    },
+    "slide3": {
+      "heading": "One of a kind",
+      "paras": [
+        "It marked the only instance in the competition's history where the title was decided in this manner.",
+        "Olimpia's feat of being crowned the champion of a competition without having played a match was [[unprecedented in the history of international football]]."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "1991 Recopa Sudamericana: Paraguay's Olimpia won this South American football trophy without playing a single match, because they had already won both competitions whose champions were supposed to face off.",
+    "image": {
+      "file": "File:Olimpia campeón Clausura 2015 - Celebración.jpg",
+      "artist": "Hazaña17",
+      "license": "CC BY-SA 4.0"
+    },
+    "imgPos": "50% 55%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Tingo Group": {
+    "slide1": {
+      "text": "Tingo Group was a publicly traded fintech conglomerate established in Nigeria. In December 2023, the US Securities and Exchange Commission charged founder Dozy Mmobuosi, [[alleging fraudulent financial claims to defraud investors]]. Mmobuosi said the allegations were unfounded."
+    },
+    "slide2": {
+      "heading": "Fraud allegations",
+      "paras": [
+        "In June 2023, shares in Tingo Group plunged after short seller Hindenburg Research said the company was [[an \"exceptionally obvious scam\"]]. The company denied the claims.",
+        "Doubts had been raised about Tingo's claims to have signed up over 12 million Nigerian farmer customers. Farmer co-operative organisations [[denied any knowledge of Tingo]]."
+      ]
+    },
+    "slide3": {
+      "heading": "The bank balance",
+      "paras": [
+        "According to the SEC, Tingo's 2022 annual report claimed a bank balance of $461.7 million, while records allegedly showed [[the true balance was less than $50]].",
+        "Tingo Group reportedly ceased activities in December 2024. In 2025, Mmobuosi launched [[two new Tingo-branded AI ventures]], including TingoGPT."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Tingo Group: according to the SEC, this Nasdaq-listed Nigerian agri-fintech company claimed a $461.7 million bank balance while records allegedly showed less than $50.",
+    "image": {
+      "file": "File:U.S. Securities and Exchange Commission headquarters.JPG",
+      "artist": "AgnosticPreachersKid",
+      "license": "CC BY-SA 3.0"
+    },
+    "imgPos": "50% 60%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Masturbate-a-thon": {
+    "slide1": {
+      "text": "The Masturbate-a-thon is an event in which participants masturbate [[to raise money for charity]] and to dispel the shame and taboos that exist about this form of sexual activity. From 1998 to 2003, the Masturbate-a-thon raised around $25,000 for women's health initiatives and HIV prevention, education and treatment organizations."
+    },
+    "slide2": {
+      "heading": "History",
+      "paras": [
+        "In May 1995, San Francisco sex toy shop Good Vibrations declared May to be [[\"Masturbation Month\"]]. Since then, it has encouraged people to get sponsors as a fundraiser for charities.",
+        "London hosted Europe's first Masturbate-a-thon in 2006. Hundreds of people raised money for the charity Terrence Higgins Trust."
+      ]
+    },
+    "slide3": {
+      "heading": "Records",
+      "paras": [
+        "In 2009, Masanobu Sato won the Masturbate-a-thon held in San Francisco after [[nine hours and thirty-three minutes]].",
+        "Montreal's first Masturbate-a-thon took place in 2013. The third one, in 2014, was [[cancelled due to lack of registrations]]."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Masturbate-a-thon: a real charity fundraiser that has raised money for HIV prevention and women's health. In 2009, Masanobu Sato won the San Francisco event after nine hours and thirty-three minutes.",
+    "image": {
+      "file": "File:Good Vibrations Vibrator Museum.jpg",
+      "artist": "Ernie Murphy",
+      "license": "Public domain"
+    },
+    "imgPos": "50% 0%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Oscar the Grouch": {
+    "slide1": {
+      "text": "Oscar the Grouch is a Muppet character created by Jim Henson and Jon Stone for Sesame Street. He has a green body, no visible nose, and [[lives in a trash can]]. His favorite thing is trash, as evidenced by the song \"I Love Trash\". \"Grouch\" describes his misanthropic attitude, but it also refers to his species."
+    },
+    "slide2": {
+      "heading": "Origins",
+      "paras": [
+        "The character's name came from a [[\"magnificently rude\" restaurant owner]], Oscar Karp, who dressed in black, looked unkempt, and had a gruff disposition.",
+        "Oscar was orange for the first season of Sesame Street and then changed to green. He later told Anderson Cooper that he would still be orange if he bathed; [[his green exterior is apparently moss]]."
+      ]
+    },
+    "slide3": {
+      "heading": "Other media",
+      "paras": [
+        "Oscar inspired a 1989 Apple Macintosh hack featuring [[a singing animated Oscar]] that appeared from the trash can when the trash was emptied.",
+        "The hack was so popular that some parents [[lost the entire contents of their hard disks]] to preschoolers wanting to see more of Oscar."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Oscar the Grouch: a 1989 Mac hack made a singing Oscar pop out of the trash whenever it was emptied, and it was so popular that some parents lost everything on their hard disks to preschoolers who wanted to see him again.",
+    "image": {
+      "file": "File:LBJ Foundation DIG14086-069 (34650875314).jpg",
+      "artist": "LBJ Library from Austin",
+      "license": "Public domain"
+    },
+    "imgPos": "50% 22%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "AS Adema 149–0 SO l'Emyrne": {
+    "slide1": {
+      "text": "This 2002 football match in Toamasina, Madagascar, holds the world record for [[the highest scoreline in football history]]. Stade Olympique de l'Emyrne lost on purpose, in protest over refereeing that had cost them the national championship."
+    },
+    "slide2": {
+      "heading": "Match",
+      "paras": [
+        "Once SOE gained possession, Adema would not regain it for the rest of the match. Instead, SOE's players took turns [[kicking the ball into their own net]] 149 times, while the opposition and referee looked on bemusedly.",
+        "According to local news, [[spectators approached the ticket booths requesting refunds]]."
+      ]
+    },
+    "slide3": {
+      "heading": "Post-match",
+      "paras": [
+        "SOE's coach was suspended for three years and banned from attending any matches. Four players, including [[the goalkeeper who captained Madagascar's national team]], were suspended for the entire 2003 season.",
+        "The referee was not punished, as the situation was deemed [[out of his control]]."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "AS Adema 149–0 SO l'Emyrne: the highest score in football history came in Madagascar in 2002, when one team protested a referee by scoring 149 own goals, about one every 36 seconds.",
+    "image": {
+      "file": "File:Madagascar football Sainte-Marie.JPG",
+      "artist": "Benoît Prieur",
+      "license": "CC0"
+    },
+    "imgPos": "50% 65%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Generalissimo Francisco Franco is still dead": {
+    "slide1": {
+      "text": "\"Generalissimo Francisco Franco is still dead\" is a catchphrase that originated in 1975 during the first season of NBC's Saturday Night, now called [[Saturday Night Live]]. It mocked the weeks-long media reports of the impending death of Spanish dictator Francisco Franco. It was one of the first catchphrases from the series to enter the general lexicon."
+    },
+    "slide2": {
+      "heading": "Origin",
+      "paras": [
+        "Franco's presumed imminent death had been a headline story for several weeks. On slow news days, newscasters sometimes noted that Franco was still alive.",
+        "After Franco died, [[Chevy Chase]] announced it on Weekend Update. Behind him, a picture showed [[Franco giving the Nazi salute alongside Adolf Hitler]]."
+      ]
+    },
+    "slide3": {
+      "heading": "Running gag",
+      "paras": [
+        "Chase kept treating Franco's death as the top story, sometimes changing the wording to keep the joke fresh: \"Generalissimo Francisco Franco is [[still valiantly holding on in his fight to remain dead]].\"",
+        "At SNL's 40th Anniversary Special in 2015, [[Bill Murray]] ended the in memoriam segment with the famous phrase, which \"just came in from Spain.\""
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Generalissimo Francisco Franco is still dead: after weeks of news reports that Spain's dictator was still alive, Chevy Chase kept announcing on Saturday Night Live that Franco was still dead, a gag that ran until early 1977.",
+    "image": {
+      "file": "File:Francisco Franco posed portrait photograph.jpg",
+      "artist": "Unknown author",
+      "license": "CC0"
+    },
+    "imgPos": "50% 30%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Joe Seiders": {
+    "slide1": {
+      "text": "Joseph Paul Seiders is an American former touring and session multi-instrumentalist and convicted sex offender. He is best known as the [[drummer and backing vocalist]] for The New Pornographers from 2014 to 2025, when he was fired after being arrested for possession of child pornography."
+    },
+    "slide2": {
+      "heading": "Career",
+      "paras": [
+        "Primarily a drummer, Seiders also sings and plays keyboards, accordion, and guitar. He has toured, recorded, and worked with artists including Neko Case, Emitt Rhodes, John Oates, Tracy Bonham, and Juliana Hatfield."
+      ]
+    },
+    "slide3": {
+      "heading": "Legal issues",
+      "paras": [
+        "In April 2025, Seiders was arrested on charges including possession of child pornography. Following the arrest, The New Pornographers confirmed that he was no longer a member of the band.",
+        "He pleaded guilty in June 2025 and was sentenced that September to three years in state prison."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Joe Seiders: the former drummer of The New Pornographers was fired from the band in 2025 after his arrest, and was later sentenced to three years in state prison for possession of child pornography.",
+    "image": {
+      "file": "File:Joe Seiders.jpg",
+      "artist": "Steven Pisano from Brooklyn, NY, USA",
+      "license": "CC BY 2.0"
+    },
+    "imgPos": "50% 30%",
+    "imgZoom": 1,
+    "hard": true,
     "reviewed": false
   }
 }

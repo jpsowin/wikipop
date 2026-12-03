@@ -1842,8 +1842,8 @@
   {
     "title": "Oil futures drunk-trading incident",
     "url": "https://en.wikipedia.org/wiki/Oil_futures_drunk-trading_incident",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Pint_Glass_with_some_beer.jpg/960px-Pint_Glass_with_some_beer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "socialImage": "File:Pint Glass with some beer.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/68/A_Pint_of_Beer_-_geograph.org.uk_-_348761.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "socialImage": "File:A Pint of Beer - geograph.org.uk - 348761.jpg",
     "imageChecked": true
   },
   {
@@ -1870,8 +1870,8 @@
   {
     "title": "Legs Diamond (musical)",
     "url": "https://en.wikipedia.org/wiki/Legs_Diamond_(musical)",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Times-square-church.jpg/960px-Times-square-church.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "socialImage": "File:Times-square-church.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Hellinger_Theatre_2017.jpg/960px-Hellinger_Theatre_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Hellinger Theatre 2017.jpg",
     "imageChecked": true
   },
   {
@@ -1883,55 +1883,94 @@
   },
   {
     "title": "The Moon is made of green cheese",
-    "url": "https://en.wikipedia.org/wiki/The_Moon_is_made_of_green_cheese"
+    "url": "https://en.wikipedia.org/wiki/The_Moon_is_made_of_green_cheese",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chauveau_-_Fables_de_La_Fontaine_-_11-06._Le_Loup_et_le_Renard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "socialImage": "File:Chauveau - Fables de La Fontaine - 11-06. Le Loup et le Renard.jpg",
+    "imageChecked": true
   },
   {
     "title": "Xin Zhui",
-    "url": "https://en.wikipedia.org/wiki/Xin_Zhui"
+    "url": "https://en.wikipedia.org/wiki/Xin_Zhui",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Xin_Zhui.jpg/960px-Xin_Zhui.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Xin Zhui.jpg",
+    "imageChecked": true
   },
   {
     "title": "Hess triangle",
-    "url": "https://en.wikipedia.org/wiki/Hess_triangle"
+    "url": "https://en.wikipedia.org/wiki/Hess_triangle",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hesstriangle.jpg/960px-Hesstriangle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Hesstriangle.jpg",
+    "imageChecked": true
   },
   {
     "title": "Mr. Immortal",
-    "url": "https://en.wikipedia.org/wiki/Mr._Immortal"
+    "url": "https://en.wikipedia.org/wiki/Mr._Immortal",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/92/Mister_Immortal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "socialImage": "File:Mister Immortal.png",
+    "imageChecked": true
   },
   {
     "title": "The Crooked House",
-    "url": "https://en.wikipedia.org/wiki/The_Crooked_House"
+    "url": "https://en.wikipedia.org/wiki/The_Crooked_House",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Thecrookedhouse-2023-06.jpg/960px-Thecrookedhouse-2023-06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Thecrookedhouse-2023-06.jpg",
+    "imageChecked": true
   },
   {
     "title": "Daeseong-dong",
-    "url": "https://en.wikipedia.org/wiki/Daeseong-dong"
+    "url": "https://en.wikipedia.org/wiki/Daeseong-dong",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Daeseong-dong_in_2022.jpg/960px-Daeseong-dong_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Daeseong-dong in 2022.jpg",
+    "imageChecked": true
   },
   {
     "title": "1991 Recopa Sudamericana",
-    "url": "https://en.wikipedia.org/wiki/1991_Recopa_Sudamericana"
+    "url": "https://en.wikipedia.org/wiki/1991_Recopa_Sudamericana",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Olimpia_campe%C3%B3n_Clausura_2015_-_Celebraci%C3%B3n.jpg/960px-Olimpia_campe%C3%B3n_Clausura_2015_-_Celebraci%C3%B3n.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Olimpia campeón Clausura 2015 - Celebración.jpg",
+    "imageChecked": true
   },
   {
     "title": "Tingo Group",
-    "url": "https://en.wikipedia.org/wiki/Tingo_Group"
+    "url": "https://en.wikipedia.org/wiki/Tingo_Group",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/960px-U.S._Securities_and_Exchange_Commission_headquarters.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:U.S. Securities and Exchange Commission headquarters.JPG",
+    "imageChecked": true
   },
   {
     "title": "Masturbate-a-thon",
-    "url": "https://en.wikipedia.org/wiki/Masturbate-a-thon"
+    "url": "https://en.wikipedia.org/wiki/Masturbate-a-thon",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Good_Vibrations_Vibrator_Museum.jpg/960px-Good_Vibrations_Vibrator_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Good Vibrations Vibrator Museum.jpg",
+    "imageChecked": true
   },
   {
     "title": "Oscar the Grouch",
-    "url": "https://en.wikipedia.org/wiki/Oscar_the_Grouch"
+    "url": "https://en.wikipedia.org/wiki/Oscar_the_Grouch",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/LBJ_Foundation_DIG14086-069_%2834650875314%29.jpg/960px-LBJ_Foundation_DIG14086-069_%2834650875314%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:LBJ Foundation DIG14086-069 (34650875314).jpg",
+    "imageChecked": true
   },
   {
     "title": "AS Adema 149–0 SO l'Emyrne",
-    "url": "https://en.wikipedia.org/wiki/AS_Adema_149%E2%80%930_SO_l'Emyrne"
+    "url": "https://en.wikipedia.org/wiki/AS_Adema_149%E2%80%930_SO_l'Emyrne",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Madagascar_football_Sainte-Marie.JPG/960px-Madagascar_football_Sainte-Marie.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Madagascar football Sainte-Marie.JPG",
+    "imageChecked": true
   },
   {
     "title": "Generalissimo Francisco Franco is still dead",
-    "url": "https://en.wikipedia.org/wiki/Generalissimo_Francisco_Franco_is_still_dead"
+    "url": "https://en.wikipedia.org/wiki/Generalissimo_Francisco_Franco_is_still_dead",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Francisco_Franco_posed_portrait_photograph.jpg/960px-Francisco_Franco_posed_portrait_photograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Francisco Franco posed portrait photograph.jpg",
+    "imageChecked": true
   },
   {
     "title": "Joe Seiders",
-    "url": "https://en.wikipedia.org/wiki/Joe_Seiders"
+    "url": "https://en.wikipedia.org/wiki/Joe_Seiders",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/88/Joe_Seiders.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "socialImage": "File:Joe Seiders.jpg",
+    "imageChecked": true
   },
   {
     "title": "Charlie Brown and Franz Stigler incident",
