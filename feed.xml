@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 09:22:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:20:11 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Warren Buffett</title>
+      <link>https://en.wikipedia.org/wiki/Warren_Buffett</link>
+      <description>Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed &quot;the greatest investor of all time&quot;. According to Forbes, Buffett&apos;s estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.</description>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Warren_Buffett#2026-12-02</guid>
+      <category>American investor and philanthropist (1930–2026)</category>
+    </item>
     <item>
       <title>Michael Caine</title>
       <link>https://en.wikipedia.org/wiki/Michael_Caine</link>
@@ -245,14 +253,6 @@
       <pubDate>Tue, 03 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Jes%C3%BAs_de_Miguel#2026-11-03</guid>
       <category>Spanish footballer (1996–2026)</category>
-    </item>
-    <item>
-      <title>Karl Bushby</title>
-      <link>https://en.wikipedia.org/wiki/Karl_Bushby</link>
-      <description>Karl Bushby is an English walking adventurer, author and former paratrooper.</description>
-      <pubDate>Mon, 02 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Karl_Bushby#2026-11-02</guid>
-      <category>English adventurer and paratrooper (born 1969)</category>
     </item>
   </channel>
 </rss>

@@ -1835,9 +1835,11 @@
   {
     "title": "NORAD Tracks Santa",
     "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/NORAD_Tracks_Santa_2007_Ops_Center.jpg/960px-NORAD_Tracks_Santa_2007_Ops_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/NORAD_Tracks_Santa_Logo.png/330px-NORAD_Tracks_Santa_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:NORAD Tracks Santa 2007 Ops Center.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "NORAD Tracks Santa, also called NORAD Santa Tracker, is an annual program in which the North American Aerospace Defense Command (NORAD) purports to track Santa Claus as he leaves the North Pole and travels around the world on his mission to deliver presents to children on Christmas Eve. The program starts on December 1, but the actual Santa-tracking starts at midnight annually on December 24. It is a community outreach function of NORAD, and has been held annually since 1955. Although NORAD claims to use radar and other technologies to track Santa, the website merely simulates the tracking of Santa.",
+    "description": "Annual tracking program around Christmas"
   },
   {
     "title": "Oil futures drunk-trading incident",

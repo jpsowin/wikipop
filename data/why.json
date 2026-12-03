@@ -1742,5 +1742,25 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-02T09:22:06.726Z"
+  },
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "title": "Warren_Buffett",
+    "show": true,
+    "confidence": 97,
+    "bullets": [
+      "Warren Buffett, who built [Berkshire Hathaway](https://en.wikipedia.org/wiki/Berkshire_Hathaway) into a giant, died at 96, just two months after stepping down as chairman.",
+      "Alongside [Charlie Munger](https://en.wikipedia.org/wiki/Charlie_Munger), he bought into everything from airlines to Coca-Cola, making Berkshire the [first nontech company to top $1 trillion](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html).",
+      "He also [pledged to give away almost all of his fortune](https://deadline.com/2026/12/warren-buffett-dead-1237237831/), and made another huge gift to his family's foundations just weeks before he died.",
+      "His son [Howard Buffett](https://en.wikipedia.org/wiki/Howard_Graham_Buffett), who succeeded him as chairman, [remembered](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758) a father whose \"guidance, humor, and steady presence\" shaped the family."
+    ],
+    "hook": "died at 96, the investor who built Berkshire Hathaway.",
+    "sources": [
+      "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "https://deadline.com/2026/12/warren-buffett-dead-1237237831/",
+      "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-03T09:20:10.674Z"
   }
 }
