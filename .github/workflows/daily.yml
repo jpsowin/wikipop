@@ -139,6 +139,7 @@ jobs:
         continue-on-error: true
         env:
           PUBLER_API_KEY: ${{ secrets.PUBLER_API_KEY }}
+          THREADS_ACCOUNT_ID: ${{ vars.THREADS_ACCOUNT_ID }}
         run: |
           if [ -n "$PUBLER_API_KEY" ]; then
             node scripts/social.mjs post
