@@ -29,6 +29,7 @@ jobs:
       - name: Post to Instagram
         env:
           PUBLER_API_KEY: ${{ secrets.PUBLER_API_KEY }}
+          THREADS_ACCOUNT_ID: ${{ vars.THREADS_ACCOUNT_ID }}
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             node scripts/social.mjs post --dry-run

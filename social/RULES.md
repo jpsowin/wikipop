@@ -53,3 +53,9 @@ Scripts and people both read this file, so each rule is one short line.
 - End with the image credit: "Image: Author, License, via Wikimedia Commons."
 - Tag an account only when certain (Wikidata's Instagram ID, or a link from the person's official site).
 - Flag dark, political, or sexual picks. Until there's a review process, flagged picks still post on schedule; the flag is a note.
+
+## Threads
+- Same posts as Instagram, same time (Threads is scheduled through Publer when the THREADS_ACCOUNT_ID variable is set).
+- One sentence plus the first slide's image. No view counts, hashtags, or emoji. Never say "yesterday".
+- Trending: the first bullet of why.json (or `threads` there to override). Obscure: the first sentence of slide 1 (or `threads` in obscure-slides.json to override).
+- The image credit goes on its own line under the sentence.

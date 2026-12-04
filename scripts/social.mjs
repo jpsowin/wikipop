@@ -7,6 +7,10 @@
 //      Goes out 5 minutes later, so the owner can share both to stories by hand.
 // If the job runs late, the first post goes out 10 minutes from now and the second 5 minutes after.
 // Rules for the copy and images live in social/RULES.md.
+// Threads: when THREADS_ACCOUNT_ID is set (a GitHub Actions variable, so the id stays out of the repo),
+// each post also goes to Threads through the same Publer call: one sentence plus the first slide's image,
+// at the same time as the Instagram post. An obscure entry may set `threads` (one sentence) in
+// data/obscure-slides.json to override the default (the first sentence of slide 1).
 //
 // Usage:
 //   node scripts/social.mjs render                   today's pair → social/out/<date>/ (PNGs + post.json)
@@ -46,6 +50,8 @@ const OUT_ROOT = path.join(ROOT, 'social', 'out');
 const PUBLER = 'https://app.publer.com/api/v1';
 const WORKSPACE_ID = '6aed2a8d29e54cb125898f16';
 const IG_ACCOUNT_ID = '6aed306842d3fcd3bde900b3';
+const THREADS_ACCOUNT_ID = process.env.THREADS_ACCOUNT_ID || '';
+const THREADS_MAX = 280; // Threads allows 500; one short sentence reads better
 const TZ = 'America/Los_Angeles';
 const FIRST_SLOT = [8, 0]; // 8:00 AM Pacific
 const GAP_MS = 5 * 60e3; // obscure 5 minutes after the WikiPop post
@@ -243,6 +249,18 @@ async function download(url, dir, base) {
 
 const commonsCredit = (artist, license) => `Image: ${artist || 'Unknown author'}, ${license || 'see Wikimedia Commons'}, via Wikimedia Commons`;
 
+// ---------- Threads copy ----------
+// One sentence, no hashtags or emoji (social/RULES.md). Image credit goes on its own line when there is one.
+function firstSentence(text) {
+  const t = plain(text).replace(/\s+/g, ' ').trim();
+  return extractSentences(t)[0] || t;
+}
+function threadsText(sentence, credit) {
+  const s = plain(sentence).trim();
+  const body = s.length > THREADS_MAX ? plain(trimTo(s, THREADS_MAX)) : s;
+  return credit ? `${body}\n\n${credit}` : body;
+}
+
 // ---------- rendering ----------
 function chromeBin() {
   if (process.env.CHROME) return process.env.CHROME;
@@ -349,7 +367,8 @@ async function buildTrending(article, why, dir, tmp) {
   }
   // The owner looked at it and said post it: no automatic holds.
   if (why && why.approved === true) reasons.length = 0;
-  return { kind: 'trending', title, caption, hook, bullets: bullets.map(plain), slides, reasons, hasWhy: !!w };
+  const sentence = why && why.threads ? why.threads : firstSentence(w ? mdToMarked(w.bullets[0]) : first);
+  return { kind: 'trending', title, caption, hook, bullets: bullets.map(plain), slides, reasons, hasWhy: !!w, threads: threadsText(sentence, credit) };
 }
 
 // ---------- the obscure carousel ----------
@@ -395,7 +414,8 @@ async function buildObscure(entryTitle, cur, dir, tmp) {
   // Slide 1 plus at least one more slide (a list entry can be slide 1 + extra slides only).
   if (!cur.slide1 || !cur.slide1.text) errors.push('curated entry is missing slide1');
   if (![cur.slide2, cur.slide3, ...(cur.extraSlides || [])].some(Boolean)) errors.push('curated entry needs at least one slide after slide 1');
-  return { kind: 'obscure', title, caption, slides, reasons, errors };
+  const threads = threadsText(cur.threads || firstSentence(cur.slide1 && cur.slide1.text), credits[0]);
+  return { kind: 'obscure', title, caption, slides, reasons, errors, threads };
 }
 
 // ---------- scheduling ----------
@@ -439,11 +459,11 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const norm = s => String(s || '').replace(/\s+/g, ' ').trim();
 const sameText = (a, b) => norm(a).slice(0, 120) === norm(b).slice(0, 120);
 
-async function listPosts(state, day) {
+async function listPosts(state, day, accountId = IG_ACCOUNT_ID) {
   const posts = [];
   for (let page = 0; page < 5; page++) {
     const q = new URLSearchParams({ state, page: String(page), from: addDays(day, -1), to: addDays(day, 2) });
-    q.append('account_ids[]', IG_ACCOUNT_ID);
+    q.append('account_ids[]', accountId);
     const j = await publer('GET', `/posts?${q}`);
     posts.push(...(j.posts || []));
     if (!j.total_pages || page + 1 >= j.total_pages) break;
@@ -465,6 +485,15 @@ function payloadFor(post, media) {
     // Several photos in one "photo" post make an Instagram carousel ("carousel" errors in Publer).
     networks: { instagram: { type: 'photo', text: post.caption, media: media.map((m, i) => ({ id: m.id, path: m.path, type: 'photo', alt_text: post.slides[i].alt.slice(0, 500) })) } },
     accounts: [account],
+  }] } };
+}
+
+// Threads: a photo post with only the first slide (the carousel stays on Instagram).
+function threadsPayloadFor(post, media) {
+  const m = media[0];
+  return { bulk: { state: post.state, posts: [{
+    networks: { threads: { type: 'photo', text: post.threads, media: [{ id: m.id, path: m.path, type: 'photo', alt_text: post.slides[0].alt.slice(0, 500) }] } },
+    accounts: [{ id: THREADS_ACCOUNT_ID, scheduled_at: post.scheduledAt }],
   }] } };
 }
 
@@ -503,6 +532,32 @@ async function publish(post, day) {
   for (let i = 0; i < 6; i++) {
     const found = (await listPosts(state, day)).find(p => sameText(p.text, post.caption));
     if (found) { console.log(`  ${label}: ${state} for ${found.scheduled_at || post.scheduledAt} (post ${found.id}).`); return; }
+    await sleep(5000);
+  }
+  throw new Error(`${label} was sent but isn't in Publer's ${state} posts`);
+}
+
+// Same post on Threads, scheduled at the same time. Independent of the Instagram step: a failure
+// on one never stops the other, and a re-run skips whatever is already in Publer.
+async function publishThreads(post, day) {
+  const label = `threads ${post.kind} "${post.title}"`;
+  const existing = await listPosts('all', day, THREADS_ACCOUNT_ID);
+  const dup = existing.find(p => sameText(p.text, post.threads) && !/failed|deleted/.test(p.state || ''));
+  if (dup) { console.log(`  ${label}: already in Publer (${dup.state} ${dup.scheduled_at || ''}), skipping.`); return; }
+  const taken = existing.filter(p => p.scheduled_at).map(p => Date.parse(p.scheduled_at));
+  let t = Date.parse(post.scheduledAt);
+  while (taken.some(x => Math.abs(x - t) < 90e3)) t += 2 * 60e3;
+  const sendAt = isoPacific(new Date(t));
+
+  const media = [await upload(post.slides[0].png)];
+  const res = await publer('POST', '/posts/schedule', threadsPayloadFor({ ...post, scheduledAt: sendAt }, media));
+  if (!res.job_id) throw new Error(`No job_id for ${label}: ${JSON.stringify(res).slice(0, 300)}`);
+  await waitForJob(res.job_id);
+
+  const state = post.state === 'draft' ? 'draft' : 'scheduled';
+  for (let i = 0; i < 6; i++) {
+    const found = (await listPosts(state, day, THREADS_ACCOUNT_ID)).find(p => sameText(p.text, post.threads));
+    if (found) { console.log(`  ${label}: ${state} for ${found.scheduled_at || sendAt} (post ${found.id}).`); return; }
     await sleep(5000);
   }
   throw new Error(`${label} was sent but isn't in Publer's ${state} posts`);
@@ -593,19 +648,24 @@ async function main() {
   for (const p of posts) {
     console.log(`\n[${p.kind}] ${p.title} → ${p.state} at ${p.scheduledAt}${p.reasons.length ? ` (flags: ${p.reasons.join('; ')})` : ''}`);
     p.slides.forEach(s => console.log(`  ${path.relative(ROOT, s.png)}  ${s.fit.issues.length ? 'ISSUES: ' + s.fit.issues.join(', ') : 'fits'}`));
+    if (p.threads && THREADS_ACCOUNT_ID) console.log('  threads: ' + p.threads.replace(/\n/g, '\n           '));
     console.log('  caption: ' + p.caption.replace(/\n/g, '\n           '));
   }
   if (MODE !== 'post') return;
 
   const toSend = posts.filter(p => !(p.errors && p.errors.length));
   if (DRY) {
-    for (const p of toSend) console.log(`\nDRY RUN ${p.kind} payload:\n` + JSON.stringify(payloadFor(p, p.slides.map((_, i) => ({ id: `<media ${i + 1}>`, path: `<path ${i + 1}>` }))), null, 2));
+    for (const p of toSend) {
+      console.log(`\nDRY RUN ${p.kind} payload:\n` + JSON.stringify(payloadFor(p, p.slides.map((_, i) => ({ id: `<media ${i + 1}>`, path: `<path ${i + 1}>` }))), null, 2));
+      if (THREADS_ACCOUNT_ID) console.log(`\nDRY RUN ${p.kind} Threads payload:\n` + JSON.stringify(threadsPayloadFor(p, [{ id: '<media 1>', path: '<path 1>' }]), null, 2));
+    }
     return;
   }
   if (!KEY) throw new Error('PUBLER_API_KEY is not set');
   let failed = posts.length !== toSend.length;
   for (const p of toSend) {
     try { await publish(p, day); } catch (e) { failed = true; fail(e.message); }
+    if (THREADS_ACCOUNT_ID) { try { await publishThreads(p, day); } catch (e) { failed = true; fail(e.message); } }
   }
   if (failed) process.exitCode = 1;
 }
