@@ -57,5 +57,5 @@ Scripts and people both read this file, so each rule is one short line.
 ## Threads
 - Same posts as Instagram, same time (Threads is scheduled through Publer when the THREADS_ACCOUNT_ID variable is set).
 - One sentence plus the first slide's image. No view counts, hashtags, or emoji. Never say "yesterday".
-- Trending: the first bullet of why.json (or `threads` there to override). Obscure: the first sentence of slide 1 (or `threads` in obscure-slides.json to override).
-- The image credit goes on its own line under the sentence.
+- Trending: the first bullet of why.json (or `threads` there to override). Obscure: the fun-fact sentence of the Instagram caption (or `threads` in obscure-slides.json to override).
+- No image credit line on Threads; the credit lives on the website.

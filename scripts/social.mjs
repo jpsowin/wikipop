@@ -8,9 +8,9 @@
 // If the job runs late, the first post goes out 10 minutes from now and the second 5 minutes after.
 // Rules for the copy and images live in social/RULES.md.
 // Threads: when THREADS_ACCOUNT_ID is set (a GitHub Actions variable, so the id stays out of the repo),
-// each post also goes to Threads through the same Publer call: one sentence plus the first slide's image,
+// each post also goes to Threads through the same Publer call: one sentence (no photo credit) plus the first slide's image,
 // at the same time as the Instagram post. An obscure entry may set `threads` (one sentence) in
-// data/obscure-slides.json to override the default (the first sentence of slide 1).
+// data/obscure-slides.json to override the default (the fun-fact sentence of its Instagram caption).
 //
 // Usage:
 //   node scripts/social.mjs render                   today's pair → social/out/<date>/ (PNGs + post.json)
@@ -255,10 +255,17 @@ function firstSentence(text) {
   const t = plain(text).replace(/\s+/g, ' ').trim();
   return extractSentences(t)[0] || t;
 }
-function threadsText(sentence, credit) {
+// The photo credit stays on the website and the Instagram caption, not on Threads.
+function threadsText(sentence) {
   const s = plain(sentence).trim();
-  const body = s.length > THREADS_MAX ? plain(trimTo(s, THREADS_MAX)) : s;
-  return credit ? `${body}\n\n${credit}` : body;
+  return s.length > THREADS_MAX ? plain(trimTo(s, THREADS_MAX)) : s;
+}
+// The punchy line of an Instagram caption: "Title: the fun fact." → "The fun fact."
+function captionSentence(caption, title) {
+  let t = String(caption || '').trim();
+  if (t.startsWith(title + ':')) t = t.slice(title.length + 1).trim();
+  t = firstSentence(t);
+  return t.charAt(0).toUpperCase() + t.slice(1);
 }
 
 // ---------- rendering ----------
@@ -368,7 +375,7 @@ async function buildTrending(article, why, dir, tmp) {
   // The owner looked at it and said post it: no automatic holds.
   if (why && why.approved === true) reasons.length = 0;
   const sentence = why && why.threads ? why.threads : firstSentence(w ? mdToMarked(w.bullets[0]) : first);
-  return { kind: 'trending', title, caption, hook, bullets: bullets.map(plain), slides, reasons, hasWhy: !!w, threads: threadsText(sentence, credit) };
+  return { kind: 'trending', title, caption, hook, bullets: bullets.map(plain), slides, reasons, hasWhy: !!w, threads: threadsText(sentence) };
 }
 
 // ---------- the obscure carousel ----------
@@ -414,7 +421,7 @@ async function buildObscure(entryTitle, cur, dir, tmp) {
   // Slide 1 plus at least one more slide (a list entry can be slide 1 + extra slides only).
   if (!cur.slide1 || !cur.slide1.text) errors.push('curated entry is missing slide1');
   if (![cur.slide2, cur.slide3, ...(cur.extraSlides || [])].some(Boolean)) errors.push('curated entry needs at least one slide after slide 1');
-  const threads = threadsText(cur.threads || firstSentence(cur.slide1 && cur.slide1.text), credits[0]);
+  const threads = threadsText(cur.threads || captionSentence(cur.caption, title) || firstSentence(cur.slide1 && cur.slide1.text));
   return { kind: 'obscure', title, caption, slides, reasons, errors, threads };
 }
 
