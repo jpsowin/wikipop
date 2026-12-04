@@ -9,6 +9,14 @@ on:
         description: "Render only and print what would be sent to Publer"
         type: boolean
         default: false
+      threads_only:
+        description: "Only post to Threads (Instagram already has these posts)"
+        type: boolean
+        default: false
+      obscure:
+        description: "Use this obscure entry (exact title) instead of today's pick"
+        type: string
+        default: ""
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -30,11 +38,15 @@ jobs:
         env:
           PUBLER_API_KEY: ${{ secrets.PUBLER_API_KEY }}
           THREADS_ACCOUNT_ID: ${{ vars.THREADS_ACCOUNT_ID }}
+          OBSCURE: ${{ inputs.obscure }}
         run: |
+          ARGS=()
+          [ "${{ inputs.threads_only }}" = "true" ] && ARGS+=(--threads-only)
+          [ -n "$OBSCURE" ] && ARGS+=(--obscure "$OBSCURE")
           if [ "${{ inputs.dry_run }}" = "true" ]; then
-            node scripts/social.mjs post --dry-run
+            node scripts/social.mjs post --dry-run "${ARGS[@]}"
           elif [ -n "$PUBLER_API_KEY" ]; then
-            node scripts/social.mjs post
+            node scripts/social.mjs post "${ARGS[@]}"
           else
             echo "::error::PUBLER_API_KEY isn't set."
             exit 1

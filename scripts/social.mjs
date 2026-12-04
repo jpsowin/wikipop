@@ -51,6 +51,7 @@ const PUBLER = 'https://app.publer.com/api/v1';
 const WORKSPACE_ID = '6aed2a8d29e54cb125898f16';
 const IG_ACCOUNT_ID = '6aed306842d3fcd3bde900b3';
 const THREADS_ACCOUNT_ID = process.env.THREADS_ACCOUNT_ID || '';
+const THREADS_GAP_MS = 60 * 60e3; // the obscure Threads post goes out an hour after the WikiPop one
 const THREADS_MAX = 280; // Threads allows 500; one short sentence reads better
 const TZ = 'America/Los_Angeles';
 const FIRST_SLOT = [8, 0]; // 8:00 AM Pacific
@@ -64,6 +65,7 @@ const flag = name => argv.includes(name);
 const opt = name => { const i = argv.indexOf(name); return i >= 0 ? argv[i + 1] : undefined; };
 const MODE = argv.find(a => a === 'render' || a === 'post') || 'render';
 const DRY = flag('--dry-run');
+const THREADS_ONLY = flag('--threads-only'); // leave Instagram alone (it may already have these posts)
 const DATE_ARG = opt('--date');
 const OBSCURE_ARG = opt('--obscure');
 const GH = !!process.env.GITHUB_ACTIONS;
@@ -500,7 +502,7 @@ function threadsPayloadFor(post, media) {
   const m = media[0];
   return { bulk: { state: post.state, posts: [{
     networks: { threads: { type: 'photo', text: post.threads, media: [{ id: m.id, path: m.path, type: 'photo', alt_text: post.slides[0].alt.slice(0, 500) }] } },
-    accounts: [{ id: THREADS_ACCOUNT_ID, scheduled_at: post.scheduledAt }],
+    accounts: [{ id: THREADS_ACCOUNT_ID, scheduled_at: post.threadsAt || post.scheduledAt }],
   }] } };
 }
 
@@ -552,7 +554,7 @@ async function publishThreads(post, day) {
   const dup = existing.find(p => sameText(p.text, post.threads) && !/failed|deleted/.test(p.state || ''));
   if (dup) { console.log(`  ${label}: already in Publer (${dup.state} ${dup.scheduled_at || ''}), skipping.`); return; }
   const taken = existing.filter(p => p.scheduled_at).map(p => Date.parse(p.scheduled_at));
-  let t = Date.parse(post.scheduledAt);
+  let t = Date.parse(post.threadsAt || post.scheduledAt);
   while (taken.some(x => Math.abs(x - t) < 90e3)) t += 2 * 60e3;
   const sendAt = isoPacific(new Date(t));
 
@@ -606,6 +608,7 @@ async function main() {
   const HOLD_FOR_REVIEW = false;
   trending.state = (HOLD_FOR_REVIEW && trending.reasons.length) || (why[article.date] && why[article.date].hard === true) ? 'draft' : 'scheduled';
   trending.scheduledAt = isoPacific(t1);
+  trending.threadsAt = trending.scheduledAt;
   posts.push(trending);
 
   // 2) Obscure: the entry the build pinned to that day's article (same one as the site and email);
@@ -624,6 +627,7 @@ async function main() {
     if (trending.state === 'draft') obscure.reasons.push('waiting for the WikiPop post, which is held for review');
     obscure.state = (HOLD_FOR_REVIEW && obscure.reasons.length) || cur.hard || trending.state === 'draft' ? 'draft' : 'scheduled';
     obscure.scheduledAt = isoPacific(t2);
+    obscure.threadsAt = isoPacific(new Date(t1.getTime() + THREADS_GAP_MS));
     if (obscure.errors.length) fail(`Obscure "${oTitle}" won't post: ${obscure.errors.join('; ')}`);
     posts.push(obscure);
   }
@@ -655,7 +659,7 @@ async function main() {
   for (const p of posts) {
     console.log(`\n[${p.kind}] ${p.title} → ${p.state} at ${p.scheduledAt}${p.reasons.length ? ` (flags: ${p.reasons.join('; ')})` : ''}`);
     p.slides.forEach(s => console.log(`  ${path.relative(ROOT, s.png)}  ${s.fit.issues.length ? 'ISSUES: ' + s.fit.issues.join(', ') : 'fits'}`));
-    if (p.threads && THREADS_ACCOUNT_ID) console.log('  threads: ' + p.threads.replace(/\n/g, '\n           '));
+    if (p.threads && THREADS_ACCOUNT_ID) console.log(`  threads at ${p.threadsAt || p.scheduledAt}: ` + p.threads.replace(/\n/g, '\n           '));
     console.log('  caption: ' + p.caption.replace(/\n/g, '\n           '));
   }
   if (MODE !== 'post') return;
@@ -663,7 +667,7 @@ async function main() {
   const toSend = posts.filter(p => !(p.errors && p.errors.length));
   if (DRY) {
     for (const p of toSend) {
-      console.log(`\nDRY RUN ${p.kind} payload:\n` + JSON.stringify(payloadFor(p, p.slides.map((_, i) => ({ id: `<media ${i + 1}>`, path: `<path ${i + 1}>` }))), null, 2));
+      if (!THREADS_ONLY) console.log(`\nDRY RUN ${p.kind} payload:\n` + JSON.stringify(payloadFor(p, p.slides.map((_, i) => ({ id: `<media ${i + 1}>`, path: `<path ${i + 1}>` }))), null, 2));
       if (THREADS_ACCOUNT_ID) console.log(`\nDRY RUN ${p.kind} Threads payload:\n` + JSON.stringify(threadsPayloadFor(p, [{ id: '<media 1>', path: '<path 1>' }]), null, 2));
     }
     return;
@@ -671,7 +675,7 @@ async function main() {
   if (!KEY) throw new Error('PUBLER_API_KEY is not set');
   let failed = posts.length !== toSend.length;
   for (const p of toSend) {
-    try { await publish(p, day); } catch (e) { failed = true; fail(e.message); }
+    if (!THREADS_ONLY) try { await publish(p, day); } catch (e) { failed = true; fail(e.message); }
     if (THREADS_ACCOUNT_ID) { try { await publishThreads(p, day); } catch (e) { failed = true; fail(e.message); } }
   }
   if (failed) process.exitCode = 1;
