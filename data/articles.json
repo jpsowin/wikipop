@@ -57654,5 +57654,92 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Chi_McBride",
+    "views": 351483,
+    "rank": 7,
+    "type": "standard",
+    "extract": "Kenneth \"Chi\" McBride was an American actor. He appeared in several films, where he was known primarily as a character actor, and in television, where he had numerous starring roles.",
+    "description": "American actor (1961–2026)",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Chi_McBride_2.jpg/330px-Chi_McBride_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Chi_McBride",
+    "top10": [
+      {
+        "rank": 4,
+        "title": "Warren_Buffett",
+        "views": 468121,
+        "description": "American investor and philanthropist (1930–2026)",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+      },
+      {
+        "rank": 5,
+        "title": "Michael_Caine",
+        "views": 392694,
+        "description": "English actor (1933–2026)",
+        "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+      },
+      {
+        "rank": 6,
+        "title": "Prairie_madness",
+        "views": 352365,
+        "description": "Mental suffering among settlers of the North American plains",
+        "url": "https://en.wikipedia.org/wiki/Prairie_madness"
+      },
+      {
+        "rank": 7,
+        "title": "Chi_McBride",
+        "views": 351483,
+        "description": "American actor (1961–2026)",
+        "url": "https://en.wikipedia.org/wiki/Chi_McBride"
+      },
+      {
+        "rank": 8,
+        "title": "Shakira_Caine",
+        "views": 170634,
+        "description": "Guyanese-British actress and fashion model (born 1947)",
+        "url": "https://en.wikipedia.org/wiki/Shakira_Caine"
+      },
+      {
+        "rank": 9,
+        "title": "Jensen_Huang",
+        "views": 170058,
+        "description": "Taiwanese-American business executive (born 1963)",
+        "url": "https://en.wikipedia.org/wiki/Jensen_Huang"
+      },
+      {
+        "rank": 11,
+        "title": "Deaths_in_2026",
+        "views": 151730,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 12,
+        "title": "Ramayana:_Part_1",
+        "views": 116215,
+        "description": "Indian film by Nitesh Tiwari",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+      },
+      {
+        "rank": 13,
+        "title": "List_of_highest-grossing_Indian_films",
+        "views": 103731,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films"
+      },
+      {
+        "rank": 14,
+        "title": "Nidal_Hasan",
+        "views": 94171,
+        "description": "American convicted mass murderer (born 1970)",
+        "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+      }
+    ],
+    "skipped": [
+      "Prairie_madness"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Oil_futures_drunk-trading_incident"
   }
 ]

@@ -1846,7 +1846,9 @@
     "url": "https://en.wikipedia.org/wiki/Oil_futures_drunk-trading_incident",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/68/A_Pint_of_Beer_-_geograph.org.uk_-_348761.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "socialImage": "File:A Pint of Beer - geograph.org.uk - 348761.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "In the early morning of 30 June 2009, Steven Perkins, an employee of London-based PVM Oil Futures, traded 7 million barrels of oil – worth approximately US$520 million – while drunk. These unauthorised trades caused the price of Brent Crude oil to rise by over $1.50 a barrel within a short period of time, a trend generally associated with major geopolitical events, before dropping rapidly. As a result of the trading, PVM Oil Futures suffered losses of almost $10 million and Perkins was dismissed, later being banned from trading by the Financial Services Authority (FSA).",
+    "description": "2009 event that cause significant fluctuation in oil prices"
   },
   {
     "title": "Darwin (monkey)",

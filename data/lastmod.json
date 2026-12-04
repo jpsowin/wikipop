@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "1bbc43cd7839107f",
-  "lastmod": "2026-12-03"
+  "hash": "1d751b598f95bfce",
+  "lastmod": "2026-12-04"
  },
  "archive.html": {
-  "hash": "7398c94407a49505",
-  "lastmod": "2026-12-03"
+  "hash": "553e80a1181b605f",
+  "lastmod": "2026-12-04"
  },
  "explore.html": {
-  "hash": "7539a297d1ca0ac1",
-  "lastmod": "2026-12-03"
+  "hash": "b305b858b040abf7",
+  "lastmod": "2026-12-04"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -108,16 +108,16 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-10/": {
-  "hash": "aac45c5a1b60fa29",
-  "lastmod": "2026-12-03"
+  "hash": "9b5c00382f41cd41",
+  "lastmod": "2026-12-04"
  },
  "month/2026-11/": {
   "hash": "4c8f8fbd29c79073",
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "35e92844df597693",
-  "lastmod": "2026-12-03"
+  "hash": "b61608b955e69e83",
+  "lastmod": "2026-12-04"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "df69d26afed05011",
@@ -2904,7 +2904,11 @@
   "lastmod": "2026-12-03"
  },
  "day/2026-12-02-warren-buffett/": {
-  "hash": "877947c83c6bfa51",
-  "lastmod": "2026-12-03"
+  "hash": "ca1711e2915383dc",
+  "lastmod": "2026-12-04"
+ },
+ "day/2026-12-03-chi-mcbride/": {
+  "hash": "00e2f230974c39de",
+  "lastmod": "2026-12-04"
  }
 }

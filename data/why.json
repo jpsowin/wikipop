@@ -1762,5 +1762,23 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-03T09:20:10.674Z"
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "title": "Chi_McBride",
+    "show": true,
+    "confidence": 95,
+    "bullets": [
+      "Chi McBride, who played Captain Lou Grover on [Hawaii Five-0](https://en.wikipedia.org/wiki/Hawaii_Five-0_(2010_TV_series)) and Principal Harper on [Boston Public](https://en.wikipedia.org/wiki/Boston_Public), [died at 65](https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635/).",
+      "Before acting, he was a billing clerk whose hit novelty song about the [Mike Tyson](https://en.wikipedia.org/wiki/Mike_Tyson)–[Robin Givens](https://en.wikipedia.org/wiki/Robin_Givens) marriage won him a record deal.",
+      "[Pushing Daisies](https://en.wikipedia.org/wiki/Pushing_Daisies) creator [Bryan Fuller](https://en.wikipedia.org/wiki/Bryan_Fuller) and author [Harlan Coben](https://en.wikipedia.org/wiki/Harlan_Coben) were among those sharing [tributes](https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867/), and a co-star called him \"A true Actor's Actor.\""
+    ],
+    "hook": "of Hawaii Five-0 and Boston Public has died at 65.",
+    "sources": [
+      "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635/",
+      "https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-04T08:10:12.171Z"
   }
 }
