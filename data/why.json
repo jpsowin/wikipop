@@ -1780,5 +1780,21 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-04T08:10:12.171Z"
+  },
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "title": "Maatrubhumi:_May_War_Rest_in_Peace",
+    "show": true,
+    "confidence": 88,
+    "bullets": [
+      "[Salman Khan](https://en.wikipedia.org/wiki/Salman_Khan) plays an army officer in this war drama, loosely based on the [2020 China–India skirmishes](https://en.wikipedia.org/wiki/2020_China%E2%80%93India_skirmishes), which opened in theaters Friday.",
+      "His character is loosely modeled on [B. Santosh Babu](https://en.wikipedia.org/wiki/B._Santosh_Babu), who led the Indian troops in that clash.",
+      "It's also the last screen appearance of [Prashant Tamang](https://en.wikipedia.org/wiki/Prashant_Tamang), who died in January.",
+      "Fun twist for a war film: Salman sings one of the songs himself, a number called \"Teri Sexy Beauty.\""
+    ],
+    "hook": "opened with Salman Khan playing an army officer in a war drama.",
+    "sources": [],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-05T16:33:15.395Z"
   }
 }

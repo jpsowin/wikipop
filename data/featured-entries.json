@@ -1853,9 +1853,11 @@
   {
     "title": "Darwin (monkey)",
     "url": "https://en.wikipedia.org/wiki/Darwin_(monkey)",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/30/Darwin-IkeaMonkey.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/3/30/Darwin-IkeaMonkey.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "socialImage": "File:Darwin-IkeaMonkey.png",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Darwin, colloquially referred to as the Ikea Monkey, is a male Japanese macaque who attracted international media attention in 2012 after images of him wandering an IKEA store in North York, Ontario, Canada, went viral. Darwin was determined to be a prohibited exotic pet and surrendered to Story Book Farm, an Ontario-based animal sanctuary where he now resides. A lawsuit brought by Darwin's former owner against Story Book Farm to return the animal was dismissed in 2013.",
+    "description": "\"Ikea Monkey\" who went viral"
   },
   {
     "title": "Action Park",

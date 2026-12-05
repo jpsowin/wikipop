@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "1d751b598f95bfce",
-  "lastmod": "2026-12-04"
+  "hash": "ec85cea436e22b01",
+  "lastmod": "2026-12-05"
  },
  "archive.html": {
-  "hash": "553e80a1181b605f",
-  "lastmod": "2026-12-04"
+  "hash": "a97acc830c20b9fd",
+  "lastmod": "2026-12-05"
  },
  "explore.html": {
-  "hash": "b305b858b040abf7",
-  "lastmod": "2026-12-04"
+  "hash": "0de30c894e9d91ae",
+  "lastmod": "2026-12-05"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -2908,7 +2908,11 @@
   "lastmod": "2026-12-04"
  },
  "day/2026-12-03-chi-mcbride/": {
-  "hash": "00e2f230974c39de",
-  "lastmod": "2026-12-04"
+  "hash": "a6e4736927886ffa",
+  "lastmod": "2026-12-05"
+ },
+ "day/2026-12-04-maatrubhumi-may-war-rest-in-peace/": {
+  "hash": "f10ccc7147f2a771",
+  "lastmod": "2026-12-05"
  }
 }
