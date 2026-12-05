@@ -1,0 +1,249 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >
+  Wikipop newsletter on Amazon SES: subscriber list, signup endpoint (Lambda
+  function URL), a send-only role for GitHub Actions, and a monthly cost cap
+  that switches the newsletter roles off automatically at 100% of budget.
+
+Parameters:
+  GitHubRepo:
+    Type: String
+    Default: jpsowin/wikipop
+  SiteOrigin:
+    Type: String
+    Default: https://wikipop.sowin.io
+  MonthlyBudgetUsd:
+    Type: Number
+    Default: 75
+  AlertEmail:
+    Type: String
+    NoEcho: true
+    Description: Where budget alerts go. Passed in from a GitHub secret, never committed.
+
+Resources:
+  # ---------- Subscriber list ----------
+  ContactList:
+    Type: AWS::SES::ContactList
+    Properties:
+      ContactListName: wikipop
+      Description: Wikipop daily newsletter
+      Topics:
+        - TopicName: daily
+          DisplayName: Wikipop daily email
+          Description: One email a day about what is trending on Wikipedia
+          DefaultSubscriptionStatus: OPT_IN
+
+  # ---------- Signup endpoint ----------
+  SignupRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: wikipop-signup
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: add-contacts
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [ses:CreateContact, ses:GetContact]
+                Resource: !Sub arn:aws:ses:${AWS::Region}:${AWS::AccountId}:contact-list/wikipop
+
+  SignupFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: wikipop-signup
+      Runtime: python3.12
+      Handler: index.handler
+      Role: !GetAtt SignupRole.Arn
+      Timeout: 10
+      MemorySize: 128
+      Environment:
+        Variables:
+          LIST_NAME: wikipop
+          TOPIC_NAME: daily
+          SITE_ORIGIN: !Ref SiteOrigin
+      Code:
+        ZipFile: |
+          import base64, json, os, re
+          from urllib.parse import parse_qs
+          import boto3
+
+          ses = boto3.client("sesv2")
+          LIST_NAME = os.environ["LIST_NAME"]
+          TOPIC = os.environ["TOPIC_NAME"]
+          SITE = os.environ["SITE_ORIGIN"]
+          EMAIL = re.compile(r"^[^@\s]{1,64}@[^@\s]{1,190}\.[^@\s]{2,}$")
+          META_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "fbclid", "landing", "placement"]
+
+
+          def respond(status, body="", location=None):
+              headers = {"content-type": "text/plain"}
+              if location:
+                  headers["location"] = location
+              return {"statusCode": status, "headers": headers, "body": body}
+
+
+          def handler(event, context):
+              raw = event.get("body") or ""
+              if event.get("isBase64Encoded"):
+                  raw = base64.b64decode(raw).decode("utf-8", "replace")
+              ctype = (event.get("headers") or {}).get("content-type", "")
+              if "json" in ctype:
+                  data = json.loads(raw or "{}")
+              else:
+                  data = {k: v[0] for k, v in parse_qs(raw).items()}
+              is_form = "json" not in ctype
+
+              if data.get("website"):  # honeypot field, humans leave it empty
+                  return respond(303, location=SITE + "/?subscribed=1") if is_form else respond(200, "ok")
+
+              email = str(data.get("email", "")).strip().lower()
+              if not EMAIL.match(email) or len(email) > 254:
+                  return respond(303, location=SITE + "/?subscribe_error=1") if is_form else respond(400, "bad email")
+
+              meta = {}
+              for k in META_KEYS:
+                  v = data.get("metadata__" + k) or data.get(k)
+                  if v:
+                      meta[k] = str(v)[:120]
+              try:
+                  ses.create_contact(
+                      ContactListName=LIST_NAME,
+                      EmailAddress=email,
+                      TopicPreferences=[{"TopicName": TOPIC, "SubscriptionStatus": "OPT_IN"}],
+                      UnsubscribeAll=False,
+                      AttributesData=json.dumps(meta),
+                  )
+              except ses.exceptions.AlreadyExistsException:
+                  pass  # already on the list (or unsubscribed: we never silently re-subscribe)
+              return respond(303, location=SITE + "/?subscribed=1") if is_form else respond(200, "ok")
+
+  SignupUrl:
+    Type: AWS::Lambda::Url
+    Properties:
+      TargetFunctionArn: !GetAtt SignupFunction.Arn
+      AuthType: NONE
+      Cors:
+        AllowOrigins: [!Ref SiteOrigin]
+        AllowMethods: [POST]
+        AllowHeaders: [content-type]
+        MaxAge: 3600
+
+  SignupUrlPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref SignupFunction
+      Action: lambda:InvokeFunctionUrl
+      Principal: "*"
+      FunctionUrlAuthType: NONE
+
+  # ---------- Sender role for GitHub Actions (main branch only) ----------
+  SendRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: wikipop-newsletter-send
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action: sts:AssumeRoleWithWebIdentity
+            Principal:
+              Federated: !Sub arn:aws:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+              StringLike:
+                token.actions.githubusercontent.com:sub: !Sub repo:${GitHubRepo}:ref:refs/heads/main
+      Policies:
+        - PolicyName: send-newsletter
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [ses:SendEmail, ses:SendBulkEmail]
+                Resource:
+                  - !Sub arn:aws:ses:${AWS::Region}:${AWS::AccountId}:identity/wikipop.sowin.io
+                  - !Sub arn:aws:ses:${AWS::Region}:${AWS::AccountId}:identity/*
+                  - !Sub arn:aws:ses:${AWS::Region}:${AWS::AccountId}:contact-list/wikipop
+              - Effect: Allow
+                Action: [ses:ListContacts, ses:GetContactList, ses:GetContact]
+                Resource: !Sub arn:aws:ses:${AWS::Region}:${AWS::AccountId}:contact-list/wikipop
+
+  # ---------- Cost cap ----------
+  Budget:
+    Type: AWS::Budgets::Budget
+    Properties:
+      Budget:
+        BudgetName: wikipop-monthly-cap
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit:
+          Amount: !Ref MonthlyBudgetUsd
+          Unit: USD
+      NotificationsWithSubscribers:
+        - Notification:
+            NotificationType: ACTUAL
+            ComparisonOperator: GREATER_THAN
+            Threshold: 80
+            ThresholdType: PERCENTAGE
+          Subscribers:
+            - SubscriptionType: EMAIL
+              Address: !Ref AlertEmail
+
+  BudgetActionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: wikipop-budget-action
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: budgets.amazonaws.com }
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: attach-deny-all
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [iam:AttachRolePolicy, iam:DetachRolePolicy]
+                Resource:
+                  - !GetAtt SendRole.Arn
+                  - !GetAtt SignupRole.Arn
+                Condition:
+                  ArnEquals:
+                    iam:PolicyARN: arn:aws:iam::aws:policy/AWSDenyAll
+
+  BudgetShutoff:
+    Type: AWS::Budgets::BudgetsAction
+    DependsOn: Budget
+    Properties:
+      BudgetName: wikipop-monthly-cap
+      NotificationType: ACTUAL
+      ActionType: APPLY_IAM_POLICY
+      ApprovalModel: AUTOMATIC
+      ExecutionRoleArn: !GetAtt BudgetActionRole.Arn
+      ActionThreshold:
+        Type: PERCENTAGE
+        Value: 100
+      Definition:
+        IamActionDefinition:
+          PolicyArn: arn:aws:iam::aws:policy/AWSDenyAll
+          Roles: [!Ref SendRole, !Ref SignupRole]
+      Subscribers:
+        - Type: EMAIL
+          Address: !Ref AlertEmail
+
+Outputs:
+  SignupFunctionUrl:
+    Description: Where the site's signup form posts to
+    Value: !GetAtt SignupUrl.FunctionUrl
+  SendRoleArn:
+    Value: !GetAtt SendRole.Arn

@@ -1,0 +1,49 @@
+name: AWS deploy
+
+# Manual only. Deploys aws/wikipop-newsletter.yaml (subscriber list, signup
+# function, send role, cost cap). Signs in with short-lived OIDC credentials;
+# the role only trusts this repo's main branch.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  AWS_REGION: us-east-1
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sign in to AWS
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Deploy stack
+        env:
+          ALERT_EMAIL: ${{ secrets.TEST_EMAIL }}
+        run: |
+          aws cloudformation deploy \
+            --stack-name wikipop-newsletter \
+            --template-file aws/wikipop-newsletter.yaml \
+            --capabilities CAPABILITY_NAMED_IAM \
+            --no-fail-on-empty-changeset \
+            --parameter-overrides "AlertEmail=${ALERT_EMAIL}"
+
+      - name: Show stack events on failure
+        if: failure()
+        run: |
+          aws cloudformation describe-stack-events --stack-name wikipop-newsletter \
+            --query "StackEvents[?contains(ResourceStatus,'FAILED')].[LogicalResourceId,ResourceStatusReason]" --output text | head -20
+
+      - name: Outputs
+        run: |
+          aws cloudformation describe-stacks --stack-name wikipop-newsletter \
+            --query "Stacks[0].Outputs[?OutputKey=='SignupFunctionUrl'].OutputValue" --output text
