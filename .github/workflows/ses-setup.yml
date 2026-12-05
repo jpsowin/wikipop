@@ -1,0 +1,55 @@
+name: SES setup
+
+# Manual only. Checks the Amazon SES sender setup and, when asked, requests
+# production access. Signs in to AWS with short-lived credentials (OIDC); the
+# role only trusts this repo's main branch. No keys are stored anywhere.
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: What to do
+        type: choice
+        default: status
+        options:
+          - status
+          - request-production-access
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  AWS_REGION: us-east-1
+  SES_DOMAIN: wikipop.sowin.io
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sign in to AWS
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Request production access
+        if: inputs.action == 'request-production-access'
+        run: |
+          aws sesv2 put-account-details \
+            --production-access-enabled \
+            --mail-type MARKETING \
+            --website-url "https://${SES_DOMAIN}" \
+            --use-case-description "Daily newsletter for ${SES_DOMAIN}: one email a day to people who signed up on the site, each with a working unsubscribe link and one-click unsubscribe header. Bounces and complaints are suppressed automatically." \
+            --contact-language EN
+
+      - name: Sender status
+        run: |
+          echo "Domain identity:"
+          aws sesv2 get-email-identity --email-identity "$SES_DOMAIN" \
+            --query '{VerifiedForSending:VerifiedForSending,DKIM:DkimAttributes.Status,MailFrom:MailFromAttributes.MailFromDomainStatus,MailFromDomain:MailFromAttributes.MailFromDomain}' \
+            --output table
+          echo "Account:"
+          aws sesv2 get-account \
+            --query '{ProductionAccess:ProductionAccessEnabled,SendingEnabled:SendingEnabled,Max24HourSend:SendQuota.Max24HourSend,MaxSendRate:SendQuota.MaxSendRate,ReviewStatus:Details.ReviewDetails.Status}' \
+            --output table
