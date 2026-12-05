@@ -14,6 +14,7 @@ on:
         options:
           - status
           - request-production-access
+          - verify-test-email
 
 permissions:
   id-token: write
@@ -42,6 +43,18 @@ jobs:
             --website-url "https://${SES_DOMAIN}" \
             --use-case-description "Daily newsletter for ${SES_DOMAIN}: one email a day to people who signed up on the site, each with a working unsubscribe link and one-click unsubscribe header. Bounces and complaints are suppressed automatically." \
             --contact-language EN
+
+      - name: Verify test email address
+        if: inputs.action == 'verify-test-email'
+        env:
+          TEST_EMAIL: ${{ secrets.TEST_EMAIL }}
+        run: |
+          # Sends SES's confirmation email to the test address. While SES is in
+          # the sandbox it can only send to confirmed addresses like this one.
+          aws sesv2 create-email-identity --email-identity "$TEST_EMAIL" \
+            || echo "Identity may already exist; checking status."
+          aws sesv2 get-email-identity --email-identity "$TEST_EMAIL" \
+            --query '{Verified:VerifiedForSending}' --output text
 
       - name: Sender status
         run: |
