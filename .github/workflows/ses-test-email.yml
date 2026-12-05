@@ -1,0 +1,48 @@
+name: SES test email
+
+# Manual only. Builds today's email and sends it through Amazon SES to ONE
+# address: the TEST_EMAIL secret. It never sends to the subscriber list.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  AWS_REGION: us-east-1
+
+jobs:
+  test-email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Sign in to AWS
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Put the test address on the list
+        # Needed so SES can add its unsubscribe link to the test email.
+        env:
+          TEST_EMAIL: ${{ secrets.TEST_EMAIL }}
+        run: |
+          aws sesv2 create-contact --contact-list-name wikipop --email-address "$TEST_EMAIL" \
+            --topic-preferences TopicName=daily,SubscriptionStatus=OPT_IN \
+            || echo "Already on the list."
+
+      - name: Install the AWS SDK
+        run: npm install --no-save @aws-sdk/client-sesv2@3
+
+      - name: Send test email through SES
+        env:
+          EMAIL_PROVIDER: ses
+          TEST_EMAIL_TO: ${{ secrets.TEST_EMAIL }}
+        run: node scripts/send-email.js

@@ -5,7 +5,12 @@ const https = require("https");
 const DATA_FILE = path.join(__dirname, "..", "data", "articles.json");
 const API_KEY = process.env.BUTTONDOWN_API_KEY;
 
-if (!API_KEY) {
+// EMAIL_PROVIDER=ses sends through Amazon SES instead of Buttondown. Safety
+// rule while we switch over: SES mode only ever sends to TEST_EMAIL_TO unless
+// SES_SEND_TO_LIST=yes is set, and no workflow sets that yet.
+const PROVIDER = process.env.EMAIL_PROVIDER || "buttondown";
+
+if (PROVIDER !== "ses" && !API_KEY) {
   console.error("BUTTONDOWN_API_KEY environment variable is required");
   process.exit(1);
 }
@@ -475,6 +480,17 @@ function zonedTime(dateStr, hour, timeZone) {
   return guess - tzOffsetMinutes(new Date(guess), timeZone) * 60000;
 }
 
+// Buttondown fills in {{ unsubscribe_url }}, the referral link and hosts the
+// logo. For SES: SES's own unsubscribe link, no referral, logo from our site.
+function adaptForSes(html) {
+  return html
+    .replace("<!-- buttondown-editor-mode: naked -->\n", "")
+    .replace(/\{\{ unsubscribe_url \}\}/g, "{{amazonSESUnsubscribeUrl}}")
+    .replace(/Know someone who'd like it\?[^<]*<a[^>]*>your invite link<\/a>\./, "Know someone who'd like it? Forward this email.")
+    .replace(/https:\/\/buttondown\.com\/wikipop\?referral_code=\{\{ subscriber\.referral_code \}\}/g, "https://wikipop.sowin.io/")
+    .replace(LOGO_URL, "https://wikipop.sowin.io/assets/email-logo.png");
+}
+
 async function main() {
   const todayStr = new Date().toISOString().slice(0, 10);
   const articles = JSON.parse(fs.readFileSync(DATA_FILE, "utf-8"));
@@ -536,6 +552,32 @@ async function main() {
     return;
   }
 
+  if (PROVIDER === "ses") {
+    const { listRecipients, sendTo } = require("./ses-send");
+    const html = adaptForSes(body);
+    const text = `${subject}\n\nRead today's WikiPop: ${dayAbsoluteUrl(latest)}\n\nUnsubscribe: {{amazonSESUnsubscribeUrl}}\n`;
+    const testTo = process.env.TEST_EMAIL_TO;
+    if (testTo) {
+      const testSubject = `[Test ${Math.floor(Math.random() * 9000) + 1000}] ${subject}`;
+      console.log("SES TEST MODE: sending to the test address only.");
+      const r = await sendTo({ subject: testSubject, html, text }, [testTo]);
+      if (r.failed) process.exit(1);
+      console.log("Test email sent.");
+      return;
+    }
+    if (process.env.SES_SEND_TO_LIST !== "yes") {
+      console.error("Refusing to send to the whole list: SES_SEND_TO_LIST is not set to yes.");
+      process.exit(1);
+    }
+    const recipients = await listRecipients();
+    console.log(`Sending to ${recipients.length} subscribers.`);
+    const r = await sendTo({ subject, html, text }, recipients);
+    console.log(`Sent ${r.sent}, failed ${r.failed}.`);
+    if (r.sent === 0) process.exit(1);
+    fs.writeFileSync(LAST_EMAIL_FILE, todayStr + "|" + latest.date + "\n");
+    return;
+  }
+
   const testEmailTo = process.env.TEST_EMAIL_TO;
   if (testEmailTo) {
     console.log(`TEST MODE: Creating draft and sending test to ${testEmailTo}`);
@@ -560,4 +602,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildComicEmailHtml };
+module.exports = { buildComicEmailHtml, adaptForSes };
