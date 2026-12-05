@@ -143,6 +143,15 @@ Resources:
       Principal: "*"
       FunctionUrlAuthType: NONE
 
+  # AWS now also requires lambda:InvokeFunction for public function URLs.
+  SignupInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref SignupFunction
+      Action: lambda:InvokeFunction
+      Principal: "*"
+      InvokedViaFunctionUrl: true
+
   # ---------- Sender role for GitHub Actions (main branch only) ----------
   SendRole:
     Type: AWS::IAM::Role
