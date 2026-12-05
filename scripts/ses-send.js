@@ -9,6 +9,8 @@ const REGION = process.env.AWS_REGION || "us-east-1";
 const LIST_NAME = "wikipop";
 const TOPIC = "daily";
 const FROM = process.env.FROM_ADDRESS || "WikiPop <hello@wikipop.sowin.io>";
+// Optional: where replies go (a real mailbox). Kept out of the repo, set as a secret.
+const REPLY_TO = process.env.REPLY_TO || "";
 const CONCURRENCY = 8; // SES allows 14 sends a second on this account
 
 function client() {
@@ -40,6 +42,7 @@ async function sendOne(ses, { subject, html, text }, to) {
   const command = new SendEmailCommand({
     FromEmailAddress: FROM,
     Destination: { ToAddresses: [to] },
+    ...(REPLY_TO ? { ReplyToAddresses: [REPLY_TO] } : {}),
     ListManagementOptions: { ContactListName: LIST_NAME, TopicName: TOPIC },
     Content: {
       Simple: {
