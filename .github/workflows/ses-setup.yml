@@ -15,6 +15,7 @@ on:
           - status
           - request-production-access
           - verify-test-email
+          - test-signup
 
 permissions:
   id-token: write
@@ -55,6 +56,27 @@ jobs:
             || echo "Identity may already exist; checking status."
           aws sesv2 get-email-identity --email-identity "$TEST_EMAIL" \
             --query '{Verified:VerifiedForSending}' --output text
+
+      - name: Test the signup endpoint
+        if: inputs.action == 'test-signup'
+        run: |
+          # Uses SES's own simulator address, then removes it again.
+          URL=$(aws cloudformation describe-stacks --stack-name wikipop-newsletter \
+            --query "Stacks[0].Outputs[?OutputKey=='SignupFunctionUrl'].OutputValue" --output text)
+          T=success@simulator.amazonses.com
+          echo "Form post:"
+          curl -s -o /dev/null -w "HTTP %{http_code} -> %{redirect_url}\n" -X POST "$URL" \
+            --data-urlencode "email=$T" --data-urlencode "metadata__placement=test"
+          echo "Bad email:"
+          curl -s -o /dev/null -w "HTTP %{http_code} -> %{redirect_url}\n" -X POST "$URL" \
+            --data-urlencode "email=nope"
+          echo "JSON post:"
+          curl -s -w " HTTP %{http_code}\n" -X POST "$URL" -H 'content-type: application/json' -d '{"email":"bad"}'
+          echo "Contact in list:"
+          aws sesv2 get-contact --contact-list-name wikipop --email-address "$T" \
+            --query '{Email:EmailAddress,Topics:TopicPreferences,Unsub:UnsubscribeAll,Attrs:AttributesData}' --output json
+          aws sesv2 delete-contact --contact-list-name wikipop --email-address "$T"
+          echo "Cleaned up."
 
       - name: Sender status
         run: |
