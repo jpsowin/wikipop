@@ -482,8 +482,28 @@ function zonedTime(dateStr, hour, timeZone) {
 
 // Buttondown fills in {{ unsubscribe_url }}, the referral link and hosts the
 // logo. For SES: SES's own unsubscribe link, no referral, logo from our site.
-function adaptForSes(html) {
-  return html
+function adaptForSes(html, subject = "WikiPop") {
+  const yellow = C.yellow;
+  // Buttondown's naked mode wrapped our HTML in a full page; SES sends exactly
+  // what we give it, so build the page (and its yellow body background) here.
+  const font = (html.match(/<link href="https:\/\/fonts\.googleapis[^>]*>/) || [""])[0];
+  const body = html.replace(font, "");
+  const page = `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<title>${escapeHtml(subject)}</title>
+${font}
+<style>html,body{margin:0;padding:0;background:${yellow};}</style>
+</head>
+<body bgcolor="${yellow}" style="margin:0;padding:0;background:${yellow};">
+${body}
+</body>
+</html>`;
+  return page
     .replace("<!-- buttondown-editor-mode: naked -->\n", "")
     .replace(/\{\{ unsubscribe_url \}\}/g, "{{amazonSESUnsubscribeUrl}}")
     .replace(/Know someone who'd like it\?[^<]*<a[^>]*>your invite link<\/a>\./, "Know someone who'd like it? Forward this email.")
@@ -554,7 +574,7 @@ async function main() {
 
   if (PROVIDER === "ses") {
     const { listRecipients, sendTo } = require("./ses-send");
-    const html = adaptForSes(body);
+    const html = adaptForSes(body, subject);
     const text = `${subject}\n\nRead today's WikiPop: ${dayAbsoluteUrl(latest)}\n\nUnsubscribe: {{amazonSESUnsubscribeUrl}}\n`;
     const testTo = process.env.TEST_EMAIL_TO;
     if (testTo) {
