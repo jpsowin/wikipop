@@ -45,4 +45,7 @@ jobs:
         env:
           EMAIL_PROVIDER: ses
           TEST_EMAIL_TO: ${{ secrets.TEST_EMAIL }}
+          # Optional secrets. From must be on wikipop.sowin.io (verified in SES).
+          FROM_ADDRESS: ${{ secrets.FROM_ADDRESS }}
+          REPLY_TO: ${{ secrets.REPLY_TO }}
         run: node scripts/send-email.js
