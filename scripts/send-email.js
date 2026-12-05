@@ -20,10 +20,13 @@ const { dayAbsoluteUrl } = require("./build");
 // so a forwarded email credits whoever forwarded it.
 const REFERRAL_URL = "https://buttondown.com/wikipop?referral_code={{ subscriber.referral_code }}";
 
-// The comic-book layout is sent with Buttondown's "naked" template so our
-// HTML isn't wrapped or recolored. EMAIL_DESIGN=classic falls back to the old
-// layout. EMAIL_PREVIEW_FILE=path writes the HTML to a file instead of sending.
+// The comic-book layout is self-styled (inline styles plus a small <style>
+// block), so it goes out on Buttondown's default template, which every plan
+// includes. The "naked" template needs a paid plan; set EMAIL_TEMPLATE=naked
+// to use it again. EMAIL_DESIGN=classic falls back to the old layout.
+// EMAIL_PREVIEW_FILE=path writes the HTML to a file instead of sending.
 const EMAIL_DESIGN = process.env.EMAIL_DESIGN || "comic";
+const EMAIL_TEMPLATE = process.env.EMAIL_TEMPLATE || "";
 
 function httpGet(url) {
   return new Promise((resolve, reject) => {
@@ -283,6 +286,13 @@ function panel(inner) {
           <tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
 }
 
+// The default template colors links with !important rules; an inline
+// !important is the only thing that outranks them.
+function forceLinkColors(html) {
+  return html.replace(/<a ([^>]*?)style="([^"]*)"/g, (m, pre, st) =>
+    `<a ${pre}style="${st.replace(/(^|;)color:([^;!]+);/g, "$1color:$2 !important;")}"`);
+}
+
 function buildComicEmailHtml(article, recentArticles, featured) {
   const title = escapeHtml(displayTitle(article.title));
   const url = escapeHtml(article.url || `https://en.wikipedia.org/wiki/${encodeURIComponent(article.title)}`);
@@ -310,7 +320,7 @@ function buildComicEmailHtml(article, recentArticles, featured) {
 
   const hero = panel(`
             ${label(escapeHtml(formatDateLong(article.date)))}
-            <div style="font-family:${HEAD_FONT};font-size:40px;line-height:1.02;letter-spacing:0.5px;margin:0 0 6px;"><a href="${dayUrl}" style="color:${C.black};text-decoration:none;">${title}</a></div>
+            <div class="hd" style="font-family:${HEAD_FONT};font-size:40px;line-height:1.02;letter-spacing:0.5px;margin:0 0 6px;"><a href="${dayUrl}" style="color:${C.black};text-decoration:none;">${title}</a></div>
             ${article.description ? `<div style="font-family:${BODY_FONT};font-size:14px;font-style:italic;color:${C.gray};margin:0 0 14px;">${escapeHtml(article.description)}</div>` : ""}
             ${thumb}
             <div style="font-family:${BODY_FONT};font-size:16px;line-height:1.6;color:#222;">${escapeHtml(article.extract || "")}</div>
@@ -333,10 +343,33 @@ function buildComicEmailHtml(article, recentArticles, featured) {
             <div style="font-family:${BODY_FONT};font-size:15px;line-height:1.6;color:#222;">${escapeHtml(featured.extract || "")} <a href="${escapeHtml(featured.url)}" style="color:${C.red};font-weight:700;text-decoration:none;">Continue reading &rarr;</a></div>
             <div style="clear:both;line-height:0;font-size:0;">&nbsp;</div>`) : "";
 
-  return `<!-- buttondown-editor-mode: naked -->
+  // Custom CSS for Buttondown's default template: strips its page padding and
+  // colors so the yellow background runs edge to edge, and undoes the
+  // template's paragraph/link/list styling inside our tables. Everything that
+  // matters is also inline, so clients that drop <style> still look right.
+  const css = `
+body,.email-body,.newsletter-body,.container,.content{background:${C.yellow}!important;margin:0!important;padding:0!important;max-width:none!important;}
+.newsletter-header,.newsletter-footer,.newsletter-colophon,.newsletter-masthead,.email-preamble{display:none!important;}
+.wikipop table{border-collapse:separate;}
+.wikipop p,.wikipop div,.wikipop li{max-width:none!important;}
+.wikipop img{max-width:100%;}
+.wikipop a{text-underline-offset:2px;}
+@media (max-width:480px){.wikipop .hd{font-size:32px!important;}}`;
+
+  // Separate block on purpose: a client that can't parse :has() drops only
+  // this one. Flattens every wrapper Buttondown puts around the email (the
+  // white column and its padding) so the yellow reaches the window edges.
+  const wrapperCss = `
+html,*:has(.wikipop){background:${C.yellow}!important;background-color:${C.yellow}!important;padding:0!important;margin:0!important;max-width:none!important;width:auto!important;border:0!important;box-shadow:none!important;border-radius:0!important;}
+.wikipop{width:100%!important;}`;
+
+  return forceLinkColors(`<!-- buttondown-editor-mode: fancy -->
 <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+<style>@import url("https://fonts.googleapis.com/css2?family=Bangers&display=swap");</style>
+<style>${css}</style>
+<style>${wrapperCss}</style>
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">${escapeHtml(preview)}${"&zwnj;&nbsp;".repeat(60)}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${C.yellow}" style="background:${C.yellow};">
+<table class="wikipop" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${C.yellow}" style="background:${C.yellow};">
   <tr>
     <td align="center" style="padding:22px 0 28px;">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;">
@@ -360,7 +393,7 @@ function buildComicEmailHtml(article, recentArticles, featured) {
       </table>
     </td>
   </tr>
-</table>`;
+</table>`);
 }
 
 function sendEmail(subject, body, isTest = false) {
@@ -369,7 +402,7 @@ function sendEmail(subject, body, isTest = false) {
       subject,
       body,
       status: isTest ? "draft" : "about_to_send",
-      ...(EMAIL_DESIGN === "comic" ? { template: "naked" } : {}),
+      ...(EMAIL_DESIGN === "comic" && EMAIL_TEMPLATE ? { template: EMAIL_TEMPLATE } : {}),
     });
 
     const options = {
