@@ -286,6 +286,13 @@ function panel(inner) {
           <tr><td style="height:22px;line-height:22px;font-size:0;">&nbsp;</td></tr>`;
 }
 
+// The default template colors links with !important rules; an inline
+// !important is the only thing that outranks them.
+function forceLinkColors(html) {
+  return html.replace(/<a ([^>]*?)style="([^"]*)"/g, (m, pre, st) =>
+    `<a ${pre}style="${st.replace(/(^|;)color:([^;!]+);/g, "$1color:$2 !important;")}"`);
+}
+
 function buildComicEmailHtml(article, recentArticles, featured) {
   const title = escapeHtml(displayTitle(article.title));
   const url = escapeHtml(article.url || `https://en.wikipedia.org/wiki/${encodeURIComponent(article.title)}`);
@@ -349,9 +356,18 @@ body,.email-body,.newsletter-body,.container,.content{background:${C.yellow}!imp
 .wikipop a{text-underline-offset:2px;}
 @media (max-width:480px){.wikipop .hd{font-size:32px!important;}}`;
 
-  return `<!-- buttondown-editor-mode: fancy -->
+  // Separate block on purpose: a client that can't parse :has() drops only
+  // this one. Flattens every wrapper Buttondown puts around the email (the
+  // white column and its padding) so the yellow reaches the window edges.
+  const wrapperCss = `
+html,*:has(.wikipop){background:${C.yellow}!important;background-color:${C.yellow}!important;padding:0!important;margin:0!important;max-width:none!important;width:auto!important;border:0!important;box-shadow:none!important;border-radius:0!important;}
+.wikipop{width:100%!important;}`;
+
+  return forceLinkColors(`<!-- buttondown-editor-mode: fancy -->
 <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+<style>@import url("https://fonts.googleapis.com/css2?family=Bangers&display=swap");</style>
 <style>${css}</style>
+<style>${wrapperCss}</style>
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">${escapeHtml(preview)}${"&zwnj;&nbsp;".repeat(60)}</div>
 <table class="wikipop" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${C.yellow}" style="background:${C.yellow};">
   <tr>
@@ -377,7 +393,7 @@ body,.email-body,.newsletter-body,.container,.content{background:${C.yellow}!imp
       </table>
     </td>
   </tr>
-</table>`;
+</table>`);
 }
 
 function sendEmail(subject, body, isTest = false) {
