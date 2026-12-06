@@ -17,7 +17,7 @@ Parameters:
   AlertEmail:
     Type: String
     NoEcho: true
-    Description: Where budget alerts go. Passed in from a GitHub secret, never committed.
+    Description: The owner's inbox. Gets budget alerts and forwarded replies. Passed in from a GitHub secret, never committed.
 
 Resources:
   # ---------- Subscriber list ----------
@@ -184,6 +184,137 @@ Resources:
               - Effect: Allow
                 Action: [ses:ListContacts, ses:GetContactList, ses:GetContact]
                 Resource: !Sub arn:aws:ses:${AWS::Region}:${AWS::AccountId}:contact-list/wikipop
+
+  # ---------- Replies: hello@reply.wikipop.sowin.io -> forwarded to the owner ----------
+  InboundBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Sub wikipop-inbound-${AWS::AccountId}
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: { SSEAlgorithm: AES256 }
+      LifecycleConfiguration:
+        Rules:
+          - Id: expire-old-mail
+            Status: Enabled
+            ExpirationInDays: 14
+
+  InboundBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref InboundBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: ses.amazonaws.com }
+            Action: s3:PutObject
+            Resource: !Sub ${InboundBucket.Arn}/inbound/*
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+
+  ForwardRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: wikipop-reply-forwarder
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal: { Service: lambda.amazonaws.com }
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: read-mail-and-forward
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub ${InboundBucket.Arn}/inbound/*
+              - Effect: Allow
+                Action: ses:SendEmail
+                Resource: !Sub arn:aws:ses:${AWS::Region}:${AWS::AccountId}:identity/*
+
+  ForwardFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: wikipop-reply-forwarder
+      Runtime: python3.12
+      Handler: index.handler
+      Role: !GetAtt ForwardRole.Arn
+      Timeout: 30
+      MemorySize: 256
+      Environment:
+        Variables:
+          BUCKET: !Ref InboundBucket
+          FORWARD_TO: !Ref AlertEmail
+          FROM_ADDRESS: hello@wikipop.sowin.io
+      Code:
+        ZipFile: |
+          import email, os, boto3
+          from email import policy
+          from email.utils import parseaddr, formataddr
+          s3 = boto3.client("s3")
+          ses = boto3.client("sesv2")
+          FROM = os.environ["FROM_ADDRESS"]
+          TO = os.environ["FORWARD_TO"]
+
+          def handler(event, context):
+              r = event["Records"][0]["ses"]
+              if "FAIL" in (r["receipt"]["spamVerdict"]["status"], r["receipt"]["virusVerdict"]["status"]):
+                  return
+              raw = s3.get_object(Bucket=os.environ["BUCKET"], Key="inbound/" + r["mail"]["messageId"])["Body"].read()
+              m = email.message_from_bytes(raw, policy=policy.SMTP)
+              orig = m.get("Reply-To") or m.get("From", "")
+              name, addr = parseaddr(m.get("From", ""))
+              if addr.lower().endswith("@wikipop.sowin.io"):
+                  return  # never forward our own mail back to ourselves
+              for h in ("Return-Path", "Sender", "DKIM-Signature", "Message-ID", "From", "Reply-To", "To", "Cc", "Bcc", "Authentication-Results", "Received-SPF"):
+                  del m[h]
+              m["From"] = formataddr(((name or addr) + " via WikiPop", FROM))
+              m["Reply-To"] = orig
+              m["To"] = TO
+              ses.send_email(FromEmailAddress=FROM, Destination={"ToAddresses": [TO]}, Content={"Raw": {"Data": m.as_bytes()}})
+
+  ForwardInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref ForwardFunction
+      Action: lambda:InvokeFunction
+      Principal: ses.amazonaws.com
+      SourceAccount: !Ref AWS::AccountId
+
+  InboundRuleSet:
+    Type: AWS::SES::ReceiptRuleSet
+    Properties:
+      RuleSetName: wikipop-inbound
+
+  InboundRule:
+    Type: AWS::SES::ReceiptRule
+    DependsOn: [InboundBucketPolicy, ForwardInvokePermission]
+    Properties:
+      RuleSetName: !Ref InboundRuleSet
+      Rule:
+        Name: forward-replies
+        Enabled: true
+        ScanEnabled: true
+        TlsPolicy: Optional
+        Recipients: [reply.wikipop.sowin.io]
+        Actions:
+          - S3Action:
+              BucketName: !Ref InboundBucket
+              ObjectKeyPrefix: inbound/
+          - LambdaAction:
+              FunctionArn: !GetAtt ForwardFunction.Arn
+              InvocationType: Event
 
   # ---------- Cost cap ----------
   Budget:

@@ -76,6 +76,16 @@ Resources:
                   - iam:UntagRole
                   - iam:UpdateAssumeRolePolicy
                 Resource: !Sub arn:aws:iam::${AWS::AccountId}:role/wikipop-*
+              - Sid: InboundMailBucket
+                Effect: Allow
+                Action: s3:*
+                Resource:
+                  - arn:aws:s3:::wikipop-*
+                  - arn:aws:s3:::wikipop-*/*
+              - Sid: NoEditingTheDeployRoleItself
+                Effect: Deny
+                Action: iam:*
+                Resource: !Sub arn:aws:iam::${AWS::AccountId}:role/wikipop-github-deploy
               - Sid: Ses
                 Effect: Allow
                 Action: ses:*
