@@ -16,6 +16,7 @@ on:
           - request-production-access
           - verify-test-email
           - test-signup
+          - check-inbound
 
 permissions:
   id-token: write
@@ -77,6 +78,20 @@ jobs:
             --query '{Email:EmailAddress,Topics:TopicPreferences,Unsub:UnsubscribeAll,Attrs:AttributesData}' --output json
           aws sesv2 delete-contact --contact-list-name wikipop --email-address "$T"
           echo "Cleaned up."
+
+      - name: Check inbound mail setup
+        if: inputs.action == 'check-inbound'
+        run: |
+          echo "MX for reply.wikipop.sowin.io:"
+          dig +short MX reply.wikipop.sowin.io || true
+          echo "Deploy role has the S3 permission:"
+          aws iam get-role-policy --role-name wikipop-github-deploy --policy-name wikipop-deploy \
+            --query "PolicyDocument.Statement[?Sid=='InboundMailBucket'].Sid" --output text
+          echo "Stack status:"
+          aws cloudformation describe-stacks --stack-name wikipop-newsletter \
+            --query "Stacks[0].StackStatus" --output text
+          echo "Active receipt rule set:"
+          aws ses describe-active-receipt-rule-set --query 'Metadata.Name' --output text 2>&1 || true
 
       - name: Sender status
         run: |
