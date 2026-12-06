@@ -17,6 +17,8 @@ on:
           - verify-test-email
           - test-signup
           - check-inbound
+          - pause-sending
+          - resume-sending
 
 permissions:
   id-token: write
@@ -92,6 +94,16 @@ jobs:
             --query "Stacks[0].StackStatus" --output text
           echo "Active receipt rule set:"
           aws ses describe-active-receipt-rule-set --query 'Metadata.Name' --output text 2>&1 || true
+
+      - name: Pause or resume all SES sending
+        if: inputs.action == 'pause-sending' || inputs.action == 'resume-sending'
+        run: |
+          # Account-wide switch: while paused, SES refuses every send.
+          if [ "${{ inputs.action }}" = "pause-sending" ]; then
+            aws sesv2 put-account-sending-attributes --no-sending-enabled
+          else
+            aws sesv2 put-account-sending-attributes --sending-enabled
+          fi
 
       - name: Sender status
         run: |
