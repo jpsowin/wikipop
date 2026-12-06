@@ -1862,9 +1862,11 @@
   {
     "title": "Action Park",
     "url": "https://en.wikipedia.org/wiki/Action_Park",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Action_Park_%282999353205%29.jpg/960px-Action_Park_%282999353205%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Action_Park_%283000201136%29.jpg/500px-Action_Park_%283000201136%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "socialImage": "File:Action Park (2999353205).jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Action Park was an amusement and water park located in Vernon Township, New Jersey, United States, on the grounds of the Vernon Valley/Great Gorge ski resort. The park consisted primarily of water-based attractions and originally opened to the public in 1978, under the ownership of Great American Recreation (GAR).",
+    "description": "Former American amusement park in New Jersey"
   },
   {
     "title": "Mall walking",

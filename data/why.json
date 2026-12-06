@@ -1796,5 +1796,23 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-05T16:33:15.395Z"
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "title": "Nidal_Hasan",
+    "show": true,
+    "confidence": 97,
+    "bullets": [
+      "The Army executed Nidal Hasan by [firing squad](https://en.wikipedia.org/wiki/Execution_by_firing_squad) at [Fort Hood](https://en.wikipedia.org/wiki/Fort_Hood) in Texas, [the first U.S. military execution of its kind since 1945](https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html).",
+      "Hasan was [sentenced to death](https://www.nbcnews.com/news/amp/wbna52867375) for the [2009 Fort Hood shooting](https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting) after representing himself at his court-martial.",
+      "Defense Secretary [Pete Hegseth](https://en.wikipedia.org/wiki/Pete_Hegseth) said the execution would be livestreamed, but [Donald Trump](https://en.wikipedia.org/wiki/Donald_Trump) canceled that plan after widespread backlash."
+    ],
+    "hook": "was executed by firing squad at Fort Hood.",
+    "sources": [
+      "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "https://www.nbcnews.com/news/amp/wbna52867375"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-06T16:33:57.290Z"
   }
 }

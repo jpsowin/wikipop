@@ -57825,5 +57825,92 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/Darwin_(monkey)"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Nidal_Hasan",
+    "views": 525694,
+    "rank": 4,
+    "type": "standard",
+    "extract": "Nidal Malik Hasan was an American mass murderer and U.S. Army officer who perpetrated the 2009 Fort Hood shooting, where he killed 13 people and wounded 32 others. At the time of the shooting, he was a psychiatrist in the U.S. Army Medical Corps with the rank of major.",
+    "description": "American mass murderer and Army officer (1970–2026)",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nidal_Hasan%2C_2007.jpg/330px-Nidal_Hasan%2C_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Nidal_Hasan",
+    "top10": [
+      {
+        "rank": 4,
+        "title": "Nidal_Hasan",
+        "views": 525694,
+        "description": "American mass murderer and Army officer (1970–2026)",
+        "url": "https://en.wikipedia.org/wiki/Nidal_Hasan"
+      },
+      {
+        "rank": 5,
+        "title": "Maatrubhumi:_May_War_Rest_in_Peace",
+        "views": 218221,
+        "description": "2026 Indian film by Apoorva Lakhia",
+        "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
+      },
+      {
+        "rank": 6,
+        "title": "Eetha",
+        "views": 156287,
+        "description": "2026 Indian film by Laxman Utekar",
+        "url": "https://en.wikipedia.org/wiki/Eetha"
+      },
+      {
+        "rank": 7,
+        "title": "Michael_Caine",
+        "views": 153230,
+        "description": "English actor (1933–2026)",
+        "url": "https://en.wikipedia.org/wiki/Michael_Caine"
+      },
+      {
+        "rank": 8,
+        "title": "Ramayana_(2026_film)",
+        "views": 145213,
+        "description": "Indian film by Nitesh Tiwari",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+      },
+      {
+        "rank": 9,
+        "title": "Deaths_in_2026",
+        "views": 137221,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 10,
+        "title": "Warren_Buffett",
+        "views": 134235,
+        "description": "American investor and philanthropist (1930–2026)",
+        "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+      },
+      {
+        "rank": 11,
+        "title": "2009_Fort_Hood_shooting",
+        "views": 122878,
+        "description": "Mass shooting in Texas, U.S.",
+        "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+      },
+      {
+        "rank": 12,
+        "title": "Scene_(2026_film)",
+        "views": 119743,
+        "description": "Indian film by Jithu Madhavan",
+        "url": "https://en.wikipedia.org/wiki/Scene_(2026_film)"
+      },
+      {
+        "rank": 13,
+        "title": "Mike_Waltz",
+        "views": 115128,
+        "description": "American politician and diplomat (born 1974)",
+        "url": "https://en.wikipedia.org/wiki/Mike_Waltz"
+      }
+    ],
+    "skipped": [
+      "Eetha"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Action_Park"
   }
 ]

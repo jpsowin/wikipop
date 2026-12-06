@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "ec85cea436e22b01",
-  "lastmod": "2026-12-05"
+  "hash": "89896c1187422a81",
+  "lastmod": "2026-12-06"
  },
  "archive.html": {
-  "hash": "a97acc830c20b9fd",
-  "lastmod": "2026-12-05"
+  "hash": "2c3cc88557bd31af",
+  "lastmod": "2026-12-06"
  },
  "explore.html": {
-  "hash": "0de30c894e9d91ae",
-  "lastmod": "2026-12-05"
+  "hash": "b116b09a58d70fc1",
+  "lastmod": "2026-12-06"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -108,16 +108,16 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-10/": {
-  "hash": "9b5c00382f41cd41",
-  "lastmod": "2026-12-04"
+  "hash": "d03783c6753d22e0",
+  "lastmod": "2026-12-06"
  },
  "month/2026-11/": {
   "hash": "4c8f8fbd29c79073",
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "b61608b955e69e83",
-  "lastmod": "2026-12-04"
+  "hash": "fcea5f2cf3e9bdd6",
+  "lastmod": "2026-12-06"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "df69d26afed05011",
@@ -2912,7 +2912,11 @@
   "lastmod": "2026-12-05"
  },
  "day/2026-12-04-maatrubhumi-may-war-rest-in-peace/": {
-  "hash": "f10ccc7147f2a771",
-  "lastmod": "2026-12-05"
+  "hash": "6d609c2a6d7e86bc",
+  "lastmod": "2026-12-06"
+ },
+ "day/2026-12-05-nidal-hasan/": {
+  "hash": "89048c464fcb8350",
+  "lastmod": "2026-12-06"
  }
 }
