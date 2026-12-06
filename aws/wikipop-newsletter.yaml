@@ -307,7 +307,7 @@ Resources:
         Enabled: true
         ScanEnabled: true
         TlsPolicy: Optional
-        Recipients: [reply.wikipop.sowin.io]
+        Recipients: [reply.wikipop.sowin.io, wikipop.sowin.io]
         Actions:
           - S3Action:
               BucketName: !Ref InboundBucket
