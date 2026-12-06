@@ -37,6 +37,16 @@ jobs:
             --no-fail-on-empty-changeset \
             --parameter-overrides "AlertEmail=${ALERT_EMAIL}"
 
+      - name: Turn on the inbound rule set
+        run: |
+          ACTIVE=$(aws ses describe-active-receipt-rule-set --query 'Metadata.Name' --output text 2>/dev/null || echo None)
+          if [ "$ACTIVE" = "None" ] || [ "$ACTIVE" = "wikipop-inbound" ]; then
+            aws ses set-active-receipt-rule-set --rule-set-name wikipop-inbound
+            echo "wikipop-inbound is active."
+          else
+            echo "Another rule set ($ACTIVE) is active; leaving it alone."; exit 1
+          fi
+
       - name: Show stack events on failure
         if: failure()
         run: |
