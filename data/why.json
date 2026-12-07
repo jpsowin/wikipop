@@ -1814,5 +1814,25 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-06T16:33:57.290Z"
+  },
+  "2026-12-06": {
+    "date": "2026-12-06",
+    "title": "Marlyne_Barrett",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "Marlyne Barrett, the beloved charge nurse Maggie Lockwood on [Chicago Med](https://en.wikipedia.org/wiki/Chicago_Med), [died at 48](https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/).",
+      "Before the ER, she played city councilwoman [Nerese Campbell](https://en.wikipedia.org/wiki/Nerese_Campbell) on [The Wire](https://en.wikipedia.org/wiki/The_Wire).",
+      "Raised mostly in Montreal by Haitian immigrant parents, she earned a nursing degree to please them but never practiced.",
+      "[Colin Donnell](https://en.wikipedia.org/wiki/Colin_Donnell) and [Wendell Pierce](https://en.wikipedia.org/wiki/Wendell_Pierce) [paid tribute](https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/), and Sophia Ali thanked her for being [\"an incredible scene partner.\"](https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/)"
+    ],
+    "hook": "played Maggie Lockwood on Chicago Med and has died at 48.",
+    "sources": [
+      "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-chicago-med-chicago-fire-the-wire-actress-1236770103/",
+      "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/",
+      "https://variety.com/2026/tv/news/marlyne-barrett-one-chicago-tributes-1236967285/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-07T20:58:01.261Z"
   }
 }

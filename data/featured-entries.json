@@ -1871,9 +1871,11 @@
   {
     "title": "Mall walking",
     "url": "https://en.wikipedia.org/wiki/Mall_walking",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2011_Everybody_Walk_Week_5903_%286172210942%29.jpg/960px-2011_Everybody_Walk_Week_5903_%286172210942%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2011_Everybody_Walk_Week_5903_%286172210942%29.jpg/330px-2011_Everybody_Walk_Week_5903_%286172210942%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:2011 Everybody Walk Week 5903 (6172210942).jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Mall walking is a form of exercise in which people walk or jog through the usually long corridors of shopping malls as a substitute for a running track or other walking venue. Many malls open early so that people may mall walk; stores and other such facilities generally do not open at this time, though vending machine concessions are available. Many choose to mall walk as the indoor climate is comfortable, secure, and there is easy access to amenities, such as benches, toilets, Wi-Fi for fitness tracking, media access, and water fountains. Others are attracted to mall walking strictly for the opportunity to watch others. Clean and level surfaces also provide a safe walking environment.",
+    "description": "Form of exercise taken in shopping malls"
   },
   {
     "title": "Legs Diamond (musical)",

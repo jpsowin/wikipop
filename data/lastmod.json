@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "89896c1187422a81",
-  "lastmod": "2026-12-06"
+  "hash": "bf0862c9234c1d6a",
+  "lastmod": "2026-12-07"
  },
  "archive.html": {
-  "hash": "2c3cc88557bd31af",
-  "lastmod": "2026-12-06"
+  "hash": "5b3b2ef18d3c65e6",
+  "lastmod": "2026-12-07"
  },
  "explore.html": {
-  "hash": "b116b09a58d70fc1",
-  "lastmod": "2026-12-06"
+  "hash": "db30bf71f398e228",
+  "lastmod": "2026-12-07"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -116,8 +116,8 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "fcea5f2cf3e9bdd6",
-  "lastmod": "2026-12-06"
+  "hash": "a3aad1e5c104bb60",
+  "lastmod": "2026-12-07"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "df69d26afed05011",
@@ -2916,7 +2916,11 @@
   "lastmod": "2026-12-06"
  },
  "day/2026-12-05-nidal-hasan/": {
-  "hash": "89048c464fcb8350",
-  "lastmod": "2026-12-06"
+  "hash": "ce67bd1ce4c07341",
+  "lastmod": "2026-12-07"
+ },
+ "day/2026-12-06-marlyne-barrett/": {
+  "hash": "836e43f074f282c3",
+  "lastmod": "2026-12-07"
  }
 }
