@@ -1834,5 +1834,26 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-07T20:58:01.261Z"
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "title": "Killing_of_Jacky_Jie_Cai_Liang",
+    "show": true,
+    "confidence": 95,
+    "bullets": [
+      "Jacky Jie Cai Liang, a chef heading home from work, died after a [beating](https://www.nbcnews.com/news/us-news/outrage-chef-liang-jie-cai-subway-beating-rcna613093) on a [New York City Subway](https://en.wikipedia.org/wiki/New_York_City_Subway) train in Brooklyn.",
+      "He worked long days at a Cantonese restaurant and was [believed to be the sole earner](https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232) for his family in southern China.",
+      "Thousands [marched](https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878) across the [Brooklyn Bridge](https://en.wikipedia.org/wiki/Brooklyn_Bridge) demanding justice, and vigils were held in other major cities.",
+      "A 17-year-old was indicted for murder Monday, and China's [Foreign Ministry](https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_of_the_People%27s_Republic_of_China) [said](https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727) it wants those responsible severely punished."
+    ],
+    "hook": "drew thousands to march for a chef beaten on the subway.",
+    "sources": [
+      "https://www.nbcnews.com/news/us-news/outrage-chef-liang-jie-cai-subway-beating-rcna613093",
+      "https://www.nbcnews.com/world/asia/liang-jie-cai-china-immigrant-killing-new-york-subway-anger-protests-rcna613232",
+      "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+      "https://www.cbc.ca/news/world/new-york-subway-attack-chinese-man-9.7450727"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-08T07:52:12.784Z"
   }
 }

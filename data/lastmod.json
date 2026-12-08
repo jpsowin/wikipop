@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "bf0862c9234c1d6a",
-  "lastmod": "2026-12-07"
+  "hash": "25636bd69d786c64",
+  "lastmod": "2026-12-08"
  },
  "archive.html": {
-  "hash": "5b3b2ef18d3c65e6",
-  "lastmod": "2026-12-07"
+  "hash": "c36da8727b57b39d",
+  "lastmod": "2026-12-08"
  },
  "explore.html": {
-  "hash": "db30bf71f398e228",
-  "lastmod": "2026-12-07"
+  "hash": "f88dafec04ba7a3a",
+  "lastmod": "2026-12-08"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -2920,7 +2920,11 @@
   "lastmod": "2026-12-07"
  },
  "day/2026-12-06-marlyne-barrett/": {
-  "hash": "836e43f074f282c3",
-  "lastmod": "2026-12-07"
+  "hash": "39f9b1c1a7dbc7ac",
+  "lastmod": "2026-12-08"
+ },
+ "day/2026-12-07-killing-of-jacky-jie-cai-liang/": {
+  "hash": "940e833aca6e7ff5",
+  "lastmod": "2026-12-08"
  }
 }
