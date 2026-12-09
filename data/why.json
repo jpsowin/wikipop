@@ -1855,5 +1855,23 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-08T07:52:12.784Z"
+  },
+  "2026-12-08": {
+    "date": "2026-12-08",
+    "title": "Frank_Miller",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "Comics legend Frank Miller, the creator behind [Sin City](https://en.wikipedia.org/wiki/Sin_City), [300](https://en.wikipedia.org/wiki/300_(comics)) and [The Dark Knight Returns](https://en.wikipedia.org/wiki/The_Dark_Knight_Returns), [died at 69](https://deadline.com/2026/12/frank-miller-dead-1237244206/).",
+      "He mixed film noir and manga, created [Elektra](https://en.wikipedia.org/wiki/Elektra_(character)) for Daredevil, and co-directed the [Sin City movies](https://en.wikipedia.org/wiki/Sin_City_(film)) with [Robert Rodriguez](https://en.wikipedia.org/wiki/Robert_Rodriguez).",
+      "He'd just made his first trip to Singapore, where his hotel view felt like \"staring at the planet Krypton.\"",
+      "His memoir Push the Wall hit shelves in July, and he was still working on a new Sin City comic."
+    ],
+    "hook": "has died at 69. He created Sin City and 300.",
+    "sources": [
+      "https://deadline.com/2026/12/frank-miller-dead-1237244206/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-09T06:05:26.625Z"
   }
 }

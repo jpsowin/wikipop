@@ -58080,5 +58080,92 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/Legs_Diamond_(musical)"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Frank_Miller",
+    "views": 233380,
+    "rank": 5,
+    "type": "standard",
+    "extract": "Frank Miller was an American comic book creator, screenwriter and director known for his comic book stories and graphic novels. He was noted for combining film noir and manga influences in his comic art creations. In 2015, he was inducted into the Will Eisner Award Hall of Fame. Miller is regarded as one of the most influential comic book figures whose works \"revolutionized\" and changed the comic book genre.",
+    "description": "American writer, artist and director (1957–2026)",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Frank_Miller.jpg/330px-Frank_Miller.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+    "top10": [
+      {
+        "rank": 4,
+        "title": "Primitive_accumulation",
+        "views": 329428,
+        "description": "Marxist theory of the origin of capitalism",
+        "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+      },
+      {
+        "rank": 5,
+        "title": "Frank_Miller",
+        "views": 233380,
+        "description": "American writer, artist and director (1957–2026)",
+        "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+      },
+      {
+        "rank": 6,
+        "title": "Killing_of_Jacky_Jie_Cai_Liang",
+        "views": 185803,
+        "description": "2026 killing in Brooklyn, New York",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+      },
+      {
+        "rank": 7,
+        "title": "Alexandria_Ocasio-Cortez",
+        "views": 182299,
+        "description": "American politician and activist (born 1989)",
+        "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+      },
+      {
+        "rank": 9,
+        "title": "Deaths_in_2026",
+        "views": 146353,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 10,
+        "title": "Ramayana_(2026_film)",
+        "views": 125585,
+        "description": "Indian film by Nitesh Tiwari",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+      },
+      {
+        "rank": 11,
+        "title": "Eetha",
+        "views": 119595,
+        "description": "2026 Indian film by Laxman Utekar",
+        "url": "https://en.wikipedia.org/wiki/Eetha"
+      },
+      {
+        "rank": 12,
+        "title": "Maatrubhumi:_May_War_Rest_in_Peace",
+        "views": 117620,
+        "description": "2026 Indian film by Apoorva Lakhia",
+        "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
+      },
+      {
+        "rank": 13,
+        "title": "Avengers:_Doomsday",
+        "views": 105352,
+        "description": "Upcoming Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 14,
+        "title": "Jeff_Bezos",
+        "views": 86166,
+        "description": "American businessman (born 1964)",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      }
+    ],
+    "skipped": [
+      "Primitive_accumulation"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Loveday_(1458)"
   }
 ]

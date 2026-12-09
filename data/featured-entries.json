@@ -1889,9 +1889,11 @@
   {
     "title": "Loveday (1458)",
     "url": "https://en.wikipedia.org/wiki/Loveday_(1458)",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/King_Henry_VI.jpg/960px-King_Henry_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/King_Henry_VI.jpg/330px-King_Henry_VI.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:King Henry VI.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "A loveday was held at St Paul's Cathedral on 25 March 1458 to ritually reconcile the warring factions of the English nobility. Following the outbreak of the Wars of the Roses in 1455, it was the culmination of lengthy negotiations initiated by King Henry VI to resolve the lords' rivalries. English politics had become increasingly factional during his reign, and the situation was exacerbated in 1453 when the King became catatonic. This effectively left the government leaderless, and eventually the king's cousin, and at the time heir to the throne, Richard, Duke of York, was appointed protector during the king's illness. Alongside York were his allies from the politically and militarily powerful Neville family, led by Richard, Earl of Salisbury, and his eldest son, Richard, Earl of Warwick. When the king returned to health a year later, the protectorship ended but partisanship within the government did not.",
+    "description": "Arbitration event during the Wars of the Roses"
   },
   {
     "title": "The Moon is made of green cheese",

@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "25636bd69d786c64",
-  "lastmod": "2026-12-08"
+  "hash": "aac6531b7233d677",
+  "lastmod": "2026-12-09"
  },
  "archive.html": {
-  "hash": "c36da8727b57b39d",
-  "lastmod": "2026-12-08"
+  "hash": "b7e1897afc31a75d",
+  "lastmod": "2026-12-09"
  },
  "explore.html": {
-  "hash": "f88dafec04ba7a3a",
-  "lastmod": "2026-12-08"
+  "hash": "b1c6bf32e8f03686",
+  "lastmod": "2026-12-09"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -116,8 +116,8 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "a3aad1e5c104bb60",
-  "lastmod": "2026-12-07"
+  "hash": "3a0e9e2b0851bea5",
+  "lastmod": "2026-12-09"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "df69d26afed05011",
@@ -2924,7 +2924,11 @@
   "lastmod": "2026-12-08"
  },
  "day/2026-12-07-killing-of-jacky-jie-cai-liang/": {
-  "hash": "940e833aca6e7ff5",
-  "lastmod": "2026-12-08"
+  "hash": "f20c6f5891fde3a0",
+  "lastmod": "2026-12-09"
+ },
+ "day/2026-12-08-frank-miller/": {
+  "hash": "8650f82f3440fd3c",
+  "lastmod": "2026-12-09"
  }
 }
