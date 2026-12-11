@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 06:05:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:30:49 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Alexandria Ocasio-Cortez</title>
+      <link>https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez</link>
+      <description>Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York&apos;s 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.</description>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez#2026-12-09</guid>
+      <category>American politician and activist (born 1989)</category>
+    </item>
     <item>
       <title>Frank Miller</title>
       <link>https://en.wikipedia.org/wiki/Frank_Miller</link>
@@ -245,14 +253,6 @@
       <pubDate>Tue, 10 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/David_Walliams#2026-11-10</guid>
       <category>English comedian, writer and actor (born 1971)</category>
-    </item>
-    <item>
-      <title>Jensen Huang</title>
-      <link>https://en.wikipedia.org/wiki/Jensen_Huang</link>
-      <description>Jen-Hsun &quot;Jensen&quot; Huang is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and CEO of Nvidia, one of the world&apos;s most valuable companies. As of October 2026, Forbes estimates his net worth at over US$200 billion, making him the seventh-wealthiest individual in the world.</description>
-      <pubDate>Mon, 09 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Jensen_Huang#2026-11-09</guid>
-      <category>Taiwanese and American businessman (born 1963)</category>
     </item>
   </channel>
 </rss>

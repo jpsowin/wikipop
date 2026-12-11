@@ -58167,5 +58167,92 @@
       "Primitive_accumulation"
     ],
     "obscure": "https://en.wikipedia.org/wiki/Loveday_(1458)"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Alexandria_Ocasio-Cortez",
+    "views": 161742,
+    "rank": 7,
+    "type": "standard",
+    "extract": "Alexandria Ocasio-Cortez, also known as AOC, is an American politician and activist who has served as the U.S. representative from New York's 14th congressional district since 2019. She is a member of the Democratic Party and the Democratic Socialists of America (DSA). She was first elected to Congress in 2018, drawing national attention after defeating Democratic Caucus chair and 10-term incumbent Joe Crowley in the Democratic primary election. She was reelected in 2020, 2022, 2024, and 2026.",
+    "description": "American politician and activist (born 1989)",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/330px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+    "top10": [
+      {
+        "rank": 4,
+        "title": "Alan_Jackson",
+        "views": 262426,
+        "description": "American singer and songwriter (born 1958)",
+        "url": "https://en.wikipedia.org/wiki/Alan_Jackson"
+      },
+      {
+        "rank": 5,
+        "title": "Killing_of_Jacky_Jie_Cai_Liang",
+        "views": 229483,
+        "description": "2026 killing in Brooklyn, New York",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
+      },
+      {
+        "rank": 7,
+        "title": "Alexandria_Ocasio-Cortez",
+        "views": 161742,
+        "description": "American politician and activist (born 1989)",
+        "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"
+      },
+      {
+        "rank": 8,
+        "title": "Frank_Miller",
+        "views": 144351,
+        "description": "American writer, artist and director (1957–2026)",
+        "url": "https://en.wikipedia.org/wiki/Frank_Miller"
+      },
+      {
+        "rank": 9,
+        "title": "Deaths_in_2026",
+        "views": 141150,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 10,
+        "title": "Ramayana_(2026_film)",
+        "views": 110644,
+        "description": "Indian film by Nitesh Tiwari",
+        "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)"
+      },
+      {
+        "rank": 11,
+        "title": "Primitive_accumulation",
+        "views": 105195,
+        "description": "Marxist theory of the origin of capitalism",
+        "url": "https://en.wikipedia.org/wiki/Primitive_accumulation"
+      },
+      {
+        "rank": 12,
+        "title": "Avengers:_Doomsday",
+        "views": 102535,
+        "description": "Upcoming Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 13,
+        "title": "Eetha",
+        "views": 98589,
+        "description": "2026 Indian film by Laxman Utekar",
+        "url": "https://en.wikipedia.org/wiki/Eetha"
+      },
+      {
+        "rank": 14,
+        "title": "Maatrubhumi:_May_War_Rest_in_Peace",
+        "views": 95703,
+        "description": "2026 Indian film by Apoorva Lakhia",
+        "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
+      }
+    ],
+    "skipped": [
+      "Alan_Jackson"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/The_Moon_is_made_of_green_cheese"
   }
 ]

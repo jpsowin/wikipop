@@ -1873,5 +1873,26 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-09T06:05:26.625Z"
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "title": "Alexandria_Ocasio-Cortez",
+    "show": true,
+    "confidence": 93,
+    "bullets": [
+      "Ocasio-Cortez [announced in a video](https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/) she's running in [New York's 2028 Senate race](https://en.wikipedia.org/wiki/2028_United_States_Senate_election_in_New_York) for [Chuck Schumer](https://en.wikipedia.org/wiki/Chuck_Schumer)'s seat.",
+      "Schumer had [said he won't seek reelection](https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028) just two days earlier, telling reporters he's \"not going to be a lifer.\"",
+      "She's skipping the 2028 presidential run many progressives expected, [which could shake up the left's White House plans](https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/).",
+      "[Hakeem Jeffries](https://en.wikipedia.org/wiki/Hakeem_Jeffries) said [the \"sky's the limit\"](https://www.washingtonpost.com/politics/2026/12/08/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc/a7f08cbc-f2c4-11f1-86fa-1c77a3d526b5_story.html) for her, and [Zohran Mamdani](https://en.wikipedia.org/wiki/Zohran_Mamdani) called her \"the next senator.\""
+    ],
+    "hook": "is running for Senate in 2028 to replace Chuck Schumer.",
+    "sources": [
+      "https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/",
+      "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
+      "https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/",
+      "https://www.washingtonpost.com/politics/2026/12/08/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc/a7f08cbc-f2c4-11f1-86fa-1c77a3d526b5_story.html"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-11T00:30:48.491Z"
   }
 }

@@ -1898,9 +1898,11 @@
   {
     "title": "The Moon is made of green cheese",
     "url": "https://en.wikipedia.org/wiki/The_Moon_is_made_of_green_cheese",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Chauveau_-_Fables_de_La_Fontaine_-_11-06._Le_Loup_et_le_Renard.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chauveau_-_Fables_de_La_Fontaine_-_11-06._Le_Loup_et_le_Renard.jpg/330px-Chauveau_-_Fables_de_La_Fontaine_-_11-06._Le_Loup_et_le_Renard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Chauveau - Fables de La Fontaine - 11-06. Le Loup et le Renard.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "\"The Moon is made of green cheese\" is a statement referring to a fanciful belief that the Moon is composed of cheese. In its original formulation as a proverb and metaphor for credulity with roots in fable, this refers to the perception of a simpleton who sees a reflection of the Moon in water and mistakes it for a round cheese wheel. It is widespread as a folkloric motif among many of the world's cultures, and the notion has also found its way into children's folklore and modern popular culture.",
+    "description": "Fanciful belief used as a metaphor"
   },
   {
     "title": "Xin Zhui",

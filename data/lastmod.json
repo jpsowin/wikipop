@@ -1,11 +1,11 @@
 {
  "": {
-  "hash": "aac6531b7233d677",
-  "lastmod": "2026-12-09"
+  "hash": "602f4eaa16db3167",
+  "lastmod": "2026-12-11"
  },
  "archive.html": {
-  "hash": "b7e1897afc31a75d",
-  "lastmod": "2026-12-09"
+  "hash": "b6d26214e23bcb2f",
+  "lastmod": "2026-12-11"
  },
  "explore.html": {
   "hash": "b1c6bf32e8f03686",
@@ -2928,7 +2928,11 @@
   "lastmod": "2026-12-09"
  },
  "day/2026-12-08-frank-miller/": {
-  "hash": "8650f82f3440fd3c",
-  "lastmod": "2026-12-09"
+  "hash": "2e2d121c3022afb2",
+  "lastmod": "2026-12-11"
+ },
+ "day/2026-12-09-alexandria-ocasio-cortez/": {
+  "hash": "0b2b57bd173f7256",
+  "lastmod": "2026-12-11"
  }
 }
