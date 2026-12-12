@@ -1894,5 +1894,23 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-11T00:30:48.491Z"
+  },
+  "2026-12-10": {
+    "date": "2026-12-10",
+    "title": "Eamonn_Holmes",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "Eamonn Holmes, the Belfast-born presenter who kept Britain company over breakfast for decades, [died at 67](https://www.hollywoodreporter.com/tv/tv-news/eamonn-holmes-dead-daytime-tv-host-britain-1236773857/), his family confirmed.",
+      "He fronted breakfast TV on [GMTV](https://en.wikipedia.org/wiki/GMTV), [Sunrise](https://en.wikipedia.org/wiki/Sunrise_(Sky_News)) and GB News, and was a daytime favourite alongside [Ruth Langsford](https://en.wikipedia.org/wiki/Ruth_Langsford).",
+      "Before TV, he worked as a benefits clerk and a Primark manager, then landed a farming show at Ulster Television.",
+      "He was named after broadcaster [Eamonn Andrews](https://en.wikipedia.org/wiki/Eamonn_Andrews), and later earned an OBE for services to broadcasting."
+    ],
+    "hook": "died at 67 after decades as a UK breakfast TV favourite.",
+    "sources": [
+      "https://www.hollywoodreporter.com/tv/tv-news/eamonn-holmes-dead-daytime-tv-host-britain-1236773857/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-12T00:42:27.678Z"
   }
 }

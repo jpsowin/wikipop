@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wikipop.sowin.io/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/archive.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/explore.html</loc>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://wikipop.sowin.io/month/2026-03/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/month/2026-04/</loc>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://wikipop.sowin.io/month/2026-12/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/day/2025-01-02-squid-game-season-2/</loc>
@@ -2934,6 +2934,10 @@
   </url>
   <url>
     <loc>https://wikipop.sowin.io/day/2026-12-09-alexandria-ocasio-cortez/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wikipop.sowin.io/day/2026-12-10-eamonn-holmes/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

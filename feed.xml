@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 00:30:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:42:28 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Eamonn Holmes</title>
+      <link>https://en.wikipedia.org/wiki/Eamonn_Holmes</link>
+      <description>Eamonn Holmes was a Northern Irish broadcaster and journalist.</description>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Eamonn_Holmes#2026-12-10</guid>
+      <category>Northern Irish television presenter (1959–2026)</category>
+    </item>
     <item>
       <title>Alexandria Ocasio-Cortez</title>
       <link>https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez</link>
@@ -245,14 +253,6 @@
       <pubDate>Wed, 11 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Stacy_Keach#2026-11-11</guid>
       <category>American actor (1941–2026)</category>
-    </item>
-    <item>
-      <title>David Walliams</title>
-      <link>https://en.wikipedia.org/wiki/David_Walliams</link>
-      <description>David Edward Williams, known professionally as David Walliams, is an English actor, comedian, writer and television personality. He rose to prominence for his work with Matt Lucas on the BBC sketch comedy series Little Britain (2003–2006) and Come Fly with Me (2010–2011). From 2012 to 2022, Walliams was a judge on the television talent competition Britain&apos;s Got Talent, for which he received multiple National Television Awards.</description>
-      <pubDate>Tue, 10 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/David_Walliams#2026-11-10</guid>
-      <category>English comedian, writer and actor (born 1971)</category>
     </item>
   </channel>
 </rss>

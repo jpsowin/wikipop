@@ -1907,9 +1907,11 @@
   {
     "title": "Xin Zhui",
     "url": "https://en.wikipedia.org/wiki/Xin_Zhui",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Xin_Zhui.jpg/960px-Xin_Zhui.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Xin_Zhui.jpg/330px-Xin_Zhui.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Xin Zhui.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Xin Zhui, also known as Lady Dai or the Marchioness of Dai, was a Chinese noblewoman. She was the wife of Li Cang (利蒼), the Marquis of Dai (軑) and chancellor of the Changsha Kingdom, during the Western Han dynasty. Her tomb, containing her well-preserved remains and 1,400 artifacts, was discovered in 1971 at Mawangdui, Changsha. Her body and belongings are currently under the care of the Hunan Museum; artifacts from her tomb were displayed in Santa Barbara and New York City in 2009. Her body is notable as being one of the best-preserved mummies ever found.",
+    "description": "Well-preserved ancient body found in China"
   },
   {
     "title": "Hess triangle",
