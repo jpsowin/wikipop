@@ -1912,5 +1912,23 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-12T00:42:27.678Z"
+  },
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "title": "The_Game_Awards_2026",
+    "show": true,
+    "confidence": 93,
+    "bullets": [
+      "Rockstar's long-awaited [Grand Theft Auto VI](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) [won Game of the Year](https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/), and [Manni L. Perez](https://en.wikipedia.org/wiki/Manni_L._Perez) took Best Performance.",
+      "Speeches got political: the developer behind indie hit Big Walk urged viewers to boycott Xbox, and Microsoft [responded publicly](https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/) that it takes human rights seriously.",
+      "The game launched in November, 13 years after the last one, and plenty of rivals [shuffled their release dates](https://en.wikipedia.org/wiki/2026_in_video_games) to stay out of its way."
+    ],
+    "hook": "crowned Grand Theft Auto VI its Game of the Year.",
+    "sources": [
+      "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/",
+      "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-12T23:20:47.612Z"
   }
 }
