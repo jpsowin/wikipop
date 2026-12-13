@@ -1930,5 +1930,24 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-12T23:20:47.612Z"
+  },
+  "2026-12-12": {
+    "date": "2026-12-12",
+    "title": "Anthony_Joshua",
+    "show": true,
+    "confidence": 97,
+    "bullets": [
+      "Anthony Joshua [beat Tyson Fury by majority decision](https://www.espn.com/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing) in [Cardiff](https://en.wikipedia.org/wiki/Cardiff), becoming a three-time heavyweight champ like [Muhammad Ali](https://en.wikipedia.org/wiki/Muhammad_Ali), [Lennox Lewis](https://en.wikipedia.org/wiki/Lennox_Lewis) and [Evander Holyfield](https://en.wikipedia.org/wiki/Evander_Holyfield).",
+      "The fight was a clinch-fest that drew boos, and Joshua's corner told him to [ignore the referee](https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448) and the jeers.",
+      "[Jake Paul](https://en.wikipedia.org/wiki/Jake_Paul) [bet $1 million on Joshua and won](https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m), cashing in on the man who broke his jaw last December."
+    ],
+    "hook": "beat Tyson Fury to become a three-time heavyweight champion.",
+    "sources": [
+      "https://www.espn.com/boxing/story/_/id/50750696/tyson-fury-anthony-joshua-live-updates-boxing",
+      "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448",
+      "https://www.espn.com/boxing/story/_/id/50754065/fury-vs-joshua-jake-paul-betting-1m"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-13T23:05:32.913Z"
   }
 }

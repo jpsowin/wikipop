@@ -1916,9 +1916,11 @@
   {
     "title": "Hess triangle",
     "url": "https://en.wikipedia.org/wiki/Hess_triangle",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hesstriangle.jpg/960px-Hesstriangle.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hesstriangle.jpg/330px-Hesstriangle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Hesstriangle.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "The Hess triangle is a triangular, 500-square-inch (0.32 m2) plot of private land surrounded by a public sidewalk at the corner of Seventh Avenue South and Christopher Street in the West Village neighborhood of Manhattan in New York City. The plot is an isosceles triangle covered by a mosaic plaque that reads:PROPERTY OF THE HESS ESTATE WHICH HAS NEVER BEEN DEDICATED FOR PUBLIC PURPOSES",
+    "description": "Small tiled plot of land in New York City"
   },
   {
     "title": "Mr. Immortal",

@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "4023195969bcfca0",
-  "lastmod": "2026-12-12"
+  "hash": "bb1bf6163b1e4b19",
+  "lastmod": "2026-12-13"
  },
  "archive.html": {
-  "hash": "bf82fc8466985685",
-  "lastmod": "2026-12-12"
+  "hash": "5ef34b7975bbbe2a",
+  "lastmod": "2026-12-13"
  },
  "explore.html": {
-  "hash": "18658c4a1b5db239",
-  "lastmod": "2026-12-12"
+  "hash": "5fee9e2f7b596ce1",
+  "lastmod": "2026-12-13"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -116,8 +116,8 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "c43f70f2dffe1b35",
-  "lastmod": "2026-12-12"
+  "hash": "c7964d9c88a79670",
+  "lastmod": "2026-12-13"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "441c7fd9fe29ef13",
@@ -2940,7 +2940,11 @@
   "lastmod": "2026-12-12"
  },
  "day/2026-12-11-the-game-awards-2026/": {
-  "hash": "b2fa8c4e057e0fc4",
-  "lastmod": "2026-12-12"
+  "hash": "b73fee47d668b41f",
+  "lastmod": "2026-12-13"
+ },
+ "day/2026-12-12-anthony-joshua/": {
+  "hash": "e472c473a2b96e1c",
+  "lastmod": "2026-12-13"
  }
 }

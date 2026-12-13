@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 23:20:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:05:33 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Anthony Joshua</title>
+      <link>https://en.wikipedia.org/wiki/Anthony_Joshua</link>
+      <description>Anthony Oluwafemi Olaseni Joshua is a British professional boxer. He is a three-time heavyweight champion, having held the World Boxing Association (WBA) title since December 2026. He previously held the unified heavyweight championship twice between 2017 and 2021. He also held the International Boxing Organization (IBO) title during his reigns as champion. At regional level, he held the British and Commonwealth heavyweight titles from 2015 to 2016.</description>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Anthony_Joshua#2026-12-12</guid>
+      <category>British boxer (born 1989)</category>
+    </item>
     <item>
       <title>The Game Awards 2026</title>
       <link>https://en.wikipedia.org/wiki/The_Game_Awards_2026</link>
@@ -245,14 +253,6 @@
       <pubDate>Fri, 13 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Nvidia#2026-11-13</guid>
       <category>American multinational technology company</category>
-    </item>
-    <item>
-      <title>Colette Kress</title>
-      <link>https://en.wikipedia.org/wiki/Colette_Kress</link>
-      <description>Colette Marie Kress is an American business executive. She has been the interim chief executive officer (CEO) of Nvidia since November 12, 2026. Kress became CEO following the resignation of former CEO and Nvidia co-founder Jensen Huang.</description>
-      <pubDate>Thu, 12 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Colette_Kress#2026-11-12</guid>
-      <category>American business executive (born 1967)</category>
     </item>
   </channel>
 </rss>
