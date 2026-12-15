@@ -1964,5 +1964,22 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-15T03:59:11.297Z"
+  },
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "title": "Killing_of_JonBenét_Ramsey",
+    "show": true,
+    "confidence": 85,
+    "bullets": [
+      "[Netflix](https://en.wikipedia.org/wiki/Netflix) released [The Murder of JonBenét Ramsey](https://en.wikipedia.org/wiki/The_Murder_of_JonBen%C3%A9t_Ramsey), a six-part series revisiting the unsolved 1996 killing in [Boulder](https://en.wikipedia.org/wiki/Boulder,_Colorado).",
+      "[Melissa McCarthy](https://en.wikipedia.org/wiki/Melissa_McCarthy) and [Clive Owen](https://en.wikipedia.org/wiki/Clive_Owen) play parents [Patsy Ramsey](https://en.wikipedia.org/wiki/Patsy_Ramsey) and [John Ramsey](https://en.wikipedia.org/wiki/John_Bennett_Ramsey), following the family before and after the murder.",
+      "Netflix's 2024 take, Cold Case: Who Killed JonBenét Ramsey, [was its most-watched show that week](https://variety.com/2024/tv/news/who-killed-jonbenet-ramsey-ratings-netflix-views-1236233818/), with 13.4 million views."
+    ],
+    "hook": "is back in focus after Netflix's series with Melissa McCarthy.",
+    "sources": [
+      "https://variety.com/2024/tv/news/who-killed-jonbenet-ramsey-ratings-netflix-views-1236233818/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-15T05:34:16.014Z"
   }
 }
