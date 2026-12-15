@@ -1925,9 +1925,11 @@
   {
     "title": "Mr. Immortal",
     "url": "https://en.wikipedia.org/wiki/Mr._Immortal",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/92/Mister_Immortal.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/9/92/Mister_Immortal.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "socialImage": "File:Mister Immortal.png",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Mr. Immortal is a fictional superhero appearing in American comic books published by Marvel Comics. He is the leader of the Great Lakes Avengers.",
+    "description": "Comics character"
   },
   {
     "title": "The Crooked House",

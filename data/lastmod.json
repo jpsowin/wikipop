@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "bb1bf6163b1e4b19",
-  "lastmod": "2026-12-13"
+  "hash": "3b80f71d026d82c0",
+  "lastmod": "2026-12-15"
  },
  "archive.html": {
-  "hash": "5ef34b7975bbbe2a",
-  "lastmod": "2026-12-13"
+  "hash": "62670a8b7f815681",
+  "lastmod": "2026-12-15"
  },
  "explore.html": {
-  "hash": "5fee9e2f7b596ce1",
-  "lastmod": "2026-12-13"
+  "hash": "1a903c9913279545",
+  "lastmod": "2026-12-15"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -116,8 +116,8 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "c7964d9c88a79670",
-  "lastmod": "2026-12-13"
+  "hash": "481ec3b03816179d",
+  "lastmod": "2026-12-15"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "441c7fd9fe29ef13",
@@ -2944,7 +2944,11 @@
   "lastmod": "2026-12-13"
  },
  "day/2026-12-12-anthony-joshua/": {
-  "hash": "e472c473a2b96e1c",
-  "lastmod": "2026-12-13"
+  "hash": "01c3753afcbeff1c",
+  "lastmod": "2026-12-15"
+ },
+ "day/2026-12-13-lee-majors/": {
+  "hash": "5923add8bb3274de",
+  "lastmod": "2026-12-15"
  }
 }

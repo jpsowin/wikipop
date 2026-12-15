@@ -1949,5 +1949,20 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-13T23:05:32.913Z"
+  },
+  "2026-12-13": {
+    "date": "2026-12-13",
+    "title": "Lee_Majors",
+    "show": true,
+    "confidence": 90,
+    "bullets": [
+      "Lee Majors, the actor who played bionic hero [Steve Austin](https://en.wikipedia.org/wiki/Steve_Austin_(character)) on [The Six Million Dollar Man](https://en.wikipedia.org/wiki/The_Six_Million_Dollar_Man), died at 87.",
+      "He also starred in [The Big Valley](https://en.wikipedia.org/wiki/The_Big_Valley) and The Fall Guy, keeping him on TV screens for more than 20 years.",
+      "Acting wasn't the plan: he wanted to coach football until a back injury at [Eastern Kentucky University](https://en.wikipedia.org/wiki/Eastern_Kentucky_University) ended his playing days and pushed him toward the stage."
+    ],
+    "hook": "died at 87. He played TV's Six Million Dollar Man.",
+    "sources": [],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-15T03:59:11.297Z"
   }
 }
