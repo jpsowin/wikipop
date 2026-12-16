@@ -1934,9 +1934,11 @@
   {
     "title": "The Crooked House",
     "url": "https://en.wikipedia.org/wiki/The_Crooked_House",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Thecrookedhouse-2023-06.jpg/960px-Thecrookedhouse-2023-06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Thecrookedhouse-2023-06.jpg/330px-Thecrookedhouse-2023-06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Thecrookedhouse-2023-06.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "The Crooked House was a pub in South Staffordshire, England. Its name and distinctive appearance were the result of 19th-century mining subsidence which caused one side of the building to be approximately 4 feet (1.2 m) lower than the other. It was known as \"Britain's wonkiest pub\", and optical illusions inside the building made objects appear to roll uphill.",
+    "description": "Former pub in Staffordshire, England"
   },
   {
     "title": "Daeseong-dong",

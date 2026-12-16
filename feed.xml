@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 05:34:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:15:18 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Avengers: Doomsday</title>
+      <link>https://en.wikipedia.org/wiki/Avengers%3A_Doomsday</link>
+      <description>Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.</description>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Avengers%3A_Doomsday#2026-12-15</guid>
+      <category>2026 Marvel Studios film</category>
+    </item>
     <item>
       <title>Killing of JonBenét Ramsey</title>
       <link>https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey</link>
@@ -245,14 +253,6 @@
       <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Robert_Pattinson#2026-11-16</guid>
       <category>English actor (born 1986)</category>
-    </item>
-    <item>
-      <title>Archive of Our Own</title>
-      <link>https://en.wikipedia.org/wiki/Archive_of_Our_Own</link>
-      <description>Archive of Our Own (AO3) is a nonprofit, open-source repository for fanfiction (fanfic) and other fanworks contributed by users. The site was created in 2008 by the Organization for Transformative Works.</description>
-      <pubDate>Sun, 15 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Archive_of_Our_Own#2026-11-15</guid>
-      <category>Nonprofit fanfiction repository</category>
     </item>
   </channel>
 </rss>

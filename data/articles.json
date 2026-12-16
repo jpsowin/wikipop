@@ -58674,5 +58674,92 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/Mr._Immortal"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Avengers:_Doomsday",
+    "views": 595017,
+    "rank": 3,
+    "type": "standard",
+    "extract": "Avengers: Doomsday is a 2026 American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron, the film features an ensemble cast led by Robert Downey Jr. as Doctor Doom. In the film, the Avengers, Wakandans, New Avengers, Fantastic Four, and the X-Men converge from different universes to face Doom amidst the collapse of the multiverse.",
+    "description": "2026 Marvel Studios film",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+    "top10": [
+      {
+        "rank": 3,
+        "title": "Avengers:_Doomsday",
+        "views": 595017,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 5,
+        "title": "Killing_of_JonBenét_Ramsey",
+        "views": 238596,
+        "description": "1996 unsolved murder in Boulder, Colorado, US",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+      },
+      {
+        "rank": 7,
+        "title": "Deaths_in_2026",
+        "views": 144993,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 8,
+        "title": "The_Lord_of_the_Rings:_The_Hunt_for_Gollum",
+        "views": 140450,
+        "description": "Upcoming 2027 fantasy film by Andy Serkis",
+        "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum"
+      },
+      {
+        "rank": 9,
+        "title": "Killing_of_Jacky_Jie_Cai_Liang",
+        "views": 133012,
+        "description": "2026 killing in Brooklyn, New York",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang"
+      },
+      {
+        "rank": 10,
+        "title": "Jeff_Bezos",
+        "views": 124754,
+        "description": "American businessman (born 1964)",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      },
+      {
+        "rank": 11,
+        "title": "Lee_Majors",
+        "views": 121015,
+        "description": "American television and film actor ( born 1939 ) known as the Six Million Dollar Man",
+        "url": "https://en.wikipedia.org/wiki/Lee_Majors"
+      },
+      {
+        "rank": 12,
+        "title": "G20",
+        "views": 114516,
+        "description": "Forum of the world's largest economies",
+        "url": "https://en.wikipedia.org/wiki/G20"
+      },
+      {
+        "rank": 13,
+        "title": "King_(2026_film)",
+        "views": 108216,
+        "description": "Upcoming Indian film by Siddharth Anand",
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+      },
+      {
+        "rank": 14,
+        "title": "Dune:_Part_Three",
+        "views": 106709,
+        "description": "2026 film by Denis Villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      }
+    ],
+    "skipped": [
+      "Deaths_in_2026"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/The_Crooked_House"
   }
 ]

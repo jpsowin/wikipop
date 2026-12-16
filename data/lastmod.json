@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "1cfce0e076bd7cf8",
-  "lastmod": "2026-12-15"
+  "hash": "fb26db31f8bf8b58",
+  "lastmod": "2026-12-16"
  },
  "archive.html": {
-  "hash": "7ede6b529e8824ea",
-  "lastmod": "2026-12-15"
+  "hash": "2180e384b96df242",
+  "lastmod": "2026-12-16"
  },
  "explore.html": {
-  "hash": "a502e114890d2560",
-  "lastmod": "2026-12-15"
+  "hash": "56320092f567a122",
+  "lastmod": "2026-12-16"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -116,8 +116,8 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "481ec3b03816179d",
-  "lastmod": "2026-12-15"
+  "hash": "1828711113cf1fef",
+  "lastmod": "2026-12-16"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "c4f02a4e81411fe6",
@@ -2952,7 +2952,11 @@
   "lastmod": "2026-12-15"
  },
  "day/2026-12-14-killing-of-jonbenet-ramsey/": {
-  "hash": "a035f59edb52361d",
-  "lastmod": "2026-12-15"
+  "hash": "90d32b623504e87a",
+  "lastmod": "2026-12-16"
+ },
+ "day/2026-12-15-avengers-doomsday/": {
+  "hash": "dbf88f6db2f62b31",
+  "lastmod": "2026-12-16"
  }
 }
