@@ -58761,5 +58761,92 @@
       "Deaths_in_2026"
     ],
     "obscure": "https://en.wikipedia.org/wiki/The_Crooked_House"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Dune:_Part_Three",
+    "views": 188172,
+    "rank": 8,
+    "type": "standard",
+    "extract": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Legendary Pictures. Villeneuve produced the film with his wife and business partner Tanya Lapointe, Legendary's Mary Parent and Cale Boyter. Timothée Chalamet leads an ensemble cast as Paul Atreides, the despotic Emperor of the Known Universe forced to contend with the fallout of his ascent to the throne, including threats of an insurgency and visions of widespread pandemonium. Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach de Bankolé, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, and Javier Bardem also star.",
+    "description": "2026 film by Denis Villeneuve",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+    "top10": [
+      {
+        "rank": 2,
+        "title": "Avengers:_Doomsday",
+        "views": 1499071,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 5,
+        "title": "Ah_Meng",
+        "views": 383741,
+        "description": "Sumatran orangutan and Singapore tourism icon (1960–2008)",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+      },
+      {
+        "rank": 7,
+        "title": "Killing_of_JonBenét_Ramsey",
+        "views": 210496,
+        "description": "1996 unsolved murder in Boulder, Colorado, US",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+      },
+      {
+        "rank": 8,
+        "title": "Dune:_Part_Three",
+        "views": 188172,
+        "description": "2026 film by Denis Villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      },
+      {
+        "rank": 9,
+        "title": "Anna's_Archive",
+        "views": 174912,
+        "description": "Shadow library search engine",
+        "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+      },
+      {
+        "rank": 10,
+        "title": "Avengers:_Secret_Wars",
+        "views": 163040,
+        "description": "Upcoming Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+      },
+      {
+        "rank": 11,
+        "title": "Bucky_Irving",
+        "views": 160013,
+        "description": "American football player (born 2002)",
+        "url": "https://en.wikipedia.org/wiki/Bucky_Irving"
+      },
+      {
+        "rank": 12,
+        "title": "Deaths_in_2026",
+        "views": 140260,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 13,
+        "title": "Jeff_Bezos",
+        "views": 97143,
+        "description": "American businessman (born 1964)",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      },
+      {
+        "rank": 15,
+        "title": "List_of_Marvel_Cinematic_Universe_films",
+        "views": 85027,
+        "description": "American superhero media franchise films",
+        "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+      }
+    ],
+    "skipped": [
+      "Ah_Meng"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Daeseong-dong"
   }
 ]

@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "fb26db31f8bf8b58",
-  "lastmod": "2026-12-16"
+  "hash": "845cb3c79b20c8ea",
+  "lastmod": "2026-12-17"
  },
  "archive.html": {
-  "hash": "2180e384b96df242",
-  "lastmod": "2026-12-16"
+  "hash": "25b5f25d4c40beb2",
+  "lastmod": "2026-12-17"
  },
  "explore.html": {
-  "hash": "56320092f567a122",
-  "lastmod": "2026-12-16"
+  "hash": "2f9da76a80c8d142",
+  "lastmod": "2026-12-17"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -116,8 +116,8 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "1828711113cf1fef",
-  "lastmod": "2026-12-16"
+  "hash": "94989daee57854bb",
+  "lastmod": "2026-12-17"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "c4f02a4e81411fe6",
@@ -2956,7 +2956,11 @@
   "lastmod": "2026-12-16"
  },
  "day/2026-12-15-avengers-doomsday/": {
-  "hash": "dbf88f6db2f62b31",
-  "lastmod": "2026-12-16"
+  "hash": "b446e5694d35f813",
+  "lastmod": "2026-12-17"
+ },
+ "day/2026-12-16-dune-part-three/": {
+  "hash": "038274a25d7c9660",
+  "lastmod": "2026-12-17"
  }
 }

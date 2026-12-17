@@ -1943,9 +1943,11 @@
   {
     "title": "Daeseong-dong",
     "url": "https://en.wikipedia.org/wiki/Daeseong-dong",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Daeseong-dong_in_2022.jpg/960px-Daeseong-dong_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Daeseong-dong_Scene.jpg/330px-Daeseong-dong_Scene.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Daeseong-dong in 2022.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Daeseong-dong is a village in South Korea close to the North Korean border. It lies within the Korean Demilitarized Zone (DMZ). The village is about 1.6 kilometres south of the Bridge of No Return, and 12 km from the city of Kaesong, North Korea. As of 2024, the village has 138 residents, mostly elderly.",
+    "description": "Place in Gyeonggi Province, South Korea"
   },
   {
     "title": "1991 Recopa Sudamericana",

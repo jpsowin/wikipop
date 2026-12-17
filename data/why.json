@@ -1996,5 +1996,21 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-16T18:15:17.438Z"
+  },
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "title": "Dune:_Part_Three",
+    "show": true,
+    "confidence": 82,
+    "bullets": [
+      "[Denis Villeneuve](https://en.wikipedia.org/wiki/Denis_Villeneuve)'s Dune trilogy wraps up Friday, when Part Three hits theaters in IMAX.",
+      "Loosely based on [Dune Messiah](https://en.wikipedia.org/wiki/Dune_Messiah), it picks up years later with Paul as an emperor haunted by his rise.",
+      "[Robert Pattinson](https://en.wikipedia.org/wiki/Robert_Pattinson), Anya Taylor-Joy, Florence Pugh and Javier Bardem join returning stars [Timothée Chalamet](https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet) and Zendaya.",
+      "[Hans Zimmer](https://en.wikipedia.org/wiki/Hans_Zimmer) went big on the score: a full orchestra, after just a handful of players on the first two films."
+    ],
+    "hook": "wraps up Denis Villeneuve's trilogy in theaters this Friday.",
+    "sources": [],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-17T14:33:34.247Z"
   }
 }
