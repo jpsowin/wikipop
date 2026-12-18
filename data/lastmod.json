@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "845cb3c79b20c8ea",
-  "lastmod": "2026-12-17"
+  "hash": "a76af9cf644e45cf",
+  "lastmod": "2026-12-18"
  },
  "archive.html": {
-  "hash": "25b5f25d4c40beb2",
-  "lastmod": "2026-12-17"
+  "hash": "319753b4811639e3",
+  "lastmod": "2026-12-18"
  },
  "explore.html": {
-  "hash": "2f9da76a80c8d142",
-  "lastmod": "2026-12-17"
+  "hash": "8b4fe5d11d3b5845",
+  "lastmod": "2026-12-18"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -2960,7 +2960,11 @@
   "lastmod": "2026-12-17"
  },
  "day/2026-12-16-dune-part-three/": {
-  "hash": "038274a25d7c9660",
-  "lastmod": "2026-12-17"
+  "hash": "b77256218a802eee",
+  "lastmod": "2026-12-18"
+ },
+ "day/2026-12-17-annas-archive/": {
+  "hash": "a64b03813e8c8763",
+  "lastmod": "2026-12-18"
  }
 }

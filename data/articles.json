@@ -58848,5 +58848,92 @@
       "Ah_Meng"
     ],
     "obscure": "https://en.wikipedia.org/wiki/Daeseong-dong"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Anna's_Archive",
+    "views": 229018,
+    "rank": 7,
+    "type": "standard",
+    "extract": "Anna's Archive was an open-source search engine for shadow libraries that was launched by the pseudonymous Anna, shortly after law enforcement efforts to shut down Z-Library in 2022. The site aggregated records from Z-Library, Sci-Hub, and Library Genesis (LibGen), among other sources. It called itself \"the largest truly open library in human history\", and has said it aimed to \"catalog all the books in existence\" and \"track humanity's progress toward making all these books easily available in digital form\". It claimed not to be liable for downloads of copyrighted works since it did not directly host any files, instead linking to third-party downloads. Having been targeted nonetheless, facing government blocks and legal action from rightsholders and publishing trade associations for engaging in large-scale copyright infringement, Anna's Archive ceased operation on December 16, 2026.",
+    "description": "Shadow library search engine",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Annasarchivehome_1.15.25.png/330px-Annasarchivehome_1.15.25.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+    "top10": [
+      {
+        "rank": 2,
+        "title": "Avengers:_Doomsday",
+        "views": 1370914,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 6,
+        "title": "Avengers:_Secret_Wars",
+        "views": 231356,
+        "description": "Upcoming Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+      },
+      {
+        "rank": 7,
+        "title": "Anna's_Archive",
+        "views": 229018,
+        "description": "Shadow library search engine",
+        "url": "https://en.wikipedia.org/wiki/Anna's_Archive"
+      },
+      {
+        "rank": 8,
+        "title": "Killing_of_JonBenét_Ramsey",
+        "views": 199747,
+        "description": "1996 unsolved murder in Boulder, Colorado, US",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+      },
+      {
+        "rank": 9,
+        "title": "Dune:_Part_Three",
+        "views": 199139,
+        "description": "2026 film by Denis Villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      },
+      {
+        "rank": 10,
+        "title": "Ah_Meng",
+        "views": 171958,
+        "description": "Female Sumatran orangutan (1960–2008)",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+      },
+      {
+        "rank": 11,
+        "title": "Howard_Lutnick",
+        "views": 153606,
+        "description": "American businessman and government official (born 1961)",
+        "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
+      },
+      {
+        "rank": 12,
+        "title": "Deaths_in_2026",
+        "views": 138255,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 13,
+        "title": "Library_Genesis",
+        "views": 116417,
+        "description": "File-sharing website for publications",
+        "url": "https://en.wikipedia.org/wiki/Library_Genesis"
+      },
+      {
+        "rank": 14,
+        "title": "Harvest_now,_decrypt_later",
+        "views": 110187,
+        "description": "Surveillance strategy",
+        "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+      }
+    ],
+    "skipped": [
+      "Avengers:_Secret_Wars"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/1991_Recopa_Sudamericana"
   }
 ]

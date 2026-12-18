@@ -2012,5 +2012,21 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-17T14:33:34.247Z"
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "title": "Anna's_Archive",
+    "show": true,
+    "confidence": 92,
+    "bullets": [
+      "The huge [shadow library](https://en.wikipedia.org/wiki/Shadow_library) search engine says it has shut down, after its operators were locked out of their servers in what looked like an \"enforcement action.\"",
+      "It billed itself as \"the largest truly open library in human history,\" indexing millions of books and research papers.",
+      "It launched in November 2022, just days after US authorities seized several [Z-Library](https://en.wikipedia.org/wiki/Z-Library) domains.",
+      "It also got pulled into AI lawsuits, with [Nvidia](https://en.wikipedia.org/wiki/Nvidia) accused of training on shadow-library data, though the site denied dealing with Nvidia directly."
+    ],
+    "hook": "said it has shut down after being locked out of its servers.",
+    "sources": [],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-18T14:16:22.749Z"
   }
 }

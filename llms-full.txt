@@ -5,6 +5,29 @@ Updated daily. Each section is one day. WikiPop's Pick is the curated entry; the
 
 ---
 
+## 2026-12-17 — WikiPop's Pick: Anna's Archive
+
+Category: Shadow library search engine
+Views: 229,018
+Wikipedia: https://en.wikipedia.org/wiki/Anna's_Archive
+On-site page: https://wikipop.sowin.io/day/2026-12-17-annas-archive/
+
+Anna's Archive was an open-source search engine for shadow libraries that was launched by the pseudonymous Anna, shortly after law enforcement efforts to shut down Z-Library in 2022. The site aggregated records from Z-Library, Sci-Hub, and Library Genesis (LibGen), among other sources. It called itself "the largest truly open library in human history", and has said it aimed to "catalog all the books in existence" and "track humanity's progress toward making all these books easily available in digital form". It claimed not to be liable for downloads of copyrighted works since it did not directly host any files, instead linking to third-party downloads. Having been targeted nonetheless, facing government blocks and legal action from rightsholders and publishing trade associations for engaging in large-scale copyright infringement, Anna's Archive ceased operation on December 16, 2026.
+
+### Full top 10 on 2026-12-17
+- Avengers: Doomsday (1,370,914 views): 2026 Marvel Studios film
+- Avengers: Secret Wars (231,356 views): Upcoming Marvel Studios film
+- Anna's Archive (229,018 views): Shadow library search engine
+- Killing of JonBenét Ramsey (199,747 views): 1996 unsolved murder in Boulder, Colorado, US
+- Dune: Part Three (199,139 views): 2026 film by Denis Villeneuve
+- Ah Meng (171,958 views): Female Sumatran orangutan (1960–2008)
+- Howard Lutnick (153,606 views): American businessman and government official (born 1961)
+- Deaths in 2026 (138,255 views)
+- Library Genesis (116,417 views): File-sharing website for publications
+- Harvest now, decrypt later (110,187 views): Surveillance strategy
+
+---
+
 ## 2026-12-16 — WikiPop's Pick: Dune: Part Three
 
 Category: 2026 film by Denis Villeneuve
