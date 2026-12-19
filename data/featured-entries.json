@@ -1963,7 +1963,9 @@
     "url": "https://en.wikipedia.org/wiki/Tingo_Group",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/960px-U.S._Securities_and_Exchange_Commission_headquarters.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "socialImage": "File:U.S. Securities and Exchange Commission headquarters.JPG",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Tingo Group, Inc. was a publicly traded fintech and agri-fintech conglomerate initially established in Nigeria, with operations across Africa, Southeast Asia, and the Middle East.",
+    "description": "Agri-fintech company"
   },
   {
     "title": "Masturbate-a-thon",

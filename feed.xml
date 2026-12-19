@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 14:16:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:31:21 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Avengers: Secret Wars</title>
+      <link>https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars</link>
+      <description>Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, and Samuel L. Jackson.</description>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars#2026-12-18</guid>
+      <category>Upcoming Marvel Studios film</category>
+    </item>
     <item>
       <title>Anna&apos;s Archive</title>
       <link>https://en.wikipedia.org/wiki/Anna&apos;s_Archive</link>
@@ -245,14 +253,6 @@
       <pubDate>Thu, 19 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Ella_Langley#2026-11-19</guid>
       <category>American country singer-songwriter (born 1999)</category>
-    </item>
-    <item>
-      <title>Grand Theft Auto VI</title>
-      <link>https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI</link>
-      <description>Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013&apos;s Grand Theft Auto V, and the sixteenth entry overall. Set within the fictional US state of Leonida, based on Florida, and in the fictional city of Vice City, based on Miami, the story follows the criminal duo of Jason Duval and Lucia Caminos. Players are able to freely roam Leonida&apos;s open world.</description>
-      <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI#2026-11-18</guid>
-      <category>2026 video game</category>
     </item>
   </channel>
 </rss>

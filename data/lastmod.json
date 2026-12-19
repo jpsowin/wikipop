@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "a76af9cf644e45cf",
-  "lastmod": "2026-12-18"
+  "hash": "9d6297d3cdd0175f",
+  "lastmod": "2026-12-19"
  },
  "archive.html": {
-  "hash": "319753b4811639e3",
-  "lastmod": "2026-12-18"
+  "hash": "b1e97c28d405668d",
+  "lastmod": "2026-12-19"
  },
  "explore.html": {
-  "hash": "8b4fe5d11d3b5845",
-  "lastmod": "2026-12-18"
+  "hash": "2e76c57b78816917",
+  "lastmod": "2026-12-19"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -2964,7 +2964,11 @@
   "lastmod": "2026-12-18"
  },
  "day/2026-12-17-annas-archive/": {
-  "hash": "a64b03813e8c8763",
-  "lastmod": "2026-12-18"
+  "hash": "4726697535a40706",
+  "lastmod": "2026-12-19"
+ },
+ "day/2026-12-18-avengers-secret-wars/": {
+  "hash": "78f10b31236524ff",
+  "lastmod": "2026-12-19"
  }
 }

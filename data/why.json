@@ -2028,5 +2028,23 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-18T14:16:22.749Z"
+  },
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "title": "Avengers:_Secret_Wars",
+    "show": true,
+    "confidence": 82,
+    "bullets": [
+      "[Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) [just opened in theaters](https://abcnews.com/amp/GMA/Culture/avengers-doomsday-film-what-to-know/story?id=138856236), and fans are already looking ahead to its sequel, Secret Wars.",
+      "[Robert Downey Jr.](https://en.wikipedia.org/wiki/Robert_Downey_Jr.) is back in the [Marvel Cinematic Universe](https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe), this time playing the villain, Doctor Doom.",
+      "He said he'd only return if the [Russo brothers](https://en.wikipedia.org/wiki/Anthony_and_Joe_Russo) did too, and he wrote the character's big speech himself.",
+      "Doomsday puts the Avengers, Fantastic Four and X-Men on screen together, and Secret Wars [began filming this month](https://en.wikipedia.org/wiki/Production_of_Avengers:_Doomsday_and_Avengers:_Secret_Wars)."
+    ],
+    "hook": "follows Doomsday, Robert Downey Jr.'s return to Marvel.",
+    "sources": [
+      "https://abcnews.com/amp/GMA/Culture/avengers-doomsday-film-what-to-know/story?id=138856236"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-19T13:31:20.144Z"
   }
 }

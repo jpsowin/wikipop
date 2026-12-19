@@ -58935,5 +58935,89 @@
       "Avengers:_Secret_Wars"
     ],
     "obscure": "https://en.wikipedia.org/wiki/1991_Recopa_Sudamericana"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Avengers:_Secret_Wars",
+    "views": 262411,
+    "rank": 7,
+    "type": "standard",
+    "extract": "Avengers: Secret Wars is an upcoming American superhero film based on the Marvel Comics superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is intended to be a direct sequel to Avengers: Doomsday (2026) and the 40th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Michael Waldron, Stephen McFeely, and the team of Chris McKenna and Erik Sommers, the film features an ensemble cast including Robert Downey Jr., Chris Evans, Pedro Pascal, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Simu Liu, Joseph Quinn, Letitia Wright, Benedict Cumberbatch, Hayley Atwell, Sadie Sink, Paul Bettany, Ryan Gosling, Noah Jupe, and Samuel L. Jackson.",
+    "description": "Upcoming Marvel Studios film",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Avengers_Secret_Wars_logo.jpg/330px-Avengers_Secret_Wars_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+    "top10": [
+      {
+        "rank": 2,
+        "title": "Avengers:_Doomsday",
+        "views": 1372452,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 6,
+        "title": "Dune:_Part_Three",
+        "views": 294002,
+        "description": "2026 film by Denis Villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      },
+      {
+        "rank": 7,
+        "title": "Avengers:_Secret_Wars",
+        "views": 262411,
+        "description": "Upcoming Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+      },
+      {
+        "rank": 8,
+        "title": "Killing_of_JonBenét_Ramsey",
+        "views": 182134,
+        "description": "1996 unsolved murder in Boulder, Colorado, US",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+      },
+      {
+        "rank": 9,
+        "title": "XXX_(film_series)",
+        "views": 142259,
+        "description": "American spy action film series by Rich Wilkes",
+        "url": "https://en.wikipedia.org/wiki/XXX_(film_series)"
+      },
+      {
+        "rank": 10,
+        "title": "Deaths_in_2026",
+        "views": 137205,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 11,
+        "title": "Harvest_now,_decrypt_later",
+        "views": 126206,
+        "description": "Surveillance strategy",
+        "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later"
+      },
+      {
+        "rank": 12,
+        "title": "Jeff_Bezos",
+        "views": 118402,
+        "description": "American businessman (born 1964)",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Bezos"
+      },
+      {
+        "rank": 13,
+        "title": "Luigi_Mangione",
+        "views": 115920,
+        "description": "American killer (born 1998)",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
+      },
+      {
+        "rank": 14,
+        "title": "List_of_Marvel_Cinematic_Universe_films",
+        "views": 108447,
+        "description": "American superhero media franchise films",
+        "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films"
+      }
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Tingo_Group"
   }
 ]
