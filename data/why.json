@@ -2046,5 +2046,26 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-19T13:31:20.144Z"
+  },
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "title": "Luigi_Mangione",
+    "show": true,
+    "confidence": 93,
+    "bullets": [
+      "A federal judge [sentenced Mangione to more than 35 years in prison](https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576) for the [killing](https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson) of [UnitedHealthcare](https://en.wikipedia.org/wiki/UnitedHealthcare) CEO Brian Thompson.",
+      "Judge [Margaret Garnett](https://en.wikipedia.org/wiki/Margaret_Garnett) called it [\"an unfathomable act of deep moral evil\"](https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo) and rejected the government's comparison to terrorism.",
+      "Mangione [told the court](https://www.rollingstone.com/culture/culture-news/luigi-mangione-sentenced-35-years-prison-brian-thompson-1235679263/) that casting him as a hero and Thompson as a villain was \"a gross injustice.\"",
+      "Thompson's widow, Paulette, [said](https://abcnews.com/US/brian-thompsons-family-friends-describe-overwhelming-grief-sentencing/story?id=139040770) her sons \"had to grieve their dad while the world debated whether his life had value.\""
+    ],
+    "hook": "was sentenced to over 35 years for killing Brian Thompson.",
+    "sources": [
+      "https://www.nbcnews.com/news/us-news/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-rcna614576",
+      "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+      "https://www.rollingstone.com/culture/culture-news/luigi-mangione-sentenced-35-years-prison-brian-thompson-1235679263/",
+      "https://abcnews.com/US/brian-thompsons-family-friends-describe-overwhelming-grief-sentencing/story?id=139040770"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-20T13:41:58.074Z"
   }
 }

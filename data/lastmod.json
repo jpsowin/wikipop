@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "9d6297d3cdd0175f",
-  "lastmod": "2026-12-19"
+  "hash": "f343887829b32b67",
+  "lastmod": "2026-12-20"
  },
  "archive.html": {
-  "hash": "b1e97c28d405668d",
-  "lastmod": "2026-12-19"
+  "hash": "3c7f36b410ae6ae7",
+  "lastmod": "2026-12-20"
  },
  "explore.html": {
-  "hash": "2e76c57b78816917",
-  "lastmod": "2026-12-19"
+  "hash": "d5a7d022701b3cf4",
+  "lastmod": "2026-12-20"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -2968,7 +2968,11 @@
   "lastmod": "2026-12-19"
  },
  "day/2026-12-18-avengers-secret-wars/": {
-  "hash": "78f10b31236524ff",
-  "lastmod": "2026-12-19"
+  "hash": "1b987722f44e5a66",
+  "lastmod": "2026-12-20"
+ },
+ "day/2026-12-19-luigi-mangione/": {
+  "hash": "5e143cd1dff43d45",
+  "lastmod": "2026-12-20"
  }
 }

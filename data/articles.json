@@ -59019,5 +59019,93 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/Tingo_Group"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Luigi_Mangione",
+    "views": 146952,
+    "rank": 10,
+    "type": "standard",
+    "extract": "Luigi Nicholas Mangione is an American man who shot and killed Brian Thompson, the CEO of UnitedHealthcare, in 2024.",
+    "description": "American killer (born 1998)",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Suspect_in_Brian_Thompson_killing_at_hotel_01.png/330px-Suspect_in_Brian_Thompson_killing_at_hotel_01.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+    "top10": [
+      {
+        "rank": 2,
+        "title": "Avengers:_Doomsday",
+        "views": 1142950,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 5,
+        "title": "Dune:_Part_Three",
+        "views": 329988,
+        "description": "2026 film by Denis Villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      },
+      {
+        "rank": 6,
+        "title": "Going_postal",
+        "views": 249437,
+        "description": "Slang for outbursts of anger or violence",
+        "url": "https://en.wikipedia.org/wiki/Going_postal"
+      },
+      {
+        "rank": 7,
+        "title": "Avengers:_Secret_Wars",
+        "views": 215420,
+        "description": "Upcoming Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars"
+      },
+      {
+        "rank": 8,
+        "title": "Killing_of_JonBenét_Ramsey",
+        "views": 172326,
+        "description": "1996 unsolved murder in Boulder, Colorado, US",
+        "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey"
+      },
+      {
+        "rank": 10,
+        "title": "Luigi_Mangione",
+        "views": 146952,
+        "description": "American killer (born 1998)",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Mangione"
+      },
+      {
+        "rank": 11,
+        "title": "Deaths_in_2026",
+        "views": 131531,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      },
+      {
+        "rank": 12,
+        "title": "Tabby_Stoecker",
+        "views": 114911,
+        "description": "British skeleton racer (born 2000)",
+        "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker"
+      },
+      {
+        "rank": 13,
+        "title": "XXXX_(beer)",
+        "views": 109111,
+        "description": "Australian brand of beer",
+        "url": "https://en.wikipedia.org/wiki/XXXX_(beer)"
+      },
+      {
+        "rank": 14,
+        "title": "Delta_Goodrem",
+        "views": 108393,
+        "description": "Australian singer-songwriter (born 1984)",
+        "url": "https://en.wikipedia.org/wiki/Delta_Goodrem"
+      }
+    ],
+    "skipped": [
+      "Deaths_in_2026",
+      "Going_postal"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Masturbate-a-thon"
   }
 ]
