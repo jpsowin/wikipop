@@ -2067,5 +2067,22 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-20T13:41:58.074Z"
+  },
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "title": "Bigg_Boss_(Hindi_TV_series)_season_20",
+    "show": true,
+    "confidence": 93,
+    "bullets": [
+      "Rapper [Yung DSA](https://en.wikipedia.org/wiki/Yung_DSA) beat singer [Qazi Touqeer](https://en.wikipedia.org/wiki/Qazi_Touqeer) to win the [Bigg Boss](https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)) finale, with [Salman Khan](https://en.wikipedia.org/wiki/Salman_Khan) hosting again.",
+      "Fans of Qazi and third-place ScoutOP were shocked, and online claims of a \"rigged\" result spread, though those are allegations, not established facts.",
+      "Contestant [Isha Rikhi](https://en.wikipedia.org/wiki/Isha_Rikhi) [joined the show right after announcing her divorce](https://indianexpress.com/article/entertainment/television/isha-rikhi-joins-bigg-boss-20-after-divorce-with-badshah-no-one-can-break-me-10861553/lite/) from rapper Badshah, declaring \"No one can break me.\""
+    ],
+    "hook": "crowned rapper Yung DSA its winner over Qazi Touqeer.",
+    "sources": [
+      "https://indianexpress.com/article/entertainment/television/isha-rikhi-joins-bigg-boss-20-after-divorce-with-badshah-no-one-can-break-me-10861553/lite/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-21T17:04:39.032Z"
   }
 }

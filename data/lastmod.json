@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "f343887829b32b67",
-  "lastmod": "2026-12-20"
+  "hash": "fea2f6efc1207181",
+  "lastmod": "2026-12-21"
  },
  "archive.html": {
-  "hash": "3c7f36b410ae6ae7",
-  "lastmod": "2026-12-20"
+  "hash": "8f48a8d66d3afb2d",
+  "lastmod": "2026-12-21"
  },
  "explore.html": {
-  "hash": "d5a7d022701b3cf4",
-  "lastmod": "2026-12-20"
+  "hash": "bd657a58941b8048",
+  "lastmod": "2026-12-21"
  },
  "changelog.html": {
   "hash": "4dff0980fb503baf",
@@ -116,8 +116,8 @@
   "lastmod": "2026-12-03"
  },
  "month/2026-12/": {
-  "hash": "94989daee57854bb",
-  "lastmod": "2026-12-17"
+  "hash": "91492c896785eaa5",
+  "lastmod": "2026-12-21"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "c4f02a4e81411fe6",
@@ -2972,7 +2972,11 @@
   "lastmod": "2026-12-20"
  },
  "day/2026-12-19-luigi-mangione/": {
-  "hash": "5e143cd1dff43d45",
-  "lastmod": "2026-12-20"
+  "hash": "d53ee313978afef9",
+  "lastmod": "2026-12-21"
+ },
+ "day/2026-12-20-bigg-boss-hindi-tv-series-season-20/": {
+  "hash": "6d885793527bfd5c",
+  "lastmod": "2026-12-21"
  }
 }

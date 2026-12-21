@@ -1979,9 +1979,11 @@
   {
     "title": "Oscar the Grouch",
     "url": "https://en.wikipedia.org/wiki/Oscar_the_Grouch",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/LBJ_Foundation_DIG14086-069_%2834650875314%29.jpg/960px-LBJ_Foundation_DIG14086-069_%2834650875314%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/LBJ_Foundation_DIG14086-069_%2834650875314%29.jpg/330px-LBJ_Foundation_DIG14086-069_%2834650875314%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:LBJ Foundation DIG14086-069 (34650875314).jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Oscar the Grouch is a Muppet character created by Jim Henson and Jon Stone for the children's television program Sesame Street. He has a green body, no visible nose, and lives in a trash can. Oscar's favorite thing is trash, as evidenced by the song \"I Love Trash\", with a running theme being his collection of seemingly useless items. Although the term \"grouch\" aptly describes Oscar's misanthropic interaction with the other characters, it also refers to his species. The character was originally performed by Caroll Spinney, from the show's first episode until his retirement. Eric Jacobson became understudy for the character in 2015, and in 2018 officially became the primary performer of the role following Spinney's retirement.",
+    "description": "Muppet character on the television program Sesame Street"
   },
   {
     "title": "AS Adema 149–0 SO l'Emyrne",
