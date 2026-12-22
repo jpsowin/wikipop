@@ -2084,5 +2084,21 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-21T17:04:39.032Z"
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "title": "Frankie_Valli",
+    "show": true,
+    "confidence": 97,
+    "bullets": [
+      "Frankie Valli, the sky-high falsetto out front of [The Four Seasons](https://en.wikipedia.org/wiki/The_Four_Seasons_(band)), has died at 92.",
+      "From \"Sherry\" to \"[Can't Take My Eyes Off You](https://en.wikipedia.org/wiki/Can%27t_Take_My_Eyes_Off_You)\" to the \"[Grease](https://en.wikipedia.org/wiki/Grease_(song))\" title song, his voice soundtracked generations.",
+      "A [Newark](https://en.wikipedia.org/wiki/Newark,_New_Jersey) kid, he decided at seven to be a singer after his mom took him to see [Frank Sinatra](https://en.wikipedia.org/wiki/Frank_Sinatra).",
+      "His life became the musical [Jersey Boys](https://en.wikipedia.org/wiki/Jersey_Boys), and [John Lloyd Young](https://en.wikipedia.org/wiki/John_Lloyd_Young), who played him, and bandmate [Bob Gaudio](https://en.wikipedia.org/wiki/Bob_Gaudio) paid tribute."
+    ],
+    "hook": "died at 92, leaving behind the Four Seasons' timeless hits.",
+    "sources": [],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-22T15:15:16.580Z"
   }
 }

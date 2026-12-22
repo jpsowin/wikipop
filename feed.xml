@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 17:04:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:15:17 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Frankie Valli</title>
+      <link>https://en.wikipedia.org/wiki/Frankie_Valli</link>
+      <description>Francesco Stephen Castelluccio, better known by his stage name Frankie Valli, was an American singer who was the lead vocalist of the Four Seasons as well as a successful solo artist. He was known for his countertenor voice.</description>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Frankie_Valli#2026-12-21</guid>
+      <category>American singer (1934–2026)</category>
+    </item>
     <item>
       <title>Bigg Boss (Hindi TV series) season 20</title>
       <link>https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20</link>
@@ -245,14 +253,6 @@
       <pubDate>Sun, 22 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Tom_Jackson_(American_football%2C_born_1951)#2026-11-22</guid>
       <category>American football player and broadcaster (1951–2026)</category>
-    </item>
-    <item>
-      <title>Riemann hypothesis</title>
-      <link>https://en.wikipedia.org/wiki/Riemann_hypothesis</link>
-      <description>In mathematics, the Riemann hypothesis asserts that the Riemann zeta function has its zeros only at the negative even integers and at complex numbers with real part. First posed in 1859 by Bernhard Riemann, it is considered by pure mathematicians to be one of the most important problems in the field. The result has importance in number theory because it implies bounds on the distribution of prime numbers. The name is also used for some closely related analogues such as the Riemann hypothesis for curves over finite fields, which was proved by André Weil around 1940.</description>
-      <pubDate>Sat, 21 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Riemann_hypothesis#2026-11-21</guid>
-      <category>Statement about zeros of the zeta function</category>
     </item>
   </channel>
 </rss>
