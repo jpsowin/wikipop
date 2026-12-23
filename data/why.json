@@ -2100,5 +2100,23 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-22T15:15:16.580Z"
+  },
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "title": "Tommy_DeVito_(American_football)",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "Fill-in QB Tommy DeVito hit [Hunter Henry](https://en.wikipedia.org/wiki/Hunter_Henry) for a game-winning touchdown, and the [Patriots](https://en.wikipedia.org/wiki/New_England_Patriots) stunned [Patrick Mahomes](https://en.wikipedia.org/wiki/Patrick_Mahomes) and the [Chiefs](https://en.wikipedia.org/wiki/Kansas_City_Chiefs).",
+      "Afterward, coach [Mike Vrabel](https://en.wikipedia.org/wiki/Mike_Vrabel) [hugged DeVito and kissed him on the cheek](https://abcnews.com/Politics/wireStory/patriots-eyeing-playoffs-taking-renewed-confidence-win-chiefs-139129827) in the locker room.",
+      "DeVito is only starting because [Drake Maye](https://en.wikipedia.org/wiki/Drake_Maye) is hurt, yet New England's defense held Mahomes to just [109 passing yards](https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs)."
+    ],
+    "hook": "threw the winning TD to stun Patrick Mahomes and the Chiefs.",
+    "sources": [
+      "https://abcnews.com/Politics/wireStory/patriots-eyeing-playoffs-taking-renewed-confidence-win-chiefs-139129827",
+      "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-23T15:05:15.514Z"
   }
 }

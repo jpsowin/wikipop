@@ -1999,7 +1999,9 @@
     "url": "https://en.wikipedia.org/wiki/Generalissimo_Francisco_Franco_is_still_dead",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Francisco_Franco_posed_portrait_photograph.jpg/960px-Francisco_Franco_posed_portrait_photograph.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "socialImage": "File:Francisco Franco posed portrait photograph.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "\"Generalissimo Francisco Franco is still dead\" is a catchphrase that originated in 1975 during the first season of NBC's Saturday Night and which mocked the weeks-long media reports of the impending death of Francisco Franco. It was one of the first catchphrases from the series to enter the general lexicon.",
+    "description": "Catchphrase from Saturday Night Live"
   },
   {
     "title": "Joe Seiders",
