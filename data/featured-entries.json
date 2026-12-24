@@ -2006,9 +2006,11 @@
   {
     "title": "Joe Seiders",
     "url": "https://en.wikipedia.org/wiki/Joe_Seiders",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/88/Joe_Seiders.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/88/Joe_Seiders.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "socialImage": "File:Joe Seiders.jpg",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Joseph Paul Seiders is an American former touring/session multi-instrumentalist and convicted sex offender. He is best known as the drummer and backing vocalist for The New Pornographers from 2014 to 2025, when he was fired after being arrested for possession of child pornography.",
+    "description": "American drummer"
   },
   {
     "title": "Charlie Brown and Franz Stigler incident",

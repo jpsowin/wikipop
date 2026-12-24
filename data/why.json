@@ -2118,5 +2118,26 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-23T15:05:15.514Z"
+  },
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "title": "Clint_Eastwood",
+    "show": true,
+    "confidence": 97,
+    "bullets": [
+      "Clint Eastwood, the TV cowboy who became [Dirty Harry](https://en.wikipedia.org/wiki/Dirty_Harry) and then an Oscar-winning director, [died at 96](https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733).",
+      "He [won his first Oscars at 62](https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/) for [Unforgiven](https://en.wikipedia.org/wiki/Unforgiven), then won best director and picture again with [Million Dollar Baby](https://en.wikipedia.org/wiki/Million_Dollar_Baby).",
+      "A lifelong jazz fan, he directed [Bird](https://en.wikipedia.org/wiki/Bird_(1988_film)) about Charlie Parker and [kept making movies well into his 90s](https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/).",
+      "Steven Spielberg, Hilary Swank, Morgan Freeman and Arnold Schwarzenegger [paid tribute](https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/), and his family called him \"a towering, singular figure.\""
+    ],
+    "hook": "died at 96, the Dirty Harry star who became an Oscar winner.",
+    "sources": [
+      "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
+      "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/",
+      "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+      "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-24T15:02:39.308Z"
   }
 }

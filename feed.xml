@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 15:05:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:02:40 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Clint Eastwood</title>
+      <link>https://en.wikipedia.org/wiki/Clint_Eastwood</link>
+      <description>Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the &quot;Man with No Name&quot; in Sergio Leone&apos;s Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s: Dirty Harry (1971), Magnum Force (1973), The Enforcer (1976), Sudden Impact (1983), and The Dead Pool (1988). These roles, among others, made Eastwood an enduring cultural icon of masculinity. Elected in 1986, Eastwood also served for two years as the mayor of Carmel-by-the-Sea, California.</description>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Clint_Eastwood#2026-12-23</guid>
+      <category>American actor and filmmaker (1930–2026)</category>
+    </item>
     <item>
       <title>Tommy DeVito (American football)</title>
       <link>https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)</link>
@@ -245,14 +253,6 @@
       <pubDate>Tue, 24 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Miley_Cyrus#2026-11-24</guid>
       <category>American singer and actress (born 1992)</category>
-    </item>
-    <item>
-      <title>List of highest-grossing Indian films</title>
-      <link>https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films</link>
-      <description>This ranking lists the highest-grossing Indian films produced by Indian cinema, based on conservative global box office estimates as reported by organisations classified as green by Wikipedia. The figures are not adjusted for inflation. However, there is no official tracking of figures and sources publishing data are frequently pressured to increase their estimates.</description>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films#2026-11-23</guid>
-      
     </item>
   </channel>
 </rss>
