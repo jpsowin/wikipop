@@ -2139,5 +2139,23 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-24T15:02:39.308Z"
+  },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "title": "King_(2026_film)",
+    "show": true,
+    "confidence": 93,
+    "bullets": [
+      "[Shah Rukh Khan](https://en.wikipedia.org/wiki/Shah_Rukh_Khan) and his daughter [Suhana Khan](https://en.wikipedia.org/wiki/Suhana_Khan) star in action thriller King, which [opened worldwide](https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/) on [Christmas Eve](https://en.wikipedia.org/wiki/Christmas_Eve).",
+      "It's Suhana's theatrical debut: she plays a young woman out for revenge, and her dad plays the assassin who trains her.",
+      "[Deepika Padukone](https://en.wikipedia.org/wiki/Deepika_Padukone) first turned down her role over personal commitments, then said yes after Khan adjusted the schedule.",
+      "It's a family affair: Khan's wife [Gauri Khan](https://en.wikipedia.org/wiki/Gauri_Khan) produced it, and he's back with [Pathaan](https://en.wikipedia.org/wiki/Pathaan_(film)) director [Siddharth Anand](https://en.wikipedia.org/wiki/Siddharth_Anand)."
+    ],
+    "hook": "puts Shah Rukh Khan and daughter Suhana in cinemas worldwide.",
+    "sources": [
+      "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-25T15:02:22.744Z"
   }
 }
