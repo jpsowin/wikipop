@@ -41,6 +41,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import * as S from '../social/slides.mjs';
+import { autoHighlight } from './highlight.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(HERE, '..');
@@ -418,9 +419,9 @@ export async function autoSlides(entry) {
   if (!b.out && sents.length >= 2) { first = sents[0]; b = take(1, 420); }
   const c = take(b.out ? b.i : a.i, 420);
   if (!b.out) return null;
-  const cur = { slide1: { text: first }, slide2: { heading: 'More about it', paras: [b.out] }, extraSlides: [], image: commonsFileOf(sum),
+  const cur = { slide1: { text: autoHighlight(first) }, slide2: { heading: 'More about it', paras: [autoHighlight(b.out)] }, extraSlides: [], image: commonsFileOf(sum),
     caption: `${entry.title}: ${plain(first)}\n\nThe full entry: link in bio.`, reviewed: false, auto: true };
-  if (c.out) cur.slide3 = { heading: 'And then', paras: [c.out] };
+  if (c.out) cur.slide3 = { heading: 'And then', paras: [autoHighlight(c.out)] };
   if (FLAG_RE.test([entry.title, text].join(' '))) cur.hard = true;
   return cur;
 }
