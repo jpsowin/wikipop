@@ -65,6 +65,7 @@ const flag = name => argv.includes(name);
 const opt = name => { const i = argv.indexOf(name); return i >= 0 ? argv[i + 1] : undefined; };
 const MODE = argv.find(a => a === 'render' || a === 'post') || 'render';
 const DRY = flag('--dry-run');
+const OBSCURE_ONLY = flag('--obscure-only'); // the WikiPop pick is already scheduled; send only the obscure post
 const THREADS_ONLY = flag('--threads-only'); // leave Instagram alone (it may already have these posts)
 const DATE_ARG = opt('--date');
 const OBSCURE_ARG = opt('--obscure');
@@ -726,7 +727,7 @@ async function main() {
   }
   if (MODE !== 'post') return;
 
-  const toSend = posts.filter(p => !(p.errors && p.errors.length));
+  const toSend = posts.filter(p => !(p.errors && p.errors.length) && !(OBSCURE_ONLY && p.kind === 'trending'));
   if (DRY) {
     for (const p of toSend) {
       if (!THREADS_ONLY) console.log(`\nDRY RUN ${p.kind} payload:\n` + JSON.stringify(payloadFor(p, p.slides.map((_, i) => ({ id: `<media ${i + 1}>`, path: `<path ${i + 1}>` }))), null, 2));

@@ -13,6 +13,10 @@ on:
         description: "Only post to Threads (Instagram already has these posts)"
         type: boolean
         default: false
+      obscure_only:
+        description: "Only send the obscure post (the WikiPop pick is already scheduled)"
+        type: boolean
+        default: false
       obscure:
         description: "Use this obscure entry (exact title) instead of today's pick"
         type: string
@@ -42,6 +46,7 @@ jobs:
         run: |
           ARGS=()
           [ "${{ inputs.threads_only }}" = "true" ] && ARGS+=(--threads-only)
+          [ "${{ inputs.obscure_only }}" = "true" ] && ARGS+=(--obscure-only)
           [ -n "$OBSCURE" ] && ARGS+=(--obscure "$OBSCURE")
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             node scripts/social.mjs post --dry-run "${ARGS[@]}"
