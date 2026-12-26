@@ -1664,13 +1664,26 @@
         "Tashirojima, off the coast of Miyagi, is known as \"Cat Island\". Its population fell from around 1,000 in the 1950s to around 80 in 2015, but the stray cats thrive. [[Pet dogs aren't allowed on the island]]."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "The 2011 tsunami",
+        "paras": [
+          "The Tōhoku tsunami destroyed the harbor, and the cats fled inland. Afterward, at least [[80 cats were captured and vaccinated]] within days to stop a parvo outbreak. By 2015, the harbor had been rebuilt, and tourism stayed steady."
+        ]
+      }
+    ],
     "caption": "Tashirojima: a small Japanese island where the cats outnumber the people, and feeding them is believed to bring good fortune. Pet dogs aren't allowed.",
     "image": "File:Tashirojima Island.JPG",
     "imgPos": "50% 50%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": false,
+    "slide3": {
+      "heading": "Cats outnumber people",
+      "paras": [
+        "About 80 people lived there in 2015, down from around 1,000 in the 1950s. The cats outnumber them by several hundred, and [[pet dogs are not allowed]]. A small cat shrine stands in the middle of the island."
+      ]
+    }
   },
   "Demon core": {
     "slide1": {
@@ -1695,18 +1708,31 @@
       "text": "A German town is building a pyramid that [[won't be finished until the year 3183]]. A new block is added every ten years."
     },
     "slide2": {
-      "heading": "A 1,190-year project",
+      "heading": "The plan",
       "paras": [
-        "Construction began in 1993, the year Wemding celebrated its 1,200th anniversary. The public artwork by Manfred Laber will have 120 blocks when it's complete, [[1,190 years after it began]]."
+        "The town of Wemding began it in 1993 to mark its 1,200th anniversary. One block is added every ten years. It will take [[1,190 years]], and the 120-block pyramid will be finished in the year 3183."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "No artist needed",
+        "paras": [
+          "Local artist Manfred Laber, who died in 2018, meant it to take its own path under the community's direction, to make time itself “more concrete, more tangible.” The material of future blocks [[may change]] depending on what is available."
+        ]
+      }
+    ],
     "caption": "Zeitpyramide: a pyramid under construction in Wemding, Germany, that gets a new block every ten years and won't be finished until the year 3183.",
     "image": "File:Zeitpyramide 2013.jpg",
     "imgPos": "50% 50%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": false,
+    "slide3": {
+      "heading": "So far",
+      "paras": [
+        "The first block went in in October 1993. The fourth block, at 6.5 tonnes, was placed on 9 September 2023 at 15:06. The fifth is due in [[2033]]. The base layer alone will take until 2623."
+      ]
+    }
   },
   "Nut rage incident": {
     "slide1": {
@@ -1797,18 +1823,31 @@
       "text": "Many people prepared for the end of the world on a specific day: October 22, 1844. [[Jesus didn't return]], and the aftermath is called the Great Disappointment."
     },
     "slide2": {
-      "heading": "The prediction",
+      "heading": "The math",
       "paras": [
-        "Baptist preacher William Miller studied the book of Daniel and [[concluded that Christ would return in 1843 or 1844]]. He and many others prepared, and he finally set the date as October 22, 1844."
+        "William Miller read a Bible verse about 2,300 days as 2,300 years, counting from 457 BC. He first predicted the return of Jesus between [[March 1843 and March 1844]]. When that passed, he adopted April 18, 1844, and then [[October 22, 1844]]."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "What came next",
+        "paras": [
+          "The disappointment paved the way for the Seventh-day Adventist Church, which said October 22 started Jesus's final work of atonement. Some scholars see it as an example of [[cognitive dissonance]], the discomfort that follows a failed prophecy."
+        ]
+      }
+    ],
     "caption": "Great Disappointment: preacher William Miller predicted Christ's return on October 22, 1844, and many people prepared. When it didn't happen, the aftermath became known as the Great Disappointment.",
     "image": "File:William Miller.jpg",
     "imgPos": "50% 50%",
     "imgZoom": 1,
     "hard": false,
-    "reviewed": false
+    "reviewed": false,
+    "slide3": {
+      "heading": "After the date",
+      "paras": [
+        "Many followers had given up their possessions. A Millerite church was burned in Ithaca, New York, and a group in Toronto was [[tarred and feathered]]. Many gave up their beliefs, and a substantial number joined the Shakers."
+      ]
+    }
   },
   "Maggot therapy": {
     "slide1": {
@@ -1938,16 +1977,29 @@
       "text": "Muggle quidditch is real: [[two teams of seven run around on broomsticks]], trying to throw a ball through hoops."
     },
     "slide2": {
-      "heading": "Where it came from",
+      "heading": "How it's played",
       "paras": [
-        "It was created in 2003 at Nimbus 2003, a Harry Potter convention in Orlando, Florida. Official leagues have adopted the name “[[Quadball]]” to avoid copyright issues, and have much stricter rules."
+        "Each team has six players on the pitch: three chasers, one keeper and two beaters. Chasers score [[10 points]] by getting a slightly deflated volleyball through one of three hoops. Beaters hit opponents with bludgers, and a hit player must drop the ball and return to touch their own hoops."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "Real rules",
+        "paras": [
+          "Teams must be gender-balanced: no more than four players of the same gender on the field at once. In April 2017, Oxford Dictionaries recognized [[“quidditch” as a word]]. Games run about 30 to 40 minutes, but the snitch makes them unpredictable."
+        ]
+      }
+    ],
     "caption": "Quidditch (real-life sport): players run with brooms between their legs, and the sport started at a Harry Potter convention in 2003. Official leagues now call it Quadball.",
     "image": "File:Muggle Quidditch.jpg",
     "hard": false,
-    "reviewed": true
+    "reviewed": true,
+    "slide3": {
+      "heading": "The snitch",
+      "paras": [
+        "The snitch is [[a tennis ball in a cloth tube]] hanging from the shorts of an official dressed in yellow. After twenty minutes, the snitch runner takes the pitch and tries to dodge the seekers. Catching it is worth 30 points."
+      ]
+    }
   },
   "Icelandic Elf School": {
     "slide1": {
@@ -1983,58 +2035,110 @@
         "In Eliezer Yudkowsky's version, Harry's aunt Petunia married an Oxford professor and [[homeschooled Harry in science]]. He enters the magical world with an experimental spirit. It ran as a serial from 28 February 2010 to 14 March 2015, and uses the story to explain cognitive science and the scientific method."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "Is it a sales pitch?",
+        "paras": [
+          "In 2015, Vice asked whether the story was an academic exercise or [[a vehicle for promoting a belief system]]. An economics professor who knows Yudkowsky called it an “excellent marketing strategy” for his views."
+        ]
+      }
+    ],
     "caption": "Harry Potter and the Methods of Rationality: a fan fiction where Harry was raised on science. It runs 122 chapters, longer than the three longest Harry Potter books combined.",
     "image": null,
     "hard": false,
-    "reviewed": true
+    "reviewed": true,
+    "slide3": {
+      "heading": "Fans and critics",
+      "paras": [
+        "In 2011, the Atlantic said it caused uproar in fan fiction circles for a “blasphemous or brilliant” take. A legal scholar in the Washington Post called it “[[the best Harry Potter book ever written]], though it is not written by J.K. Rowling.” TechCrunch found it “admittedly entertaining” and “really tedious.”"
+      ]
+    }
   },
   "SnowCastle of Kemi": {
     "slide1": {
       "text": "Finland rebuilt [[the biggest snow fort in the world]] every winter from 1996 to 2021, each time with a different design."
     },
     "slide2": {
-      "heading": "The castle",
+      "heading": "How big",
       "paras": [
-        "The first one in 1996 [[drew 300,000 visitors]]. For several years it stood in the Kemi city harbor, and in 2017 it moved to a nearby park."
+        "The castle covered 13,000 to 20,000 square meters. The highest towers were [[over 20 meters]] tall, the longest walls over 1,000 meters long, and it had up to three stories."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "Where it stood",
+        "paras": [
+          "For several years it stood in the Kemi harbor, and in 2017 it moved to a park. It also had an adventure land for children, a theatre, and ice art shows. Opera singers and dancers performed inside."
+        ]
+      }
+    ],
     "caption": "SnowCastle of Kemi: the biggest snow fort in the world was rebuilt every winter in Finland from 1996 to 2021, with a different architecture each time.",
     "image": "File:LumiLinna.jpg",
     "hard": false,
-    "reviewed": true
+    "reviewed": true,
+    "slide3": {
+      "heading": "What was inside",
+      "paras": [
+        "It always had a chapel, a restaurant and a hotel. The chapel hosted weddings of couples from as far away as [[Japan and Hong Kong]]. The restaurant had ice tables and seats covered with reindeer fur."
+      ]
+    }
   },
   "Chess boxing": {
     "slide1": {
       "text": "Two fighters alternate between [[blitz chess and boxing]] until one wins by checkmate or knockout."
     },
     "slide2": {
-      "heading": "The rules",
+      "heading": "Where it came from",
       "paras": [
-        "It is a hybrid sport. You can also win [[by time penalty, as in normal chess]], and by boxing decision if the chess round is a draw."
+        "It began in a 1992 comic by Enki Bilal, where the fighters boxed a whole match and then played chess. Dutch artist [[Iepe Rubingh]] made it practical by alternating rounds. The 1993 Wu-Tang Clan song “Da Mystery of Chessboxin'” took its name from a 1979 kung fu film."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "How a match works",
+        "paras": [
+          "The chess table is [[lowered from the ceiling]] into the boxing ring for each chess round. You can win by checkmate, knockout or time penalty, and by boxing decision if the chess round is a draw. There are two governing bodies."
+        ]
+      }
+    ],
     "caption": "Chess boxing: two combatants alternate rounds of blitz chess and boxing until one wins by checkmate or knockout.",
     "image": "File:Schachboxen1.jpg",
     "hard": false,
-    "reviewed": true
+    "reviewed": true,
+    "slide3": {
+      "heading": "The first champion",
+      "paras": [
+        "The first competition took place in Berlin in 2003, and the first world championship was held in Amsterdam that year. Rubingh won in the eleventh round after his opponent [[ran out of time on the chess clock]]."
+      ]
+    }
   },
   "The Conqueror (1956 film)": {
     "slide1": {
       "text": "[[John Wayne played Genghis Khan]] in a 1956 epic filmed near St. George, Utah."
     },
     "slide2": {
-      "heading": "The movie",
+      "heading": "The reviews",
       "paras": [
-        "The Conqueror was directed and produced by Dick Powell, and co-produced by entrepreneur [[Howard Hughes]]. Susan Hayward, Agnes Moorehead and Pedro Armendáriz co-star."
+        "It was the 11th-highest-grossing film of 1956 in the US and Canada but still a financial failure. Time said Wayne played Genghis as “a cross between a square-shootin' sheriff and a [[Mongolian idiot]].” It is listed among the 100 Most Enjoyably Bad Movies Ever Made."
       ]
     },
-    "extraSlides": [],
+    "extraSlides": [
+      {
+        "heading": "Hughes and the film",
+        "paras": [
+          "Producer Howard Hughes reportedly felt guilty. He shipped [[60 tons of Utah dirt]] back to Hollywood for reshoots, and later bought every print for $12 million and kept it out of circulation until 1979."
+        ]
+      }
+    ],
     "caption": "The Conqueror (1956 film): John Wayne plays the Mongol conqueror Genghis Khan in an epic produced with Howard Hughes and shot near St. George, Utah.",
     "image": "File:The Conqueror (1956) film poster.jpg",
-    "hard": false,
-    "reviewed": true
+    "hard": true,
+    "reviewed": true,
+    "slide3": {
+      "heading": "The Utah problem",
+      "paras": [
+        "It was shot near St. George, Utah, about 137 miles downwind of a nuclear test site. Of about 220 cast and crew, [[91 developed cancer by 1980]], and 46 died. Whether the radiation caused it is disputed, since many were heavy smokers."
+      ]
+    }
   }
 }
