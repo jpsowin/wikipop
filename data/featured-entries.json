@@ -2022,7 +2022,11 @@
   },
   {
     "title": "Florida School for Boys",
-    "url": "https://en.wikipedia.org/wiki/Florida_School_for_Boys"
+    "url": "https://en.wikipedia.org/wiki/Florida_School_for_Boys",
+    "extract": "The Florida School for Boys, also known as the Arthur G. Dozier School for Boys (AGDS), was a reform school operated by the state of Florida in the panhandle town of Marianna from January 1, 1900, to June 30, 2011. A second campus was opened in the town of Okeechobee in 1955. For a time, it was the largest juvenile reform institution in the United States.",
+    "description": "Reform school operated by the state of Florida, US",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Florida_Industrial_School_for_Boys_Marianna.jpg/330px-Florida_Industrial_School_for_Boys_Marianna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageChecked": true
   },
   {
     "title": "Nicolia (plant)",

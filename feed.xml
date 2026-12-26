@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 15:02:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:25:21 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Harry Potter (TV series)</title>
+      <link>https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)</link>
+      <description>Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film &amp; TV, Heyday Television, and Warner Bros. Television, the series stars Dominic McLaughlin as Harry Potter, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The cast also includes Nick Frost as Rubeus Hagrid, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, and Paapa Essiedu as Severus Snape, among others.</description>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#2026-12-25</guid>
+      <category>HBO fantasy television series</category>
+    </item>
     <item>
       <title>King (2026 film)</title>
       <link>https://en.wikipedia.org/wiki/King_(2026_film)</link>
@@ -245,14 +253,6 @@
       <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Andy_Taylor_(guitarist)#2026-11-26</guid>
       <category>English guitarist (1961–2026)</category>
-    </item>
-    <item>
-      <title>Miss Universe 2026</title>
-      <link>https://en.wikipedia.org/wiki/Miss_Universe_2026</link>
-      <description>Miss Universe 2026 was the 75th Miss Universe pageant, held at the José Miguel Agrelot Coliseum in San Juan, Puerto Rico, on 24 November 2026. The event was presented by R&apos;Bonney Gabriel, Mario Lopez, Zuri Hall, and Dayanara Torres.</description>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Miss_Universe_2026#2026-11-25</guid>
-      <category>75th Miss Universe beauty pageant</category>
     </item>
   </channel>
 </rss>

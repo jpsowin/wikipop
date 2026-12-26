@@ -59527,5 +59527,92 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/Charlie_Brown_and_Franz_Stigler_incident"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Harry_Potter_(TV_series)",
+    "views": 446017,
+    "rank": 5,
+    "type": "standard",
+    "extract": "Harry Potter is a fantasy television series developed by Francesca Gardiner for HBO, based on the book series by J. K. Rowling. It is the second screen adaptation of the books, following the film series distributed by Warner Bros. Pictures, and is part of the Wizarding World franchise. Produced by HBO Entertainment, Brontë Film & TV, Heyday Television, and Warner Bros. Television, the series stars Dominic McLaughlin as Harry Potter, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The cast also includes Nick Frost as Rubeus Hagrid, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, and Paapa Essiedu as Severus Snape, among others.",
+    "description": "HBO fantasy television series",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+    "top10": [
+      {
+        "rank": 2,
+        "title": "King_(2026_film)",
+        "views": 617898,
+        "description": "Indian film by Siddharth Anand",
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+      },
+      {
+        "rank": 5,
+        "title": "Harry_Potter_(TV_series)",
+        "views": 446017,
+        "description": "HBO fantasy television series",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+      },
+      {
+        "rank": 6,
+        "title": "Avengers:_Doomsday",
+        "views": 432678,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 8,
+        "title": "Clint_Eastwood",
+        "views": 386300,
+        "description": "American actor and filmmaker (1930–2026)",
+        "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+      },
+      {
+        "rank": 9,
+        "title": "Saturday_night_special",
+        "views": 345976,
+        "description": "Inexpensive, compact, small-caliber handgun",
+        "url": "https://en.wikipedia.org/wiki/Saturday_night_special"
+      },
+      {
+        "rank": 10,
+        "title": "Werwulf",
+        "views": 333235,
+        "description": "2026 film by Robert Eggers",
+        "url": "https://en.wikipedia.org/wiki/Werwulf"
+      },
+      {
+        "rank": 11,
+        "title": "Cédric_Doumbé",
+        "views": 308034,
+        "description": "French mixed martial artist and kickboxer (born 1992)",
+        "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9"
+      },
+      {
+        "rank": 12,
+        "title": "The_Further_Mis-Adventures_of_Cliff_Booth",
+        "views": 177509,
+        "description": "2026 film by David Fincher",
+        "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+      },
+      {
+        "rank": 13,
+        "title": "George_Michael",
+        "views": 160512,
+        "description": "English singer-songwriter (1963–2016)",
+        "url": "https://en.wikipedia.org/wiki/George_Michael"
+      },
+      {
+        "rank": 14,
+        "title": "Jake_Paul",
+        "views": 152434,
+        "description": "American influencer and professional boxer (born 1997)",
+        "url": "https://en.wikipedia.org/wiki/Jake_Paul"
+      }
+    ],
+    "skipped": [
+      "Saturday_night_special"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Florida_School_for_Boys"
   }
 ]
