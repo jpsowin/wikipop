@@ -2157,5 +2157,20 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-25T15:02:22.744Z"
+  },
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "title": "Harry_Potter_(TV_series)",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "HBO's Harry Potter series showed up on Christmas Day, earlier than planned, with two episodes of [Philosopher's Stone](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone) on HBO and [HBO Max](https://en.wikipedia.org/wiki/HBO_Max).",
+      "[Dominic McLaughlin](https://en.wikipedia.org/wiki/Dominic_McLaughlin) and [Arabella Stanton](https://en.wikipedia.org/wiki/Arabella_Stanton) play Harry and Hermione, with [John Lithgow](https://en.wikipedia.org/wiki/John_Lithgow) as Dumbledore and [Nick Frost](https://en.wikipedia.org/wiki/Nick_Frost) as Hagrid.",
+      "Season two is already filming and will tackle [Chamber of Secrets](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets), with [Kit Harington](https://en.wikipedia.org/wiki/Kit_Harington) as Gilderoy Lockhart."
+    ],
+    "hook": "debuts on Christmas Day with John Lithgow as Dumbledore.",
+    "sources": [],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-26T14:25:20.676Z"
   }
 }
