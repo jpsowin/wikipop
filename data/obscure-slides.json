@@ -1452,5 +1452,113 @@
     "imgZoom": 1,
     "hard": true,
     "reviewed": false
+  },
+  "Florida School for Boys": {
+    "slide1": {
+      "text": "For 111 years, Florida ran a state reform school that [[gained a reputation for abuse, beatings and even murder of students by staff]]. It finally closed in 2011."
+    },
+    "slide2": {
+      "heading": "Graves on the grounds",
+      "paras": [
+        "After the school closed, a forensic team from the University of South Florida [[identified 55 burials on the grounds, most outside the cemetery]], and documented nearly 100 deaths at the school. In 2019, radar found [[27 more suspected graves]]."
+      ]
+    },
+    "slide3": {
+      "heading": "The apology",
+      "paras": [
+        "In 2017, the state held a ceremony to [[apologize to two dozen survivors]] and to families of other victims. In 2024, a bill to compensate victims was signed into law."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Florida School for Boys: for 111 years it was a state reform school with a reputation for abuse, and when it closed in 2011, investigators confirmed many of the allegations. A later search of the grounds found 55 burials, and the state formally apologized to survivors in 2017.",
+    "image": {
+      "file": "File:Florida School for Boys - The White House.jpg",
+      "artist": "",
+      "license": "CC0"
+    },
+    "imgPos": "50% 50%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Eggnog riot": {
+    "slide1": {
+      "text": "On Christmas Eve 1826, cadets at West Point smuggled in whiskey for their eggnog, and the party turned into a riot that [[involved more than a third of the cadets]]."
+    },
+    "slide2": {
+      "heading": "Smuggled by boat",
+      "paras": [
+        "The academy had banned alcohol, so the cadets were told their Christmas eggnog would be alcohol-free. Two days earlier, three cadets [[took a boat across the Hudson and smuggled in two gallons of whiskey]]."
+      ]
+    },
+    "slide3": {
+      "heading": "The morning after",
+      "paras": [
+        "One cadet was said to have chased an officer to his room with a drawn sword. Investigators implicated 70 cadets, and 20 were court-martialed. Among the participants, though not court-martialed, was [[future Confederate president Jefferson Davis]]."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Eggnog riot: on Christmas Eve 1826, West Point cadets spiked their eggnog with smuggled whiskey, and the party grew into a riot involving more than a third of the cadets. Twenty were court-martialed.",
+    "image": {
+      "file": "File:President-Jefferson-Davis.jpg",
+      "artist": "",
+      "license": "Public domain"
+    },
+    "imgPos": "50% 20%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "Icelandic Christmas book flood": {
+    "slide1": {
+      "text": "In Iceland, the most popular Christmas gift is a book. Every household gets a free catalogue of new books, and that's [[how the holiday season officially begins]]."
+    },
+    "slide2": {
+      "heading": "It started with a wartime shortage",
+      "paras": [
+        "The tradition began in 1944. Imports of most gifts were limited after World War II, but [[paper wasn't restricted as tightly]], so books became the gift people could actually find. Iceland's neutrality left it with money to spend and little to spend it on."
+      ]
+    },
+    "slide3": {
+      "heading": "The cozy version",
+      "paras": [
+        "Abroad, it's often pictured as a cozy night of reading and hot chocolate on Christmas Eve. Some critics say that's [[a romanticized portrayal of what is mostly a peak retail and publishing season]]."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "Icelandic Christmas book flood: every year, new books flood Iceland before Christmas, and a free catalogue sent to every household kicks off the season. It began in 1944, when wartime import limits made books the easiest gift to buy.",
+    "image": null,
+    "imgPos": "50% 50%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
+  },
+  "List of organisms named after the Harry Potter series": {
+    "slide1": {
+      "text": "A real wasp is named after dementors. Its sting leaves a cockroach docile enough that [[the wasp can lead it by the antenna]] to where it will lay its egg."
+    },
+    "slide2": {
+      "heading": "Named for wizards",
+      "paras": [
+        "A spider shaped like the Sorting Hat is named [[Eriovixia gryffindori]]. A pit viper is named after Salazar Slytherin, who could speak to snakes. And an ant called [[Leptanilla voldemort]] is ghostly, slender and lives in the shadows."
+      ]
+    },
+    "slide3": {
+      "heading": "Named for creatures",
+      "paras": [
+        "A trapdoor spider is named [[Aname aragog]] after Harry Potter's giant spider. A tiny beetle, [[Cis occamy]], is named for the Occamy from Fantastic Beasts."
+      ]
+    },
+    "extraSlides": [],
+    "caption": "List of organisms named after the Harry Potter series: scientists have named real wasps, spiders, ants and beetles after the books' characters and creatures, including a cockroach wasp called Ampulex dementor.",
+    "image": {
+      "file": "File:Ampulex dementor holotype.png",
+      "artist": "",
+      "license": ""
+    },
+    "imgPos": "50% 50%",
+    "imgZoom": 1,
+    "hard": false,
+    "reviewed": false
   }
 }
