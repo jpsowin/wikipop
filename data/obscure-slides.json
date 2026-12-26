@@ -2044,7 +2044,7 @@
       }
     ],
     "caption": "Harry Potter and the Methods of Rationality: a fan fiction where Harry was raised on science. It runs 122 chapters, longer than the three longest Harry Potter books combined.",
-    "image": null,
+    "image": "File:Platform9.75 - 2012.jpg",
     "hard": false,
     "reviewed": true,
     "slide3": {
@@ -2052,7 +2052,9 @@
       "paras": [
         "In 2011, the Atlantic said it caused uproar in fan fiction circles for a “blasphemous or brilliant” take. A legal scholar in the Washington Post called it “[[the best Harry Potter book ever written]], though it is not written by J.K. Rowling.” TechCrunch found it “admittedly entertaining” and “really tedious.”"
       ]
-    }
+    },
+    "imgPos": "75% 88%",
+    "imgZoom": 2.2
   },
   "SnowCastle of Kemi": {
     "slide1": {
