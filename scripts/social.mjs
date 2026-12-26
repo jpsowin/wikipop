@@ -157,7 +157,7 @@ function extractSentences(text) {
   while ((m = re.exec(t))) {
     const before = t.slice(start, m.index + 1);
     const lastWord = before.split(' ').pop();
-    if (/^([A-Z]\.|[A-Z]\.[A-Z]\.|(Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|Inc|Ltd|Co|No|Mt|Gen|Lt|Col|Sgt|U\.S|U\.K)\.)$/.test(lastWord)) continue;
+    if (/^([A-Z]\.|[A-Z]\.[A-Z]\.|(Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|Inc|Ltd|Co|No|Mt|Gen|Lt|Col|Sgt|U\.S|U\.K|c|ca|approx|fl|b|d|r|cf|vol|ed)\.)$/.test(lastWord)) continue;
     out.push(before.trim()); start = m.index + m[0].length;
   }
   if (start < t.length) out.push(t.slice(start).trim());
@@ -385,15 +385,23 @@ async function buildTrending(article, why, dir, tmp) {
 // Keeps the daily obscure post going when data/obscure-slides.json has nothing for the pick. Built
 // straight from the entry's Wikipedia lead (no highlights, no photo), marked reviewed:false, and held
 // as a draft if it trips the sensitive-topic check. Hand-curated slides always win.
-async function wikiExtract(entry) {
-  if (entry.extract) return entry.extract;
+async function wikiSummary(entry) {
+  if (entry.extract && entry.imageChecked) return { extract: entry.extract };
   const t = decodeURIComponent((entry.url || '').split('/wiki/')[1] || '') || entry.title;
   const r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(t.replace(/ /g, '_')), { headers: { 'User-Agent': 'wikipop-social/1.0' } });
-  if (!r.ok) return '';
-  return (await r.json()).extract || '';
+  if (!r.ok) return { extract: entry.extract || '' };
+  return await r.json();
+}
+// The lead photo, only when it lives on Wikimedia Commons (so its credit can be looked up).
+function commonsFileOf(sum) {
+  const src = sum && sum.originalimage && sum.originalimage.source;
+  const m = src && src.split('?')[0].match(/\/wikipedia\/commons\/(?!thumb\/)[0-9a-f]\/[0-9a-f]{2}\/([^/]+)$/);
+  if (!m || /\.(svg|tiff?|webm|ogv|pdf)$/i.test(m[1])) return null;
+  return 'File:' + decodeURIComponent(m[1]).replace(/_/g, ' ');
 }
 export async function autoSlides(entry) {
-  const text = String(await wikiExtract(entry) || '').replace(/\s+/g, ' ').replace(/\[\d+\]/g, '').trim();
+  const sum = await wikiSummary(entry);
+  const text = String(sum.extract || entry.extract || '').replace(/\s+/g, ' ').replace(/\[\d+\]/g, '').trim();
   const sents = extractSentences(text).filter(x => x.length > 20 && x.length < 400);
   if (!sents.length) return null;
   const take = (from, max) => { let out = ''; let i = from; for (; i < sents.length; i++) { const n = out ? out + ' ' + sents[i] : sents[i]; if (n.length > max) break; out = n; } return { out, i }; };
@@ -402,7 +410,7 @@ export async function autoSlides(entry) {
   const b = take(a.out ? a.i : 1, 420);
   const c = take(b.out ? b.i : a.i, 420);
   if (!b.out) return null;
-  const cur = { slide1: { text: first }, slide2: { heading: 'More about it', paras: [b.out] }, extraSlides: [], image: null,
+  const cur = { slide1: { text: first }, slide2: { heading: 'More about it', paras: [b.out] }, extraSlides: [], image: commonsFileOf(sum),
     caption: `${entry.title}: ${plain(first)}\n\nThe full entry: link in bio.`, reviewed: false, auto: true };
   if (c.out) cur.slide3 = { heading: 'And then', paras: [c.out] };
   if (FLAG_RE.test([entry.title, text].join(' '))) cur.hard = true;
