@@ -1828,32 +1828,58 @@
       "text": "Programmers saved space by writing years as two digits, so [[the year 2000 looked exactly like 1900]]."
     },
     "slide2": {
-      "heading": "The fear",
+      "heading": "Why they did it",
       "paras": [
-        "Many programs stored 1985 as 85. That made 2000 indistinguishable from 1900, and it was believed to have the potential to [[bring down worldwide infrastructures]] for computer-reliant industries."
+        "In the 1960s, computer memory was scarce and expensive: early core memory cost [[one dollar per bit]]. Nobody expected the programs to still be running decades later. [[Bob Bemer]] spotted the problem in 1958 and spent about twenty years fruitlessly trying to raise awareness."
       ]
     },
-    "extraSlides": [],
-    "caption": "Year 2000 problem: many programs wrote years with just two digits, so 2000 looked like 1900. People feared it could bring down computer-reliant industries worldwide.",
+    "extraSlides": [
+      {
+        "heading": "Was it worth it?",
+        "paras": [
+          "Worldwide, the fix likely cost [[more than $300 billion]]. Supporters say nothing broke because the work succeeded. Critics say the US may have wasted $40 billion, and point to the 1.5 million small businesses that did nothing and had [[no serious problems]]."
+        ]
+      }
+    ],
+    "caption": "Year 2000 problem: programmers stored years as two digits, so 2000 looked like 1900. Worldwide, fixing it likely cost over $300 billion, and people still argue about whether it was worth it.",
     "image": "File:Bug de l'an 2000.jpg",
     "hard": false,
-    "reviewed": true
+    "reviewed": true,
+    "slide3": {
+      "heading": "What actually broke",
+      "paras": [
+        "A South Korean video store charged about 8 million won because a tape looked [[100 years overdue]]. A day care center in Oslo offered a spot to a [[105-year-old woman]], and in Greece about 30,000 cash registers printed receipts dated 1900. Most problems were minor."
+      ]
+    }
   },
   "Christmas Price Index": {
     "slide1": {
       "text": "Every year, a bank adds up [[what it would cost to buy every gift in “The Twelve Days of Christmas”]]."
     },
     "slide2": {
-      "heading": "A joke with a methodology",
+      "heading": "How they price it",
       "paras": [
-        "The Christmas Price Index is a [[tongue-in-cheek economic indicator]] kept by PNC Wealth Management. It tracks the cost in US dollars of the items in the carol. Rebekah M. McCahan has maintained the list since 1986."
+        "The Cincinnati Zoo sets the prices of the partridge, turtle doves and French hens. The eight maids are paid the [[federal minimum wage]], and the Philadelphia Ballet estimates the pay for the [[leaping lords]]."
       ]
     },
-    "extraSlides": [],
-    "caption": "Christmas Price Index: a bank has tracked the cost of everything in “The Twelve Days of Christmas” since 1986, as a tongue-in-cheek economic indicator.",
+    "extraSlides": [
+      {
+        "heading": "Is it accurate?",
+        "paras": [
+          "Critics say it is only [[a joke with a method]]. It uses one source per gift. The maids a-milking are priced without a cow. And the lords a-leaping are priced as [[male ballet dancers]], because the US doesn't recognize lordships."
+        ]
+      }
+    ],
+    "caption": "Christmas Price Index: a bank has priced every gift in “The Twelve Days of Christmas” since 1986. Critics point out the maids come without cows and the lords are really ballet dancers.",
     "image": "File:TRUE-COST-OF-CHRISTMAS-2024.png",
     "hard": false,
-    "reviewed": true
+    "reviewed": true,
+    "slide3": {
+      "heading": "What it shows",
+      "paras": [
+        "Goods have mostly gotten cheaper, but labor [[has gotten far pricier]]: hiring the ladies and lords has risen over 300 percent. The seven swans are the priciest bird, so the “core” index leaves them out. In 2008, the total rose 8.1% but the core only 1.1%."
+      ]
+    }
   },
   "Quidditch (real-life sport)": {
     "slide1": {
@@ -1881,9 +1907,17 @@
         "The Icelandic Elf School teaches about Icelandic folklore, including the hidden people. Its principal, Magnús Skarphéðinsson, says hidden people [[look exactly like human beings]] but are invisible to most of us, while elves are humanoid and start at around eight centimeters."
       ]
     },
-    "extraSlides": [],
-    "caption": "Icelandic Elf School: a school in Reykjavík teaches visitors about the hidden people and thirteen types of elves.",
-    "image": null,
+    "extraSlides": [
+      {
+        "heading": "The class",
+        "paras": [
+          "The school opened in [[1991]] and runs excursions of about five hours. More than 9,000 people have attended, mostly foreigners. It also offers [[aura readings]] and explorations into past lives."
+        ],
+        "image": "File:Fairy song.jpg"
+      }
+    ],
+    "caption": "Icelandic Elf School: a school in Reykjavík has taught visitors about the hidden people and thirteen types of elves since 1991.",
+    "image": "File:Laufskálavarda Elf Village.jpg",
     "hard": false,
     "reviewed": true
   },
