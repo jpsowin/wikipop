@@ -2025,7 +2025,19 @@
     "url": "https://en.wikipedia.org/wiki/Florida_School_for_Boys",
     "extract": "The Florida School for Boys, also known as the Arthur G. Dozier School for Boys (AGDS), was a reform school operated by the state of Florida in the panhandle town of Marianna from January 1, 1900, to June 30, 2011. A second campus was opened in the town of Okeechobee in 1955. For a time, it was the largest juvenile reform institution in the United States.",
     "description": "Reform school operated by the state of Florida, US",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Florida_Industrial_School_for_Boys_Marianna.jpg/330px-Florida_Industrial_School_for_Boys_Marianna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Florida_School_for_Boys_-_The_White_House.jpg/960px-Florida_School_for_Boys_-_The_White_House.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageChecked": true,
+    "socialImage": "File:Florida School for Boys - The White House.jpg"
+  },
+  {
+    "title": "Icelandic Christmas book flood",
+    "url": "https://en.wikipedia.org/wiki/Icelandic_Christmas_book_flood"
+  },
+  {
+    "title": "List of organisms named after the Harry Potter series",
+    "url": "https://en.wikipedia.org/wiki/List_of_organisms_named_after_the_Harry_Potter_series",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ampulex_dementor_holotype.png/960px-Ampulex_dementor_holotype.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "socialImage": "File:Ampulex dementor holotype.png",
     "imageChecked": true
   },
   {
@@ -3837,10 +3849,6 @@
     "url": "https://en.wikipedia.org/wiki/List_of_scholarly_publishing_stings"
   },
   {
-    "title": "Icelandic Christmas book flood",
-    "url": "https://en.wikipedia.org/wiki/Icelandic_Christmas_book_flood"
-  },
-  {
     "title": "2026 Bolivian Air Force Lockheed C-130 crash",
     "url": "https://en.wikipedia.org/wiki/2026_Bolivian_Air_Force_Lockheed_C-130_crash"
   },
@@ -4277,10 +4285,6 @@
     "url": "https://en.wikipedia.org/wiki/Hungry_judge_effect"
   },
   {
-    "title": "Eggnog riot",
-    "url": "https://en.wikipedia.org/wiki/Eggnog_riot"
-  },
-  {
     "title": "Unknown French boy",
     "url": "https://en.wikipedia.org/wiki/Unknown_French_boy"
   },
@@ -4463,10 +4467,6 @@
   {
     "title": "Jupiter (factory)",
     "url": "https://en.wikipedia.org/wiki/Jupiter_(factory)"
-  },
-  {
-    "title": "List of organisms named after the Harry Potter series",
-    "url": "https://en.wikipedia.org/wiki/List_of_organisms_named_after_the_Harry_Potter_series"
   },
   {
     "title": "Darlie",
