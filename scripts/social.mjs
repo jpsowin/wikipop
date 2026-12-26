@@ -388,7 +388,12 @@ async function buildTrending(article, why, dir, tmp) {
 async function wikiSummary(entry) {
   if (entry.extract && entry.imageChecked) return { extract: entry.extract };
   const t = decodeURIComponent((entry.url || '').split('/wiki/')[1] || '') || entry.title;
-  const r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(t.replace(/ /g, '_')), { headers: { 'User-Agent': 'wikipop-social/1.0' } });
+  let r;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(t.replace(/ /g, '_')), { headers: { 'User-Agent': 'wikipop-social/1.0' } });
+    if (r.status !== 429 && r.status < 500) break;
+    await new Promise(res => setTimeout(res, 2000 * (attempt + 1)));
+  }
   if (!r.ok) return { extract: entry.extract || '' };
   return await r.json();
 }
@@ -406,8 +411,10 @@ export async function autoSlides(entry) {
   if (!sents.length) return null;
   const take = (from, max) => { let out = ''; let i = from; for (; i < sents.length; i++) { const n = out ? out + ' ' + sents[i] : sents[i]; if (n.length > max) break; out = n; } return { out, i }; };
   const a = take(0, 230);
-  const first = a.out || trimTo(sents[0], 230);
-  const b = take(a.out ? a.i : 1, 420);
+  let first = a.out || trimTo(sents[0], 230);
+  let b = take(a.out ? a.i : 1, 420);
+  // A stub whose whole lead fits on slide 1: keep the first sentence there and the rest on slide 2.
+  if (!b.out && sents.length >= 2) { first = sents[0]; b = take(1, 420); }
   const c = take(b.out ? b.i : a.i, 420);
   if (!b.out) return null;
   const cur = { slide1: { text: first }, slide2: { heading: 'More about it', paras: [b.out] }, extraSlides: [], image: commonsFileOf(sum),
