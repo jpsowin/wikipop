@@ -74,13 +74,16 @@ async function fetchFirstArticleImage(title) {
   return src.startsWith("//") ? `https:${src}` : src;
 }
 
-async function getFeaturedEntry() {
+async function getFeaturedEntry(day) {
   if (!fs.existsSync(FEATURED_FILE)) return null;
   const entries = JSON.parse(fs.readFileSync(FEATURED_FILE, "utf-8"));
   const state = fs.existsSync(FEATURED_INDEX_FILE)
     ? JSON.parse(fs.readFileSync(FEATURED_INDEX_FILE, "utf-8"))
     : { index: 0 };
-  const idx = state.index % entries.length;
+  // Prefer the entry pinned to this day, so the email matches the site even if
+  // the index has moved since; fall back to the queue's current pick.
+  const pinned = day && day.obscure ? entries.findIndex((e) => e.url === day.obscure) : -1;
+  const idx = pinned >= 0 ? pinned : state.index % entries.length;
   const entry = entries[idx];
   try {
     const wikiTitle = entry.url.replace("https://en.wikipedia.org/wiki/", "");
@@ -590,7 +593,7 @@ async function main() {
 
   console.log(`Sending email for: ${displayTitle(latest.title)} (${latest.date})`);
 
-  const featured = await getFeaturedEntry();
+  const featured = await getFeaturedEntry(latest);
 
   const subject = featured 
     ? `WikiPop: ${displayTitle(latest.title)} + ${displayTitle(featured.title)}`
