@@ -429,6 +429,12 @@ export async function autoSlides(entry) {
 async function obscureImage(im, tmp, base) {
   if (!im) return null;
   const file = typeof im === 'string' ? im : im.file;
+  // A picture kept in the repo (e.g. an AI-made one): { "local": "data/obscure-images/x.jpg", "credit": "AI-generated" }
+  if (typeof im === 'object' && im.local) {
+    const dest = path.join(tmp, `${base}-local${path.extname(im.local) || '.jpg'}`);
+    fs.copyFileSync(path.join(ROOT, im.local), dest);
+    return { local: dest, credit: im.credit || '' };
+  }
   const info = await fileInfo(file);
   const local = await download(info.url, tmp, base);
   const artist = (typeof im === 'object' && im.artist) || info.artist;
@@ -671,9 +677,14 @@ async function main() {
   //    if it isn't pinned, the queue's pick (the build advances the index once a day).
   const pinned = article.obscure && entries.find(e => e.url === article.obscure);
   const idx = ((fstate.index + daysBetween(fstate.lastAdvanced || day, day)) % entries.length + entries.length) % entries.length;
-  const oTitle = OBSCURE_ARG || (pinned ? pinned.title : entries[idx] && entries[idx].title);
+  // data/obscure-instagram-only.json {"YYYY-MM-DD": "Title"}: Instagram's obscure pick for that day, instead of the site/email one.
+  const igOnly = readJson(path.join(DATA, 'obscure-instagram-only.json'), {})[day];
+  const oTitle = OBSCURE_ARG || igOnly || (pinned ? pinned.title : entries[idx] && entries[idx].title);
   const entryObj = entries.find(e => e.title === oTitle);
   let cur = oTitle && curated[oTitle];
+  // data/obscure-image-picks.json {"Title": image}: the photo chosen on the review page wins over the one in the slides.
+  const imgPick = oTitle && readJson(path.join(DATA, 'obscure-image-picks.json'), {})[oTitle];
+  if (cur && imgPick) cur = { ...cur, image: imgPick };
   if (!cur && entryObj) {
     cur = await autoSlides(entryObj);
     if (cur) warn(`No curated slides for "${oTitle}"; using automatic slides from its Wikipedia lead. Curate more in data/obscure-slides.json.`);
@@ -736,7 +747,8 @@ async function main() {
     return;
   }
   if (!KEY) throw new Error('PUBLER_API_KEY is not set');
-  let failed = posts.length !== toSend.length;
+  // Only a post that couldn't be built counts as a failure; leaving out trending on purpose (--obscure-only) doesn't.
+  let failed = posts.some(p => p.errors && p.errors.length);
   for (const p of toSend) {
     if (!THREADS_ONLY) try { await publish(p, day); } catch (e) { failed = true; fail(e.message); }
     if (THREADS_ACCOUNT_ID) { try { await publishThreads(p, day); } catch (e) { failed = true; fail(e.message); } }
