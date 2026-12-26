@@ -380,6 +380,35 @@ async function buildTrending(article, why, dir, tmp) {
   return { kind: 'trending', title, caption, hook, bullets: bullets.map(plain), slides, reasons, hasWhy: !!w, threads: threadsText(sentence) };
 }
 
+
+// ---------- automatic slides for an entry nobody has curated ----------
+// Keeps the daily obscure post going when data/obscure-slides.json has nothing for the pick. Built
+// straight from the entry's Wikipedia lead (no highlights, no photo), marked reviewed:false, and held
+// as a draft if it trips the sensitive-topic check. Hand-curated slides always win.
+async function wikiExtract(entry) {
+  if (entry.extract) return entry.extract;
+  const t = decodeURIComponent((entry.url || '').split('/wiki/')[1] || '') || entry.title;
+  const r = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(t.replace(/ /g, '_')), { headers: { 'User-Agent': 'wikipop-social/1.0' } });
+  if (!r.ok) return '';
+  return (await r.json()).extract || '';
+}
+export async function autoSlides(entry) {
+  const text = String(await wikiExtract(entry) || '').replace(/\s+/g, ' ').replace(/\[\d+\]/g, '').trim();
+  const sents = extractSentences(text).filter(x => x.length > 20 && x.length < 400);
+  if (!sents.length) return null;
+  const take = (from, max) => { let out = ''; let i = from; for (; i < sents.length; i++) { const n = out ? out + ' ' + sents[i] : sents[i]; if (n.length > max) break; out = n; } return { out, i }; };
+  const a = take(0, 230);
+  const first = a.out || trimTo(sents[0], 230);
+  const b = take(a.out ? a.i : 1, 420);
+  const c = take(b.out ? b.i : a.i, 420);
+  if (!b.out) return null;
+  const cur = { slide1: { text: first }, slide2: { heading: 'More about it', paras: [b.out] }, extraSlides: [], image: null,
+    caption: `${entry.title}: ${plain(first)}\n\nThe full entry: link in bio.`, reviewed: false, auto: true };
+  if (c.out) cur.slide3 = { heading: 'And then', paras: [c.out] };
+  if (FLAG_RE.test([entry.title, text].join(' '))) cur.hard = true;
+  return cur;
+}
+
 // ---------- the obscure carousel ----------
 async function obscureImage(im, tmp, base) {
   if (!im) return null;
@@ -572,6 +601,17 @@ async function publishThreads(post, day) {
   throw new Error(`${label} was sent but isn't in Publer's ${state} posts`);
 }
 
+// How many upcoming days in a row have hand-curated slides (the signal for "time to curate more").
+function curatedRunway(entries, fstate, curated, day) {
+  let n = 0;
+  for (let k = 0; k < 60; k++) {
+    const i = (((fstate.index + daysBetween(fstate.lastAdvanced || day, day) + k) % entries.length) + entries.length) % entries.length;
+    if (!entries[i] || !curated[entries[i].title]) break;
+    n++;
+  }
+  return n;
+}
+
 // ---------- main ----------
 async function main() {
   const articles = readJson(path.join(DATA, 'articles.json'), []);
@@ -616,10 +656,15 @@ async function main() {
   const pinned = article.obscure && entries.find(e => e.url === article.obscure);
   const idx = ((fstate.index + daysBetween(fstate.lastAdvanced || day, day)) % entries.length + entries.length) % entries.length;
   const oTitle = OBSCURE_ARG || (pinned ? pinned.title : entries[idx] && entries[idx].title);
-  const cur = oTitle && curated[oTitle];
+  const entryObj = entries.find(e => e.title === oTitle);
+  let cur = oTitle && curated[oTitle];
+  if (!cur && entryObj) {
+    cur = await autoSlides(entryObj);
+    if (cur) warn(`No curated slides for "${oTitle}"; using automatic slides from its Wikipedia lead. Curate more in data/obscure-slides.json.`);
+  }
   let obscure = null;
   if (!cur) {
-    warn(`No curated slides in data/obscure-slides.json for obscure pick "${oTitle}"; skipping the obscure post.`);
+    warn(`No slides at all for obscure pick "${oTitle}"; skipping the obscure post.`);
   } else {
     obscure = await buildObscure(oTitle, cur, dir, tmp);
     // WikiPop goes first, always: if the WikiPop post is held for review, the
@@ -652,7 +697,9 @@ async function main() {
     day, generatedAt: new Date().toISOString(),
     posts: posts.map(p => ({ kind: p.kind, title: p.title, state: p.state, reasons: p.reasons, errors: p.errors || [], scheduledAt: p.scheduledAt,
       caption: p.caption, slides: p.slides.map(s => ({ png: path.relative(ROOT, s.png), alt: s.alt, fit: s.fit })) })),
-    obscureSkipped: cur ? null : `no curated slides for "${oTitle}"`,
+    obscureSkipped: cur ? null : `no slides for "${oTitle}"`,
+    obscureAuto: !!(cur && cur.auto),
+    curatedRunwayDays: curatedRunway(entries, fstate, curated, day),
   };
   fs.writeFileSync(path.join(dir, 'post.json'), JSON.stringify(summary, null, 2) + '\n');
   fs.rmSync(tmp, { recursive: true, force: true });
