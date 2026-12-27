@@ -2172,5 +2172,24 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-26T14:25:20.676Z"
+  },
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "title": "Werwulf",
+    "show": true,
+    "confidence": 90,
+    "bullets": [
+      "[Robert Eggers](https://en.wikipedia.org/wiki/Robert_Eggers), the [Nosferatu](https://en.wikipedia.org/wiki/Nosferatu_(2024_film)) director, put his medieval werewolf horror in theaters on Christmas Day, up against family films and blockbusters.",
+      "[Aaron Taylor-Johnson](https://en.wikipedia.org/wiki/Aaron_Taylor-Johnson) plays a mute man forced by [Willem Dafoe](https://en.wikipedia.org/wiki/Willem_Dafoe)'s royal hunting party to help track a beast terrorizing rural England.",
+      "[Time calls it](https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/) a monster movie that doubles as an \"endurance test\" of how much unrelenting suffering you can take.",
+      "Not bad for a bleak R-rated film: it [was headed for about $18M](https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/) in fourth place, behind [Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) and Jumanji."
+    ],
+    "hook": "brought Robert Eggers' grim werewolf horror to Christmas Day.",
+    "sources": [
+      "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+      "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-27T14:46:06.004Z"
   }
 }

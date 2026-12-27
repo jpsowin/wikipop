@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 15:07:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:46:06 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Werwulf</title>
+      <link>https://en.wikipedia.org/wiki/Werwulf</link>
+      <description>Werwulf is a 2026 gothic horror film directed by Robert Eggers from a screenplay he co-wrote with Sjón. It stars Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp. Set in fourteenth-century England, the film follows a village haunted by a beast that threatens the safety of a man and his family.</description>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Werwulf#2026-12-26</guid>
+      <category>2026 film by Robert Eggers</category>
+    </item>
     <item>
       <title>Harry Potter (TV series)</title>
       <link>https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)</link>
@@ -245,14 +253,6 @@
       <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Joe_Milton#2026-11-27</guid>
       <category>American football player (born 2000)</category>
-    </item>
-    <item>
-      <title>Andy Taylor (guitarist)</title>
-      <link>https://en.wikipedia.org/wiki/Andy_Taylor_(guitarist)</link>
-      <description>Andrew James Taylor was an English guitarist, best known as a member of Duran Duran and the Power Station. He also recorded and performed as a solo artist, and served as a guitarist, songwriter, and record producer for artists including Robert Palmer, Rod Stewart, the Almighty, Love and Money, Mark Shaw, Then Jerico and Belinda Carlisle.</description>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Andy_Taylor_(guitarist)#2026-11-26</guid>
-      <category>English guitarist (1961–2026)</category>
     </item>
   </channel>
 </rss>

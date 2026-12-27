@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "ff7bcb5b768e3651",
-  "lastmod": "2026-12-26"
+  "hash": "e8b9f7d5f75fa9e2",
+  "lastmod": "2026-12-27"
  },
  "archive.html": {
-  "hash": "ca29e7ccb19fa861",
-  "lastmod": "2026-12-26"
+  "hash": "5f38b7e96f9d5cab",
+  "lastmod": "2026-12-27"
  },
  "explore.html": {
-  "hash": "4c82b2b4d4f4846c",
-  "lastmod": "2026-12-26"
+  "hash": "156ddbd1f4abeb02",
+  "lastmod": "2026-12-27"
  },
  "changelog.html": {
   "hash": "5b261c409b0892a9",
@@ -2996,7 +2996,11 @@
   "lastmod": "2026-12-26"
  },
  "day/2026-12-25-harry-potter-tv-series/": {
-  "hash": "f095d968777aec18",
-  "lastmod": "2026-12-26"
+  "hash": "1fbd76ab6360d53f",
+  "lastmod": "2026-12-27"
+ },
+ "day/2026-12-26-werwulf/": {
+  "hash": "bdcd3d5180228790",
+  "lastmod": "2026-12-27"
  }
 }
