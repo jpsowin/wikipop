@@ -59698,5 +59698,94 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/Icelandic_Christmas_book_flood"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Irandu_Vaanam",
+    "views": 140748,
+    "rank": 13,
+    "type": "standard",
+    "extract": "Irandu Vaanam is a 2026 Indian Tamil-language romantic fantasy drama film written and directed by Ram Kumar. Produced by Sathya Jyothi Films, the film stars Vishnu Vishal and Mamitha Baiju as a teacher and a radio jockey who form an unlikely bond through a community radio station, helping each other navigate life's challenges.",
+    "description": "2026 film directed by Ram Kumar",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+    "top10": [
+      {
+        "rank": 5,
+        "title": "King_(2026_film)",
+        "views": 461954,
+        "description": "Indian film by Siddharth Anand",
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+      },
+      {
+        "rank": 6,
+        "title": "Avengers:_Doomsday",
+        "views": 438901,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 7,
+        "title": "Harry_Potter_(TV_series)",
+        "views": 382687,
+        "description": "HBO fantasy television series",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+      },
+      {
+        "rank": 8,
+        "title": "Werwulf",
+        "views": 320848,
+        "description": "2026 film by Robert Eggers",
+        "url": "https://en.wikipedia.org/wiki/Werwulf"
+      },
+      {
+        "rank": 9,
+        "title": "Clint_Eastwood",
+        "views": 200954,
+        "description": "American actor and filmmaker (1930–2026)",
+        "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+      },
+      {
+        "rank": 10,
+        "title": "The_Further_Mis-Adventures_of_Cliff_Booth",
+        "views": 185452,
+        "description": "2026 film by David Fincher",
+        "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+      },
+      {
+        "rank": 11,
+        "title": "Dune:_Part_Three",
+        "views": 177691,
+        "description": "2026 film by Denis Villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      },
+      {
+        "rank": 12,
+        "title": "Aakasamlo_Oka_Tara",
+        "views": 160797,
+        "description": "2026 Indian film by Pavan Sadineni",
+        "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara"
+      },
+      {
+        "rank": 13,
+        "title": "Irandu_Vaanam",
+        "views": 140748,
+        "description": "2026 film directed by Ram Kumar",
+        "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+      },
+      {
+        "rank": 14,
+        "title": "Deaths_in_2026",
+        "views": 140611,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_2026"
+      }
+    ],
+    "skipped": [
+      "Deaths_in_2026",
+      "The_Further_Mis-Adventures_of_Cliff_Booth",
+      "Aakasamlo_Oka_Tara"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/List_of_organisms_named_after_the_Harry_Potter_series"
   }
 ]

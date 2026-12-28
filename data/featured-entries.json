@@ -2040,9 +2040,11 @@
   {
     "title": "List of organisms named after the Harry Potter series",
     "url": "https://en.wikipedia.org/wiki/List_of_organisms_named_after_the_Harry_Potter_series",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ampulex_dementor_holotype.png/960px-Ampulex_dementor_holotype.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ampulex_dementor_holotype.png/330px-Ampulex_dementor_holotype.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "socialImage": "File:Ampulex dementor holotype.png",
-    "imageChecked": true
+    "imageChecked": true,
+    "extract": "Newly created taxonomic names in biological nomenclature often reflect the discoverer's interests or honour those the discoverer holds in esteem. This is a list of real organisms with scientific names chosen to reference the fictional Harry Potter series by J.K. Rowling.",
+    "description": ""
   },
   {
     "title": "Christmas Price Index",

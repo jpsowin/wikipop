@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "e8b9f7d5f75fa9e2",
-  "lastmod": "2026-12-27"
+  "hash": "6ffa7667cbea9bc9",
+  "lastmod": "2026-12-28"
  },
  "archive.html": {
-  "hash": "5f38b7e96f9d5cab",
-  "lastmod": "2026-12-27"
+  "hash": "ffbd7007201a14aa",
+  "lastmod": "2026-12-28"
  },
  "explore.html": {
-  "hash": "156ddbd1f4abeb02",
-  "lastmod": "2026-12-27"
+  "hash": "db3f9efc12ea7147",
+  "lastmod": "2026-12-28"
  },
  "changelog.html": {
   "hash": "5b261c409b0892a9",
@@ -3000,7 +3000,11 @@
   "lastmod": "2026-12-27"
  },
  "day/2026-12-26-werwulf/": {
-  "hash": "bdcd3d5180228790",
-  "lastmod": "2026-12-27"
+  "hash": "3bc63110a972fd4a",
+  "lastmod": "2026-12-28"
+ },
+ "day/2026-12-27-irandu-vaanam/": {
+  "hash": "24baff64a66f5ab0",
+  "lastmod": "2026-12-28"
  }
 }
