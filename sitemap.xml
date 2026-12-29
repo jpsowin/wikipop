@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wikipop.sowin.io/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/archive.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/explore.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://wikipop.sowin.io/changelog.html</loc>
@@ -3006,6 +3006,10 @@
   </url>
   <url>
     <loc>https://wikipop.sowin.io/day/2026-12-27-irandu-vaanam/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://wikipop.sowin.io/day/2026-12-28-cuba/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>

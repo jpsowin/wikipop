@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "6ffa7667cbea9bc9",
-  "lastmod": "2026-12-28"
+  "hash": "3089a739d6929a30",
+  "lastmod": "2026-12-29"
  },
  "archive.html": {
-  "hash": "ffbd7007201a14aa",
-  "lastmod": "2026-12-28"
+  "hash": "b18409d41e25b277",
+  "lastmod": "2026-12-29"
  },
  "explore.html": {
-  "hash": "db3f9efc12ea7147",
-  "lastmod": "2026-12-28"
+  "hash": "b80f82c10ff83f9b",
+  "lastmod": "2026-12-29"
  },
  "changelog.html": {
   "hash": "5b261c409b0892a9",
@@ -3004,7 +3004,11 @@
   "lastmod": "2026-12-28"
  },
  "day/2026-12-27-irandu-vaanam/": {
-  "hash": "24baff64a66f5ab0",
-  "lastmod": "2026-12-28"
+  "hash": "42ac9a6a7e916571",
+  "lastmod": "2026-12-29"
+ },
+ "day/2026-12-28-cuba/": {
+  "hash": "33c5a31bb6a24a08",
+  "lastmod": "2026-12-29"
  }
 }

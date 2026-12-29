@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 18:05:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:56:08 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Cuba</title>
+      <link>https://en.wikipedia.org/wiki/Cuba</link>
+      <description>Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands. Cuba is the largest country in the Caribbean by area and the third-largest by population, after Haiti and the Dominican Republic. Culturally, Cuba is considered to be part of Latin America. Its capital and largest city is Havana.</description>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Cuba#2026-12-28</guid>
+      <category>Country in the Caribbean</category>
+    </item>
     <item>
       <title>Irandu Vaanam</title>
       <link>https://en.wikipedia.org/wiki/Irandu_Vaanam</link>
@@ -245,14 +253,6 @@
       <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Mike_Love#2026-11-29</guid>
       <category>American singer and lyricist (1941–2026)</category>
-    </item>
-    <item>
-      <title>Bronson Reed</title>
-      <link>https://en.wikipedia.org/wiki/Bronson_Reed</link>
-      <description>Jermaine Haley, better known by his ring name Bronson Reed, was an Australian professional wrestler. He was best known for his two tenures with the American professional wrestling promotion WWE from 2019 to 2021 and 2022 to 2026.</description>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Bronson_Reed#2026-11-28</guid>
-      <category>Australian professional wrestler (1988–2026)</category>
     </item>
   </channel>
 </rss>

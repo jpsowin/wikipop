@@ -2201,5 +2201,26 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-28T18:05:38.987Z"
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "title": "Cuba",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "[Donald Trump](https://en.wikipedia.org/wiki/Donald_Trump) [announced](https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html) a [U.S. strike](https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba) on a military facility and shipyard in [Havana](https://en.wikipedia.org/wiki/Havana), the first U.S. attack on Cuba of its kind.",
+      "He said the target was Cuba's drone and missile program, though he [acknowledged no evidence of an imminent attack](https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html).",
+      "Trump warned \"we're not finished,\" while Cuba's president [Miguel Díaz-Canel](https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel) [said his government wants to avoid escalation](https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike) but will defend the country.",
+      "The [UN Security Council](https://en.wikipedia.org/wiki/United_Nations_Security_Council) met on Cuba that day, and an [ABC News poll](https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514) found more Americans expect military action to make the U.S. less safe."
+    ],
+    "hook": "was hit by a U.S. strike, and Trump says more could follow.",
+    "sources": [
+      "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-29T15:56:07.396Z"
   }
 }

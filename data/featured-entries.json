@@ -2048,7 +2048,11 @@
   },
   {
     "title": "Christmas Price Index",
-    "url": "https://en.wikipedia.org/wiki/Christmas_Price_Index"
+    "url": "https://en.wikipedia.org/wiki/Christmas_Price_Index",
+    "extract": "The Christmas Price Index is a tongue-in-cheek economic indicator, maintained by the U.S. bank PNC Wealth Management, which tracks the cost in USD of the items in the carol \"The Twelve Days of Christmas\". The woman responsible for maintaining the list since 1986 is Rebekah M. McCahan.",
+    "description": "Humorous economic indicator",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/TRUE-COST-OF-CHRISTMAS-2024.png/330px-TRUE-COST-OF-CHRISTMAS-2024.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageChecked": true
   },
   {
     "title": "Whamageddon",
