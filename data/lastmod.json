@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "3089a739d6929a30",
-  "lastmod": "2026-12-29"
+  "hash": "2392658bbe52783d",
+  "lastmod": "2026-12-30"
  },
  "archive.html": {
-  "hash": "b18409d41e25b277",
-  "lastmod": "2026-12-29"
+  "hash": "1a5c6df914e47183",
+  "lastmod": "2026-12-30"
  },
  "explore.html": {
-  "hash": "b80f82c10ff83f9b",
-  "lastmod": "2026-12-29"
+  "hash": "8c1b9eba4e97188e",
+  "lastmod": "2026-12-30"
  },
  "changelog.html": {
   "hash": "5b261c409b0892a9",
@@ -3008,7 +3008,11 @@
   "lastmod": "2026-12-29"
  },
  "day/2026-12-28-cuba/": {
-  "hash": "33c5a31bb6a24a08",
-  "lastmod": "2026-12-29"
+  "hash": "3969d7deaaf776ee",
+  "lastmod": "2026-12-30"
+ },
+ "day/2026-12-29-2026-united-states-attack-on-cuba/": {
+  "hash": "01d63aa897b5053a",
+  "lastmod": "2026-12-30"
  }
 }

@@ -2222,5 +2222,24 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-29T15:56:07.396Z"
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "title": "2026_United_States_attack_on_Cuba",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "US airstrikes hit a military facility and shipyard in [Havana](https://en.wikipedia.org/wiki/Havana), the most direct US action against [Cuba](https://en.wikipedia.org/wiki/Cuba) since the [Bay of Pigs](https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion).",
+      "[Donald Trump](https://en.wikipedia.org/wiki/Donald_Trump) said the site held drone and missile production that threatened the US, which Cuban officials deny.",
+      "Cuba [cut diplomatic ties](https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/), and Trump warned of a \"much more forceful\" offensive if Havana retaliates.",
+      "At the [UN Security Council](https://en.wikipedia.org/wiki/United_Nations_Security_Council), US Ambassador [Michael Waltz](https://en.wikipedia.org/wiki/Michael_Waltz) [defended the strikes](https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba) by citing the drone threat."
+    ],
+    "hook": "led Cuba to cut ties with the US as Trump defends it at the UN.",
+    "sources": [
+      "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/",
+      "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-30T15:28:42.895Z"
   }
 }

@@ -59871,5 +59871,92 @@
       }
     ],
     "obscure": "https://en.wikipedia.org/wiki/Christmas_Price_Index"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "2026_United_States_attack_on_Cuba",
+    "views": 159204,
+    "rank": 12,
+    "type": "standard",
+    "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island. It is the most direct military action by the US against Cuba since the Bay of Pigs Invasion in 1961 and received widespread international concern and condemnation, including from allies of the United States. Legal experts and Amnesty International have described the attack as likely being unlawful under international law.",
+    "description": "Airstrikes on Havana, Cuba",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+    "top10": [
+      {
+        "rank": 5,
+        "title": "Avengers:_Doomsday",
+        "views": 332375,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 6,
+        "title": "National_Payments_Corporation_of_India",
+        "views": 324263,
+        "description": "Indian public sector company",
+        "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+      },
+      {
+        "rank": 7,
+        "title": "King_(2026_film)",
+        "views": 310490,
+        "description": "Indian film by Siddharth Anand",
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+      },
+      {
+        "rank": 8,
+        "title": "Werwulf",
+        "views": 205728,
+        "description": "2026 film by Robert Eggers",
+        "url": "https://en.wikipedia.org/wiki/Werwulf"
+      },
+      {
+        "rank": 9,
+        "title": "Harry_Potter_(TV_series)",
+        "views": 205443,
+        "description": "HBO fantasy television series",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+      },
+      {
+        "rank": 10,
+        "title": "Cuba",
+        "views": 177047,
+        "description": "Country in the Caribbean",
+        "url": "https://en.wikipedia.org/wiki/Cuba"
+      },
+      {
+        "rank": 11,
+        "title": "Clint_Eastwood",
+        "views": 164781,
+        "description": "American actor and filmmaker (1930–2026)",
+        "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+      },
+      {
+        "rank": 12,
+        "title": "2026_United_States_attack_on_Cuba",
+        "views": 159204,
+        "description": "Airstrikes on Havana, Cuba",
+        "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+      },
+      {
+        "rank": 13,
+        "title": "Irandu_Vaanam",
+        "views": 157633,
+        "description": "2026 film directed by Ram Kumar",
+        "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+      },
+      {
+        "rank": 14,
+        "title": "Jarman_Impey",
+        "views": 156184,
+        "description": "Australian rules footballer (1995–2026)",
+        "url": "https://en.wikipedia.org/wiki/Jarman_Impey"
+      }
+    ],
+    "skipped": [
+      "National_Payments_Corporation_of_India"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Whamageddon"
   }
 ]

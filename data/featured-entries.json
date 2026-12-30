@@ -2056,7 +2056,11 @@
   },
   {
     "title": "Whamageddon",
-    "url": "https://en.wikipedia.org/wiki/Whamageddon"
+    "url": "https://en.wikipedia.org/wiki/Whamageddon",
+    "extract": "Whamageddon is a game played during the 24 days before Christmas in which players try to go from 1 December to the end of Christmas Eve without hearing the original version of \"Last Christmas\" by British pop duo Wham!. Based on the Little Drummer Boy Challenge from the mid-1990s, if the player hears the record between those days, they are out of the game and have to post \"#Whamageddon\" on social media to indicate that they have lost. Hearing other recordings of \"Last Christmas\" does not constitute a loss.",
+    "description": "Christmas season game",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Last_Christmas_by_Wham_UK_gatefold_back_cover.png/330px-Last_Christmas_by_Wham_UK_gatefold_back_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageChecked": true
   },
   {
     "title": "Year 2000 problem",
