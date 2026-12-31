@@ -309,17 +309,21 @@ async function getFeaturedEntry() {
   return entry;
 }
 
-function advanceFeaturedIndex() {
+function advanceFeaturedIndex(dayStr) {
   if (!fs.existsSync(FEATURED_FILE)) return false;
   const entries = JSON.parse(fs.readFileSync(FEATURED_FILE, "utf-8"));
   const state = fs.existsSync(FEATURED_INDEX_FILE)
     ? JSON.parse(fs.readFileSync(FEATURED_INDEX_FILE, "utf-8"))
     : { index: 0 };
   
+  // Guard on the newest *day* being pinned, not on the calendar date the build
+  // runs: when two days land in the same UTC date (a late Wikimedia publish
+  // caught up the next evening), each still needs its own entry.
   const todayStr = new Date().toISOString().slice(0, 10);
-  if (state.lastAdvanced !== todayStr) {
+  if (state.lastDay !== dayStr) {
     state.index = (state.index + 1) % entries.length;
     state.lastAdvanced = todayStr;
+    state.lastDay = dayStr;
     fs.writeFileSync(FEATURED_INDEX_FILE, JSON.stringify(state, null, 2) + "\n");
     return true;
   }
@@ -1959,7 +1963,7 @@ async function main() {
   // Move to the next obscure entry only when a new day has arrived (a newest
   // day with no entry yet), then pin it to that day.
   const newest = articles[articles.length - 1];
-  if (changed && !skipDaily && newest && !newest.obscure && advanceFeaturedIndex()) {
+  if (changed && !skipDaily && newest && !newest.obscure && advanceFeaturedIndex(newest.date)) {
     console.log("Advanced featured entry index.");
   }
   if (pinObscureEntry(articles)) changed = true;
