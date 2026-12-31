@@ -2241,5 +2241,22 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-30T15:28:42.895Z"
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "title": "Diógenes_(footballer,_born_2001)",
+    "show": true,
+    "confidence": 96,
+    "bullets": [
+      "[Santos](https://en.wikipedia.org/wiki/Santos_FC) goalkeeper Diógenes, 25, [died in a speedboat accident](https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/) while on vacation, along with his baby son, his mother and the child's nanny.",
+      "He was having a breakthrough, taking over in goal after [Gabriel Brazão](https://en.wikipedia.org/wiki/Gabriel_Braz%C3%A3o) got hurt and signing a new contract with the club.",
+      "His wife survived, and Santos declared an official mourning period, saying it stood with his family, friends and teammates."
+    ],
+    "hook": "died at 25 in a speedboat accident with his son and mother.",
+    "sources": [
+      "https://www.cbsnews.com/news/diogenes-vinicius-dies-brazil-goalkeeper-killed-boating-accident-baby-mom/"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2026-12-31T15:39:00.457Z"
   }
 }

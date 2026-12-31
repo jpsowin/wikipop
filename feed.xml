@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 15:28:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:39:01 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>Diógenes (footballer, born 2001)</title>
+      <link>https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)</link>
+      <description>Diógenes Vinicius da Silva, better known mononymously as Diógenes, was a Brazilian footballer who played as a goalkeeper.</description>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)#2026-12-30</guid>
+      <category>Brazilian footballer (2001–2026)</category>
+    </item>
     <item>
       <title>2026 United States attack on Cuba</title>
       <link>https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba</link>
@@ -245,14 +253,6 @@
       <pubDate>Tue, 01 Dec 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Michael_Caine#2026-12-01</guid>
       <category>English actor (1933–2026)</category>
-    </item>
-    <item>
-      <title>2026 Spanish general election</title>
-      <link>https://en.wikipedia.org/wiki/2026_Spanish_general_election</link>
-      <description>A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate.</description>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/2026_Spanish_general_election#2026-11-30</guid>
-      
     </item>
   </channel>
 </rss>

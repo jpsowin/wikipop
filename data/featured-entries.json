@@ -2064,7 +2064,11 @@
   },
   {
     "title": "Year 2000 problem",
-    "url": "https://en.wikipedia.org/wiki/Year_2000_problem"
+    "url": "https://en.wikipedia.org/wiki/Year_2000_problem",
+    "extract": "The Year 2000 problem (Y2K) was the potential for computer errors on the Gregorian calendar related to the formatting and storage of calendar data for dates in and after the year 2000. Many programs represented four-digit years with only the final two digits, e.g. 1985 as 85, making the year 2000 indistinguishable from 1900. This was believed to have the potential to bring down worldwide infrastructures for computer-reliant industries.",
+    "description": "Computer bugs related to the year 2000",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Bug_de_l%27an_2000.jpg/330px-Bug_de_l%27an_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageChecked": true
   },
   {
     "title": "Ashrita Furman",

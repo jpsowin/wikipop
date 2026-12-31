@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "2392658bbe52783d",
-  "lastmod": "2026-12-30"
+  "hash": "2f631c0cafa437a5",
+  "lastmod": "2026-12-31"
  },
  "archive.html": {
-  "hash": "1a5c6df914e47183",
-  "lastmod": "2026-12-30"
+  "hash": "f2fdc808f76f9d03",
+  "lastmod": "2026-12-31"
  },
  "explore.html": {
-  "hash": "8c1b9eba4e97188e",
-  "lastmod": "2026-12-30"
+  "hash": "71cd50e8bf70da2e",
+  "lastmod": "2026-12-31"
  },
  "changelog.html": {
   "hash": "5b261c409b0892a9",
@@ -3012,7 +3012,11 @@
   "lastmod": "2026-12-30"
  },
  "day/2026-12-29-2026-united-states-attack-on-cuba/": {
-  "hash": "01d63aa897b5053a",
-  "lastmod": "2026-12-30"
+  "hash": "e93bd3b9a90a05b8",
+  "lastmod": "2026-12-31"
+ },
+ "day/2026-12-30-diogenes-footballer-born-2001/": {
+  "hash": "ffcf9cab64bec651",
+  "lastmod": "2026-12-31"
  }
 }
