@@ -60045,5 +60045,92 @@
       "National_Payments_Corporation_of_India"
     ],
     "obscure": "https://en.wikipedia.org/wiki/Year_2000_problem"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Mary_Bell",
+    "views": 98033,
+    "rank": 12,
+    "type": "standard",
+    "extract": "Mary Flora Bell was an English woman who, as a juvenile, killed two preschool-age boys in Scotswood, an inner suburb of Newcastle upon Tyne, in 1968. Bell committed her first killing when she was ten years old. In both instances, Bell informed her victim that he had a sore throat, which she would massage before proceeding to strangle him.",
+    "description": "Britain's youngest female killer (1957–2026)",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "url": "https://en.wikipedia.org/wiki/Mary_Bell",
+    "top10": [
+      {
+        "rank": 5,
+        "title": "Avengers:_Doomsday",
+        "views": 274387,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 6,
+        "title": "King_(2026_film)",
+        "views": 220669,
+        "description": "Indian film by Siddharth Anand",
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+      },
+      {
+        "rank": 7,
+        "title": "Werwulf",
+        "views": 184047,
+        "description": "2026 film by Robert Eggers",
+        "url": "https://en.wikipedia.org/wiki/Werwulf"
+      },
+      {
+        "rank": 8,
+        "title": "Deaths_in_2026",
+        "views": 154974,
+        "description": "",
+        "url": "https://en.wikipedia.org/wiki/Deaths_in_December_2026"
+      },
+      {
+        "rank": 9,
+        "title": "Irandu_Vaanam",
+        "views": 147504,
+        "description": "2026 Indian film",
+        "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+      },
+      {
+        "rank": 10,
+        "title": "Harry_Potter_(TV_series)",
+        "views": 125013,
+        "description": "HBO fantasy television series",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+      },
+      {
+        "rank": 11,
+        "title": "Dune:_Part_Three",
+        "views": 115905,
+        "description": "2026 film by Denis Villeneuve",
+        "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+      },
+      {
+        "rank": 12,
+        "title": "Mary_Bell",
+        "views": 98033,
+        "description": "Britain's youngest female killer (1957–2026)",
+        "url": "https://en.wikipedia.org/wiki/Mary_Bell"
+      },
+      {
+        "rank": 13,
+        "title": "New_Year's_Eve",
+        "views": 92074,
+        "description": "Last day of the Gregorian year",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Eve"
+      },
+      {
+        "rank": 14,
+        "title": "National_Payments_Corporation_of_India",
+        "views": 89898,
+        "description": "Indian public sector company",
+        "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India"
+      }
+    ],
+    "skipped": [
+      "Deaths_in_2026"
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Ashrita_Furman"
   }
 ]

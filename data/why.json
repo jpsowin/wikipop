@@ -2258,5 +2258,20 @@
     ],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2026-12-31T15:39:00.457Z"
+  },
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "title": "Mary_Bell",
+    "show": true,
+    "confidence": 93,
+    "bullets": [
+      "Mary Bell, who killed two small boys in [Newcastle](https://en.wikipedia.org/wiki/Newcastle_upon_Tyne) as a child, has died, news that became public on Thursday.",
+      "Convicted of [manslaughter](https://en.wikipedia.org/wiki/Manslaughter_in_English_law) as a child, she later lived under new names, with a court order shielding her and her family.",
+      "A relative of one victim was told about a week earlier, and the exact date of her death hasn't been shared."
+    ],
+    "hook": "has died, decades after killing two small boys as a child.",
+    "sources": [],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2027-01-01T16:00:58.024Z"
   }
 }
