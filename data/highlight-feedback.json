@@ -1,0 +1,83 @@
+{
+  "_about": "Josh's feedback on which phrases to highlight on obscure slides. 'good' fragments must be inside a highlight; 'bad' fragments must never be. test/highlight.test.mjs runs scripts/highlight.mjs against these. Add new feedback here as it comes in.",
+  "rules": [
+    "Highlight what happened or what is surprising: a striking action, effort that went nowhere, an amount a reader can picture, or a plain surprising claim.",
+    "Never highlight a person's name on its own (nobody knows who they are).",
+    "Never highlight a technical rate (one dollar per bit), an age, or an 'N years overdue' modifier.",
+    "Never highlight a vague share (more than a third of the cadets).",
+    "Never highlight scene-setting (how the holiday season officially begins).",
+    "Never highlight a bare date (November 2006, October 22 1844, in 1991): the date is context, the surprising thing is what happened on it."
+  ],
+  "cases": [
+    {
+      "entry": "Eggnog riot",
+      "at": "2026-12-26",
+      "text": "On Christmas Eve 1826, cadets at West Point smuggled in whiskey for their eggnog, and the party turned into a riot. It involved more than a third of the cadets.",
+      "good": [
+        "smuggled in whiskey for their eggnog",
+        "turned into a riot"
+      ],
+      "bad": [
+        "more than a third of the cadets"
+      ]
+    },
+    {
+      "entry": "Icelandic Christmas book flood",
+      "at": "2026-12-26",
+      "text": "In Iceland, the most popular Christmas gift is a book. Every household gets a free catalogue of new books, and that kicks off the holiday season.",
+      "good": [
+        "most popular Christmas gift is a book",
+        "Every household gets a free catalogue"
+      ],
+      "bad": [
+        "holiday season",
+        "kicks off"
+      ]
+    },
+    {
+      "entry": "Year 2000 problem (why they did it)",
+      "at": "2026-12-26",
+      "text": "In the 1960s, computer memory was scarce and expensive: early core memory cost one dollar per bit. Nobody expected the programs to still be running decades later. Bob Bemer spotted the problem in 1958 and spent about twenty years fruitlessly trying to raise awareness.",
+      "good": [
+        "fruitlessly trying to raise awareness"
+      ],
+      "bad": [
+        "Bob Bemer",
+        "one dollar per bit"
+      ]
+    },
+    {
+      "entry": "Year 2000 problem (what actually broke)",
+      "at": "2026-12-26",
+      "text": "A South Korean video store charged about 8 million won because a tape looked 100 years overdue. A day care center in Oslo offered a spot to a 105-year-old woman, and in Greece about 30,000 cash registers printed receipts dated 1900. Most problems were minor.",
+      "good": [
+        "charged about 8 million won",
+        "30,000 cash registers"
+      ],
+      "bad": [
+        "105-year-old woman",
+        "100 years overdue"
+      ]
+    },
+    {
+      "entry": "Juan Pujol García",
+      "at": "2026-11-15",
+      "text": "Juan Pujol García was a Spanish spy who worked as a double agent loyal to the United Kingdom against Nazi Germany during World War II. Eventually the Germans were funding a network of 27 agents, all fictitious.",
+      "good": [
+        "double agent"
+      ],
+      "bad": []
+    },
+    {
+      "entry": "Whamageddon",
+      "at": "2026-12-26",
+      "text": "One of the earliest documented references is a German video game forum in November 2009. Only the original recording counts, so covers and remixes are safe.",
+      "good": [],
+      "bad": [
+        "November 2009",
+        "November 2006"
+      ],
+      "note": "Josh read the date as November 2006; the article says November 2009. Either way a bare date is never highlighted."
+    }
+  ]
+}
