@@ -12,8 +12,16 @@
       <link>https://wikipop.sowin.io/</link>
     </image>
     <copyright>Public archive of Wikipedia pageview data. Article content from Wikipedia under CC BY-SA.</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 16:00:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:44:53 GMT</lastBuildDate>
     <language>en-us</language>
+    <item>
+      <title>New Year&apos;s Day</title>
+      <link>https://en.wikipedia.org/wiki/New_Year&apos;s_Day</link>
+      <description>In the Gregorian calendar, New Year&apos;s Day is the first day of the calendar year, 1 January. Most solar calendars, such as the Gregorian and Julian calendars, begin the year regularly at or near the northern winter solstice. In contrast, cultures and religions that observe a lunisolar or lunar calendar celebrate their Lunar New Year at varying points relative to the solar year.</description>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 GMT</pubDate>
+      <guid>https://en.wikipedia.org/wiki/New_Year&apos;s_Day#2027-01-01</guid>
+      <category>First day of the year of the Gregorian calendar</category>
+    </item>
     <item>
       <title>Mary Bell</title>
       <link>https://en.wikipedia.org/wiki/Mary_Bell</link>
@@ -245,14 +253,6 @@
       <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
       <guid>https://en.wikipedia.org/wiki/Chi_McBride#2026-12-03</guid>
       <category>American actor (1961–2026)</category>
-    </item>
-    <item>
-      <title>Warren Buffett</title>
-      <link>https://en.wikipedia.org/wiki/Warren_Buffett</link>
-      <description>Warren Edward Buffett was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed &quot;the greatest investor of all time&quot;. According to Forbes, Buffett&apos;s estimated net worth made him the richest person in the world for a year and the seventh-richest person in the world at the time of his death.</description>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <guid>https://en.wikipedia.org/wiki/Warren_Buffett#2026-12-02</guid>
-      <category>American investor and philanthropist (1930–2026)</category>
     </item>
   </channel>
 </rss>

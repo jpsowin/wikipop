@@ -2080,7 +2080,11 @@
   },
   {
     "title": "Zelda (turkey)",
-    "url": "https://en.wikipedia.org/wiki/Zelda_(turkey)"
+    "url": "https://en.wikipedia.org/wiki/Zelda_(turkey)",
+    "extract": "Zelda was a female wild turkey that lived at the Battery, a park in New York City, between mid-2003 and c. September 26, 2014. Although flocks of wild turkeys are more common in the city's greener parts due to the ban on hunting, Zelda was believed to be the only one in Manhattan. Previous Manhattan turkeys included Giuliani and Hedda Gobbler.",
+    "description": "Wild turkey",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Battery_Park_-_Zelda_the_Turkey.jpg/330px-Battery_Park_-_Zelda_the_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "imageChecked": true
   },
   {
     "title": "Kentucky Bend",

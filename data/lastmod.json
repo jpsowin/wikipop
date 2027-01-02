@@ -1,15 +1,15 @@
 {
  "": {
-  "hash": "ec766a29a4285930",
-  "lastmod": "2027-01-01"
+  "hash": "8346f6525cfd9f56",
+  "lastmod": "2027-01-02"
  },
  "archive.html": {
-  "hash": "b7352a49ab33ee7b",
-  "lastmod": "2027-01-01"
+  "hash": "6271994a9eb604b3",
+  "lastmod": "2027-01-02"
  },
  "explore.html": {
-  "hash": "304d2a457c8d8b2c",
-  "lastmod": "2027-01-01"
+  "hash": "63c8577750144eb6",
+  "lastmod": "2027-01-02"
  },
  "changelog.html": {
   "hash": "cbb4099cf1849c25",
@@ -20,8 +20,12 @@
   "lastmod": "2027-01-01"
  },
  "year/2026/": {
-  "hash": "03a6f68af4f3358e",
-  "lastmod": "2027-01-01"
+  "hash": "f1d97dd7fa38fcd6",
+  "lastmod": "2027-01-02"
+ },
+ "year/2027/": {
+  "hash": "35049515378080f8",
+  "lastmod": "2027-01-02"
  },
  "month/2025-01/": {
   "hash": "ae4b26c793dbd8f7",
@@ -116,8 +120,12 @@
   "lastmod": "2027-01-01"
  },
  "month/2026-12/": {
-  "hash": "b1394a82d45da2c4",
-  "lastmod": "2027-01-01"
+  "hash": "4d9c44734b6a4363",
+  "lastmod": "2027-01-02"
+ },
+ "month/2027-01/": {
+  "hash": "c46c42731a108fe5",
+  "lastmod": "2027-01-02"
  },
  "day/2025-01-02-squid-game-season-2/": {
   "hash": "33f318d9bc245dc2",
@@ -3020,7 +3028,11 @@
   "lastmod": "2027-01-01"
  },
  "day/2026-12-31-mary-bell/": {
-  "hash": "58d74e830f1e4c04",
-  "lastmod": "2027-01-01"
+  "hash": "b46298423e4e8780",
+  "lastmod": "2027-01-02"
+ },
+ "day/2027-01-01-new-years-day/": {
+  "hash": "0c5a1358571d9355",
+  "lastmod": "2027-01-02"
  }
 }

@@ -2273,5 +2273,24 @@
     "sources": [],
     "model": "claude-sonnet-5-5",
     "generatedAt": "2027-01-01T16:00:58.024Z"
+  },
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "title": "New_Year's_Day",
+    "show": true,
+    "confidence": 93,
+    "bullets": [
+      "Happy 2027! The world [rang in the new year](https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/) with fireworks, concerts and hopes for a more peaceful year.",
+      "The Pacific nation of [Kiribati](https://en.wikipedia.org/wiki/Kiribati) [got to 2027 first](https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207), and in Seoul fireworks [burst from a 123-story tower](https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations).",
+      "The Romans made January 1 the start of the year because that's when new leaders took office, and [Ovid](https://en.wikipedia.org/wiki/Ovid) wrote of gifts of honey, dates and money."
+    ],
+    "hook": "kicked off 2027 with fireworks from Kiribati to Las Vegas.",
+    "sources": [
+      "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+      "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207",
+      "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+    ],
+    "model": "claude-sonnet-5-5",
+    "generatedAt": "2027-01-02T14:44:53.031Z"
   }
 }

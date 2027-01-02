@@ -60132,5 +60132,89 @@
       "Deaths_in_2026"
     ],
     "obscure": "https://en.wikipedia.org/wiki/Ashrita_Furman"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "New_Year's_Day",
+    "views": 248016,
+    "rank": 6,
+    "type": "standard",
+    "extract": "In the Gregorian calendar, New Year's Day is the first day of the calendar year, 1 January. Most solar calendars, such as the Gregorian and Julian calendars, begin the year regularly at or near the northern winter solstice. In contrast, cultures and religions that observe a lunisolar or lunar calendar celebrate their Lunar New Year at varying points relative to the solar year.",
+    "description": "First day of the year of the Gregorian calendar",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Loz_ny_batrch3.jpg/330px-Loz_ny_batrch3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
+    "top10": [
+      {
+        "rank": 5,
+        "title": "Avengers:_Doomsday",
+        "views": 280088,
+        "description": "2026 Marvel Studios film",
+        "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+      },
+      {
+        "rank": 6,
+        "title": "New_Year's_Day",
+        "views": 248016,
+        "description": "First day of the year of the Gregorian calendar",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Day"
+      },
+      {
+        "rank": 7,
+        "title": "Mary_Bell",
+        "views": 239758,
+        "description": "English killer (1957–2026)",
+        "url": "https://en.wikipedia.org/wiki/Mary_Bell"
+      },
+      {
+        "rank": 8,
+        "title": "King_(2026_film)",
+        "views": 196178,
+        "description": "Indian film by Siddharth Anand",
+        "url": "https://en.wikipedia.org/wiki/King_(2026_film)"
+      },
+      {
+        "rank": 9,
+        "title": "Werwulf",
+        "views": 183810,
+        "description": "2026 film by Robert Eggers",
+        "url": "https://en.wikipedia.org/wiki/Werwulf"
+      },
+      {
+        "rank": 10,
+        "title": "Journey_(band)",
+        "views": 147476,
+        "description": "American rock band",
+        "url": "https://en.wikipedia.org/wiki/Journey_(band)"
+      },
+      {
+        "rank": 11,
+        "title": "Harry_Potter_(TV_series)",
+        "views": 145876,
+        "description": "HBO fantasy television series",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)"
+      },
+      {
+        "rank": 12,
+        "title": "Irandu_Vaanam",
+        "views": 141203,
+        "description": "2026 Indian film",
+        "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam"
+      },
+      {
+        "rank": 13,
+        "title": "Steve_Perry",
+        "views": 140570,
+        "description": "American singer and songwriter (born 1949)",
+        "url": "https://en.wikipedia.org/wiki/Steve_Perry"
+      },
+      {
+        "rank": 14,
+        "title": "Andy_Cohen",
+        "views": 139180,
+        "description": "American radio and television talk show host (born 1968)",
+        "url": "https://en.wikipedia.org/wiki/Andy_Cohen"
+      }
+    ],
+    "obscure": "https://en.wikipedia.org/wiki/Zelda_(turkey)"
   }
 ]
